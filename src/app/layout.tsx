@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     template: `%s — ${siteConfig.brandName}`,
   },
   description: siteConfig.description,
+  verification: {
+    google: "kN53oEbDtLDk8D60t7LbKsv8jecHySdLOENzTENAEG4",
+  },
 };
 
 const themeInitScript = `
