@@ -1,0 +1,74 @@
+﻿{
+    "slug":  "sony-wh-1000xm5-issues-and-missing-options",
+    "title":  "Sony WH-1000XM5 owners are still reporting snapped hinges â€” and Sony still treats it as user damage",
+    "subtitle":  "Years after launch, plastic swivel failures and missing ANC controls remain the biggest complaints on Sony\u0027s $399 flagship headphones.",
+    "excerpt":  "Long-term WH-1000XM5 buyers keep running into broken headband swivels, fluctuating automatic noise cancellation, and a bulky non-folding design.",
+    "productName":  "Sony WH-1000XM5",
+    "category":  "Audio \u0026 Wearables",
+    "tags":  [
+                 "Sony",
+                 "Headphones",
+                 "Hinge Crack",
+                 "ANC"
+             ],
+    "author":  "Tech ICU Desk",
+    "publishedAt":  "2026-12-29",
+    "readTimeMinutes":  3,
+    "image":  "/images/articles/sony-wh-1000xm5.jpg",
+    "imageAlt":  "Matte black wireless over-ear headphones resting on a gray desk highlighting the narrow headband swivel",
+    "imageCaption":  "The narrow cylindrical swivel above each earcup has become the primary stress point for WH-1000XM5 owners.",
+    "featuredSlot":  "lead",
+    "trending":  true,
+    "keyTakeaways":  [
+                         "Hundreds of owners report cracks and full snaps at the narrow plastic hinge joint between 6 and 18 months of normal wear.",
+                         "Sony\u0027s Auto NC Optimizer fluctuates noise cancellation strength automatically with no manual override to lock 100% ANC.",
+                         "Compared to the older WH-1000XM4, Sony removed inward folding, forcing a noticeably larger travel case."
+                     ],
+    "sections":  [
+                     {
+                         "heading":  "Why the swivel hinge keeps breaking",
+                         "paragraphs":  [
+                                            "When Sony redesigned its flagship headphones for the WH-1000XM5, it replaced the wider folding yoke of the WH-1000XM4 with a thin, cylindrical plastic swivel joint. Launch reviews praised the cleaner silhouette, but multi-year ownership has exposed a recurring structural weak spot.",
+                                            "Across Reddit\u0027s r/SonyHeadphones, Sony\u0027s own support forums, and verified retailer reviews, owners regularly share photos of identical fractures right at the collar where the headband slider meets the earcup arm. Even frustratingly for buyers who never dropped their headset, Sony support routinely classifies snapped hinges as physical damage excluded from warranty, quoting $90 to $140 for out-of-warranty repairs."
+                                        ],
+                         "quote":  {
+                                       "text":  "I never once tossed them into a bag without the hard case. Took them off at my desk after 14 months and the right swivel just split clean in half.",
+                                       "attribution":  "Recurring report across r/SonyHeadphones \u0026 Sony Community Forums"
+                                   }
+                     },
+                     {
+                         "heading":  "Auto NC Optimizer and outdoor ghost touches",
+                         "paragraphs":  [
+                                            "Durability isn\u0027t the only friction point. Sony removed the ability to manually lock noise cancellation at full strength. Instead, the Auto NC Optimizer continuously adjusts ANC levels based on ambient soundâ€”causing noticeable shifts in cabin pressure and letting office voices or fan hum bleed through before dialing silence back up.",
+                                            "Commuters in cold or humid climates also report phantom taps on the right earcup\u0027s capacitive touchpad, pausing music or triggering voice assistants unexpectedly. Disabling the Touch Sensor Control Panel in the Sound Connect app is the only reliable fix."
+                                        ]
+                     }
+                 ],
+    "missingOptionsHeading":  "What\u0027s missing on the WH-1000XM5",
+    "missingOptionsIntro":  "Beyond confirmed defects, Sony stripped away several practical options buyers expect at $399:",
+    "missingOptions":  [
+                           {
+                               "title":  "No manual 100% ANC lock",
+                               "detail":  "There is no app toggle to disable Auto NC Optimizer and hold noise cancellation at maximum."
+                           },
+                           {
+                               "title":  "No folding hinge for compact travel",
+                               "detail":  "The earcups only lay flat, requiring a bulky shell case that eats up significantly more backpack room than folding rivals."
+                           },
+                           {
+                               "title":  "No official IP water or sweat resistance",
+                               "detail":  "Light drizzle or humid walks can introduce condensation around the internal ANC microphones."
+                           },
+                           {
+                               "title":  "No USB-C digital audio playback",
+                               "detail":  "The USB-C port is charging-only; wired listening requires falling back to the 3.5mm analog jack."
+                           }
+                       ],
+    "verdict":  "If you use headphones gently at a home desk and prioritize call quality, the WH-1000XM5 still sounds great. For daily commuters who toss headphones in a backpack and expect four years of reliability, the fragile hinge and missing manual ANC lock are hard to ignore.",
+    "alternativeNote":  {
+                            "productName":  "Bose QuietComfort Ultra Headphones",
+                            "reason":  "Metal-reinforced folding hinges, a smaller case, and a manual Quiet mode that stays locked.",
+                            "url":  "https://www.amazon.com/s?k=Bose+QuietComfort+Ultra+Headphones"
+                        },
+    "subtopic":  "Headphones"
+}

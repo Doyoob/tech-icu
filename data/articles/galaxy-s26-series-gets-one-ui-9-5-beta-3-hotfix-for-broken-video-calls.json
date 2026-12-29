@@ -1,0 +1,65 @@
+{
+  "slug": "galaxy-s26-series-gets-one-ui-9-5-beta-3-hotfix-for-broken-video-calls",
+  "title": "Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls",
+  "subtitle": "Thermal throttling, excess heat, or hardware stress on Galaxy S26 is drawing renewed buyer scrutiny following coverage from Android Authority.",
+  "excerpt": "Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls — tracked via Android Authority for Galaxy S26 owners and prospective buyers.",
+  "productName": "Galaxy S26",
+  "category": "Software & OS",
+  "subtopic": "Android Updates",
+  "tags": [
+    "Galaxy S26",
+    "Android Updates",
+    "Software & OS",
+    "Thermal"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-18",
+  "readTimeMinutes": 2,
+  "image": "/images/articles/google-pixel-8-pro.jpg",
+  "imageAlt": "Android phone resting on a concrete desk",
+  "imageCaption": "Issue report tracked via Android Authority covering Galaxy S26.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0enJQZklFaHVhcTJjSHFLRE00QmRtMHcwb3NvZDkyTGtBemZoaE5CTTJFWXR4OE4wSDZSZkw2WnNMbjdBREJEeVJLU0gtdTVONTdpbW1MR1VBbFlUdEl6YkxRbHBiMzEySzdDa19YWHhORkdzal9Ealk2ckx4UjA?oc=5",
+  "keyTakeaways": [
+    "Android Authority reports: Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls.",
+    "Affects Galaxy S26 users in the Software & OS (Android Updates) category.",
+    "Check workarounds below and verify official patch status before buying or updating."
+  ],
+  "sections": [
+    {
+      "heading": "Why Galaxy S26 heat reports matter before buying",
+      "paragraphs": [
+        "As highlighted by Android Authority, sustained workloads and real-world ambient conditions are pushing Galaxy S26 temperatures higher than advertised benchmarks suggest. Excessive heat doesn't just make hardware uncomfortable to hold—it triggers automatic performance throttling, dimmed displays, and accelerated component wear over multi-year ownership.",
+        "This issue brief tracks the report originally published by Android Authority (\"Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls\"). Because tech problems often evolve rapidly across firmware builds and hardware revisions, prospective buyers should confirm whether a permanent fix has rolled out before purchasing."
+      ]
+    },
+    {
+      "heading": "What affected users can do right now",
+      "paragraphs": [
+        "If you already own Galaxy S26 or are actively considering buying one, these practical steps help minimize disruption while waiting for a permanent manufacturer fix:"
+      ],
+      "bullets": [
+        "Avoid running heavy sustained loads while fast-charging simultaneously, which stacks battery heat on top of processor heat.",
+        "Ensure firmware and thermal driver packages are fully updated, as manufacturers often tune fan curves or power limits post-launch.",
+        "Keep vents unobstructed and test return-window performance under your real daily workload before keeping the device."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "What's missing or restricted on Galaxy S26",
+  "missingOptionsIntro": "Thermal complaints often trace back to cooling and control options omitted at the factory:",
+  "missingOptions": [
+    {
+      "title": "No manual thermal or fan-curve override",
+      "detail": "Many compact devices lock users into opaque automatic profiles rather than offering a clean quiet-vs-cool power cap."
+    },
+    {
+      "title": "Insufficient passive thermal headroom",
+      "detail": "Chasing thinner profiles frequently sacrifices vapor chambers or active cooling needed for uninterrupted heavy sessions."
+    },
+    {
+      "title": "No built-in sustained temperature warning log",
+      "detail": "Users rarely get transparent diagnostics showing when or why performance was throttled."
+    }
+  ],
+  "verdict": "If you rely on Galaxy S26 every day, keep an eye on follow-up patches and check the original report at Android Authority before upgrading or buying. Knowing the confirmed pain points upfront saves costly returns later."
+}

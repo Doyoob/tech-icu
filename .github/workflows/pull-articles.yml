@@ -1,0 +1,38 @@
+name: Pull Fresh Tech Issue Articles
+
+on:
+  schedule:
+    # Automatically pull fresh tech-issue stories every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pull-articles:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Pull fresh verified tech-issue articles from Google News RSS
+        run: node scripts/pull-tech-issues.mjs --max-new 8 --cap 150
+
+      - name: Commit and push new articles if changed
+        run: |
+          git config user.name "Tech ICU Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/articles/
+          if git diff --cached --quiet; then
+            echo "No new articles to commit."
+          else
+            COUNT=$(git diff --cached --name-only | wc -l | tr -d ' ')
+            git commit -m "chore(articles): pull ${COUNT} fresh tech issue reports"
+            git push
+          fi

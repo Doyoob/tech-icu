@@ -1,0 +1,68 @@
+﻿{
+    "slug":  "google-pixel-8-pro-issues-and-missing-options",
+    "title":  "Google Pixel 8 Pro: Confirmed 5G modem battery drain and missing flagship basics",
+    "subtitle":  "Great still photos and clean Android can\u0027t hide warm backs on cellular data, slow 30W charging, and a blinding optical fingerprint flash.",
+    "excerpt":  "Discounted Pixel 8 Pro deals look attractive, but long-term commuters keep flagging Exynos 5300 5G battery drain, scrolling micro-stutter, and missing desktop/charging options.",
+    "productName":  "Google Pixel 8 Pro",
+    "category":  "Phones",
+    "tags":  [
+                 "Google",
+                 "Pixel 8 Pro",
+                 "5G Drain",
+                 "Tensor G3"
+             ],
+    "author":  "Tech ICU Desk",
+    "publishedAt":  "2026-12-23",
+    "readTimeMinutes":  2,
+    "image":  "/images/articles/google-pixel-8-pro.jpg",
+    "imageAlt":  "Matte black flagship Android smartphone with metallic camera bar on concrete desk",
+    "imageCaption":  "On home Wi-Fi the Pixel 8 Pro shines, but weak 5G coverage exposes the Exynos 5300 modem\u0027s efficiency gap.",
+    "trending":  true,
+    "keyTakeaways":  [
+                         "5G cellular days regularly drop screen-on time to 4â€“4.5 hours alongside noticeable warmth during Android Auto or hotspot use.",
+                         "Owners documented 120Hz scrolling micro-stutter in Reddit, X, and Play Store feeds on Google\u0027s own Issue Tracker.",
+                         "Wired charging caps around 30W (~80 min full charge) and there is no ultrasonic fingerprint reader."
+                     ],
+    "sections":  [
+                     {
+                         "heading":  "Why 5G commutes drain the Pixel 8 Pro so fast",
+                         "paragraphs":  [
+                                            "Most glowing Pixel 8 Pro reviews were tested largely on strong office Wi-Fi. Once buyers take the phone onto daily 5G commutes or inside buildings with weak bars, Samsung\u0027s Exynos 5300 modem draws noticeably more power and generates more warmth than competing Qualcomm Snapdragon flagships.",
+                                            "Hundreds of threads on r/GooglePixel report identical results: switching Preferred Network Type from 5G down to LTE immediately recovers 25% to 30% more battery lifeâ€”a frustrating compromise to make on a former $999 flagship."
+                                        ]
+                     },
+                     {
+                         "heading":  "Outdoor thermal dimming and scrolling micro-jank",
+                         "paragraphs":  [
+                                            "Recording 4K60 video in warm weather or playing demanding 3D titles causes the Tensor G3 chip to dim screen brightness quickly. Separately, Google\u0027s public Issue Tracker logged persistent complaints about uneven 120Hz frame pacing when flick-scrolling long social feeds."
+                                        ]
+                     }
+                 ],
+    "missingOptionsHeading":  "Flagship options missing from the Pixel 8 Pro",
+    "missingOptionsIntro":  "Compared to rival Android flagships in the same price bracket, Google skipped several everyday comforts:",
+    "missingOptions":  [
+                           {
+                               "title":  "No ultrasonic fingerprint reader",
+                               "detail":  "The optical under-display sensor blasts a bright white flash in dark bedrooms and struggles with thicker tempered glass protectors."
+                           },
+                           {
+                               "title":  "No fast 45Wâ€“80W wired charging",
+                               "detail":  "Topping up from empty takes ~80 minutes and slows even further if the phone is already warm from navigation."
+                           },
+                           {
+                               "title":  "No polished desktop mode like Samsung DeX",
+                               "detail":  "Plugging into a monitor lacks a full multi-window desktop workspace out of the box."
+                           },
+                           {
+                               "title":  "No on-device Video Boost processing",
+                               "detail":  "Google\u0027s flagship low-light Video Boost forces multi-gigabyte uploads to Google Photos cloud and hours of waiting."
+                           }
+                       ],
+    "verdict":  "If you spend most of your day on Wi-Fi and want effortless point-and-shoot family photos, a cheap Pixel 8 Pro is fine. Heavy 5G commuters and travelers should look at Snapdragon-powered phones or newer models with upgraded modems.",
+    "alternativeNote":  {
+                            "productName":  "Samsung Galaxy S24+ (Snapdragon)",
+                            "reason":  "Stronger Qualcomm 5G reception, cooler standby, ultrasonic fingerprint sensor, and 45W charging.",
+                            "url":  "https://www.amazon.com/s?k=Samsung+Galaxy+S24+Plus+Unlocked"
+                        },
+    "subtopic":  "Pixel"
+}

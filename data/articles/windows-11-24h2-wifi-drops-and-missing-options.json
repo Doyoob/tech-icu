@@ -1,0 +1,74 @@
+﻿{
+    "slug":  "windows-11-24h2-wifi-drops-and-missing-options",
+    "title":  "Windows 11 24H2: Confirmed Wi-Fi drops, sleep battery drain, and missing setup options",
+    "subtitle":  "Microsoft\u0027s major annual update still triggers wireless dropouts and Modern Standby heat on laptops while tightening account restrictions.",
+    "excerpt":  "Laptop users upgrading to Windows 11 24H2 report intermittent Wi-Fi disconnects, warm bags from Modern Standby, and fewer ways to configure Windows cleanly.",
+    "productName":  "Windows 11 24H2",
+    "category":  "Software \u0026 OS",
+    "tags":  [
+                 "Windows 11",
+                 "24H2",
+                 "Wi-Fi",
+                 "Modern Standby"
+             ],
+    "author":  "Tech ICU Desk",
+    "publishedAt":  "2026-12-28",
+    "readTimeMinutes":  3,
+    "image":  "/images/articles/windows-11-24h2.jpg",
+    "imageAlt":  "Modern Windows ultrabook laptop open on a bright desk",
+    "imageCaption":  "Wi-Fi 6E/7 driver handshakes and Modern Standby wakeups remain top complaints on Windows 11 24H2 laptops.",
+    "featuredSlot":  "secondary",
+    "trending":  true,
+    "keyTakeaways":  [
+                         "Certain Intel and MediaTek Wi-Fi drivers experience sudden \u0027Connected, no internet\u0027 drops after waking from sleep on 24H2.",
+                         "Modern Standby (S0) still lets laptops wake inside backpacks to install updates, draining batteries overnight.",
+                         "Microsoft continues removing straightforward local-account setup and taskbar customization options."
+                     ],
+    "sections":  [
+                     {
+                         "heading":  "Intermittent Wi-Fi dropouts after sleep",
+                         "paragraphs":  [
+                                            "Across Microsoft Feedback Hub, r/Windows11, and OEM forums from Lenovo, Dell, and ASUS, one of the most persistent 24H2 headaches is wireless instability right after resuming from sleep. The laptop displays a connected Wi-Fi icon with no throughput until you toggle Airplane Mode or reset the adapter.",
+                                            "In many cases, updating directly from the chipmaker\u0027s site (Intel or MediaTek) rather than waiting on Windows Updateâ€”and disabling \u0027Allow the computer to turn off this device to save power\u0027 inside Device Managerâ€”cuts down the drops, though users shouldn\u0027t have to dig into legacy Control Panel dialogs in 2026."
+                                        ]
+                     },
+                     {
+                         "heading":  "Modern Standby still drains batteries in bags",
+                         "paragraphs":  [
+                                            "Because most modern Windows laptops ship with S0 Low Power Idle (Modern Standby) instead of classic S3 sleep, laptops frequently wake themselves on battery to index files or check Windows Update. Pulling a hot laptop out of a backpack at 12% battery remains one of the most common frustrations reported by Windows travelers."
+                                        ],
+                         "bullets":  [
+                                         "Set \u0027When I close the lid\u0027 on battery to Hibernate instead of Sleep.",
+                                         "Unplug AC power before putting the laptop to sleepâ€”Windows sometimes locks into a high-power sleep state if unplugged mid-transition.",
+                                         "Run \u0027powercfg /sleepstudy\u0027 in an elevated terminal to spot which background service woke your machine."
+                                     ]
+                     }
+                 ],
+    "missingOptionsHeading":  "Options Microsoft removed or keeps hidden",
+    "missingOptionsIntro":  "Even when 24H2 runs smoothly, longtime Windows users run into deliberate control removals:",
+    "missingOptions":  [
+                           {
+                               "title":  "No official offline local-account button on Home setup",
+                               "detail":  "Setting up Windows 11 Home without a Microsoft Account requires command-line workarounds instead of a visible skip button."
+                           },
+                           {
+                               "title":  "No native option to move the Taskbar to the top or sides",
+                               "detail":  "Unlike Windows 10, the Taskbar remains locked to the bottom edge without third-party shell utilities."
+                           },
+                           {
+                               "title":  "No simple one-click S3 sleep fallback",
+                               "detail":  "Modern laptops cannot easily toggle back from Modern Standby to classic deep sleep when S0 misbehaves."
+                           },
+                           {
+                               "title":  "No clean toggle to turn off all Start Menu \u0026 Lock Screen promotions at once",
+                               "detail":  "Users still have to hunt across multiple Settings submenus to silence Microsoft 365, OneDrive, and Copilot nudges."
+                           }
+                       ],
+    "verdict":  "Before jumping onto a fresh Windows 11 24H2 laptop or feature update, update your Wi-Fi drivers directly from Intel/AMD/MediaTek and switch lid-close on battery to Hibernate to avoid surprise dead batteries.",
+    "alternativeNote":  {
+                            "productName":  "Windows 11 Pro (or clean OEM driver setup)",
+                            "reason":  "Pro unlocks Group Policy controls for pausing feature updates and cleaner local-account management.",
+                            "url":  "https://www.microsoft.com/en-us/windows/get-windows-11"
+                        },
+    "subtopic":  "Windows 11"
+}
