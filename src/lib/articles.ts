@@ -20,7 +20,9 @@ export function getAllArticles(): NewsArticle[] {
   const articles: NewsArticle[] = [];
   for (const file of files) {
     try {
-      const raw = fs.readFileSync(path.join(ARTICLES_DIR, file), "utf-8");
+      const raw = fs
+        .readFileSync(path.join(ARTICLES_DIR, file), "utf-8")
+        .replace(/^\uFEFF/, "");
       articles.push(JSON.parse(raw) as NewsArticle);
     } catch {
       // Skip malformed article files gracefully
@@ -57,7 +59,9 @@ export function getArticleBySlug(slug: string): NewsArticle | null {
   if (!fs.existsSync(filePath)) {
     return null;
   }
-  const raw = fs.readFileSync(filePath, "utf-8");
+  const raw = fs
+    .readFileSync(filePath, "utf-8")
+    .replace(/^\uFEFF/, "");
   return JSON.parse(raw) as NewsArticle;
 }
 
