@@ -1,0 +1,61 @@
+{
+  "slug": "seagate-replaces-rare-1-000-cyberpunk-2077-ssd-after-youtube-backlash",
+  "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
+  "subtitle": "What happens when a unique, limited-edition SSD dies and you send it in for repair?",
+  "excerpt": "What happens when a unique, limited-edition SSD dies and you send it in for repair?",
+  "productName": "YouTube",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "YouTube",
+    "Apps & Security",
+    "Software & OS",
+    "Tom's Hardware"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://cdn.mos.cms.futurecdn.net/SWaYUn4dvtZz5AgVCc3ko4-1920-80.jpg",
+  "imageAlt": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash (Tom's Hardware)",
+  "imageCaption": "Photo via Tom's Hardware.",
+  "sourceName": "Tom's Hardware",
+  "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+  "keyTakeaways": [
+    "What happens when a unique, limited-edition SSD dies and you send it in for repair?",
+    "YouTuber Avrona found out the hard way.",
+    "Full original reporting and updates are linked directly from Tom's Hardware below."
+  ],
+  "sections": [
+    {
+      "heading": "What Tom's Hardware is reporting",
+      "paragraphs": [
+        "What happens when a unique, limited-edition SSD dies and you send it in for repair? YouTuber Avrona found out the hard way.",
+        "His Seagate FireCuda Cyberpunk 2077 Limited Edition SSD failed, and after a lot of back-and-forth, Seagate determined it couldn't repair the drive or replace the unique heatsink. However, online backlash made the company change its mind. Avrona talked about losing his initial SSD in a video posted in mid-December."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on YouTube can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your YouTube serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Tom's Hardware report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit YouTube, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Tom's Hardware before updating or buying YouTube so you know whether a permanent fix has rolled out."
+}

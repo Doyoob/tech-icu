@@ -1,0 +1,60 @@
+{
+  "slug": "google-bans-use-of-gemini-to-crack-encryption-following-openai-and-anthropic",
+  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+  "subtitle": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used crypt...",
+  "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following si...",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "The Hacker News"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
+  "imageAlt": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic (The Hacker News)",
+  "imageCaption": "Photo via The Hacker News.",
+  "sourceName": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "keyTakeaways": [
+    "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.",
+    "Impacts Apps & Security users in the Software & OS (Apps & Security) category.",
+    "Full original reporting and updates are linked directly from The Hacker News below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Hacker News is reporting",
+      "paragraphs": [
+        "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.",
+        "Affected Apps & Security owners should review the full technical details and any official workarounds published by The Hacker News before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Apps & Security serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original The Hacker News report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Hacker News before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

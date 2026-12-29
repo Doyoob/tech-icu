@@ -1,0 +1,60 @@
+{
+  "slug": "factory-resetting-your-old-google-home-speaker-could-leave-it-unusable",
+  "title": "Factory resetting your old Google Home speaker could leave it unusable",
+  "subtitle": "✦ TL;DR Some first-generation Google Home and Google Home Mini speakers are failing to complete setup after a factory reset.",
+  "excerpt": "✦ TL;DR Some first-generation Google Home and Google Home Mini speakers are failing to complete setup after a factory reset.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2017/10/Google-Home-Mini-and-Max-Hands-On-2.jpg",
+  "imageAlt": "Factory resetting your old Google Home speaker could leave it unusable (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/google-home-mini-factory-reset-setup-bug-3750287/",
+  "keyTakeaways": [
+    "✦ TL;DR Some first-generation Google Home and Google Home Mini speakers are failing to complete setup after a factory reset.",
+    "Affected users encounter an authentication error in the Google Home app, preventing their speakers from connecting to their home Wi-Fi.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Some first-generation Google Home and Google Home Mini speakers are failing to complete setup after a factory reset. Affected users encounter an authentication error in the Google Home app, preventing their speakers from connecting to their home Wi-Fi.",
+        "Google Support has reportedly acknowledged the issue and escalated it to its engineering team, though a fix has yet to be announced. You might want to avoid factory resetting your old Google Home speakers , as users are reporting persistent issues with getting the speakers back up and running. By \"old,\" we mean the original Google Home and the first-generation Google Home Mini, both of which are running into authentication issues after being reset."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "new-dualsense-ps5-controller-listed-at-fcc-raising-hopes-of-tmr-solving-stic",
+  "title": "New DualSense PS5 controller listed at FCC, raising hopes of TMR solving stick drift",
+  "subtitle": "An unfamiliar DualSense PS5 controller with model number CFI-ZCT3 is now listed at the FCC.",
+  "excerpt": "An unfamiliar DualSense PS5 controller with model number CFI-ZCT3 is now listed at the FCC.",
+  "productName": "PS5",
+  "category": "Smart Home & Gear",
+  "subtopic": "Gaming Consoles",
+  "tags": [
+    "PS5",
+    "Gaming Consoles",
+    "Smart Home & Gear",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-24",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/DualSensePS5ControllerRevisionDec2026-q82-w672-h.webp",
+  "imageAlt": "New DualSense PS5 controller listed at FCC, raising hopes of TMR solving stick drift (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/New-DualSense-PS5-controller-listed-at-FCC-raising-hopes-of-TMR-solving-stick-drift.1487685.0.html",
+  "keyTakeaways": [
+    "An unfamiliar DualSense PS5 controller with model number CFI-ZCT3 is now listed at the FCC.",
+    "Previous revisions like CFI-ZCT2 boosted battery life but didn't solve analog stick drift.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "An unfamiliar DualSense PS5 controller with model number CFI-ZCT3 is now listed at the FCC. Previous revisions like CFI-ZCT2 boosted battery life but didn't solve analog stick drift.",
+        "Sony may swap the unreliable potentiometer for TMR or Hall effect magnetic sensors."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on PS5 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your PS5 serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Notebookcheck report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit PS5, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying PS5 so you know whether a permanent fix has rolled out."
+}

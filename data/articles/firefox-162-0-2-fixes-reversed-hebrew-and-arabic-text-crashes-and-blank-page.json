@@ -1,0 +1,61 @@
+{
+  "slug": "firefox-162-0-2-fixes-reversed-hebrew-and-arabic-text-crashes-and-blank-page",
+  "title": "Firefox 162.0.2 fixes reversed Hebrew and Arabic text, crashes and blank pages",
+  "subtitle": "Mozilla has released Firefox 162.",
+  "excerpt": "Mozilla has released Firefox 162.",
+  "productName": "Firefox",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Firefox",
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-22",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/12/firefox-162-0-2-release-notes-fixed-changed-unresolved-scaled.webp",
+  "imageAlt": "Firefox 162.0.2 fixes reversed Hebrew and Arabic text, crashes and blank pages (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/22/firefox-162-0-2-update/",
+  "keyTakeaways": [
+    "Mozilla has released Firefox 162.",
+    "2, and there's honestly not much to see here.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Mozilla has released Firefox 162. 2, and there's honestly not much to see here.",
+        "There are no new features this time, and the update is mostly behind-the-scenes work to make the browser run a bit smoother. According to the official release notes , version 162. 2 was first offered to Release channel users on December 21, 2026, less than a week after Firefox 162."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Firefox can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Firefox, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Firefox so you know whether a permanent fix has rolled out."
+}

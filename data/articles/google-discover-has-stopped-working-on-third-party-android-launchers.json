@@ -1,0 +1,60 @@
+{
+  "slug": "google-discover-has-stopped-working-on-third-party-android-launchers",
+  "title": "Google Discover has stopped working on third-party Android launchers",
+  "subtitle": "✦ TL;DR Google Discover feed has reportedly stopped loading on third-party Android launchers including Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher.",
+  "excerpt": "✦ TL;DR Google Discover feed has reportedly stopped loading on third-party Android launchers including Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher.",
+  "productName": "Android",
+  "category": "Phones",
+  "subtopic": "Android",
+  "tags": [
+    "Android",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-17",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2025/12/Google-Discover-minus-one-screen-on-the-Xiaomi-15-Ultra_4-scaled-e1766388182917-500w-260h.jpg",
+  "imageAlt": "Google Discover has stopped working on third-party Android launchers (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/google-discover-third-party-launchers-3747198/",
+  "keyTakeaways": [
+    "✦ TL;DR Google Discover feed has reportedly stopped loading on third-party Android launchers including Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher.",
+    "A recent Google app update appears to have broken the unofficial bridge that these launchers used, and Lawnchair's developer alleges the move is intentional.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Google Discover feed has reportedly stopped loading on third-party Android launchers including Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher. A recent Google app update appears to have broken the unofficial bridge that these launchers used, and Lawnchair's developer alleges the move is intentional.",
+        "Some users have figured workarounds, such as leaving the Google app beta or uninstalling latest update, but Google has yet to respond. Credit: Aamir Siddiqui / Android Authority For well over a decade, Google has offered a zero-screen news feed on Android phones. It began with Google Now on Android KitKat, was later renamed Feed, and was then reimagined as \"Discover\" in 2018 , where it remains on Android today."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Android can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Android, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Android so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "samsung-news-has-shut-down-and-one-ui-9-5-could-let-you-swap-to-google-disco",
+  "title": "Samsung News has shut down, and One UI 9.5 could let you swap to Google Discover with one tap",
+  "subtitle": "✦ TL;DR Samsung News has shut down, with the app discontinued in South Korea and India as of December 21, 2026.",
+  "excerpt": "✦ TL;DR Samsung News has shut down, with the app discontinued in South Korea and India as of December 21, 2026.",
+  "productName": "One UI 9.5",
+  "category": "Software & OS",
+  "subtopic": "Android Updates",
+  "tags": [
+    "One UI 9.5",
+    "Android Updates",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-22",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2026/03/Samsung-Galaxy-S26-Ultra-showing-One-UI-home-screen.jpg",
+  "imageAlt": "Samsung News has shut down, and One UI 9.5 could let you swap to Google Discover with one tap (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/samsung-news-discontinued-one-ui-9-5-google-discover-apk-teardown-3749155/",
+  "keyTakeaways": [
+    "✦ TL;DR Samsung News has shut down, with the app discontinued in South Korea and India as of December 21, 2026.",
+    "A prompt we found in One UI 9.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Samsung News has shut down, with the app discontinued in South Korea and India as of December 21, 2026. A prompt we found in One UI 9.",
+        "5 could set Google Discover as your media page in one tap, but Samsung hasn't announced it. The app's code suggests it will stop contacting Samsung's news servers on March 22, 2027, though an update could change that. Back in October, we reported that Samsung would discontinue Samsung News on December 21, 2026."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on One UI 9.5 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit One UI 9.5, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying One UI 9.5 so you know whether a permanent fix has rolled out."
+}

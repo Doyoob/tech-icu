@@ -1,0 +1,60 @@
+{
+  "slug": "nvidia-app-bug-reportedly-writes-about-30-gb-to-a-user-s-ssd-at-startup-afte",
+  "title": "Nvidia app bug reportedly writes about 30 GB to a user's SSD at startup after a single screenshot",
+  "subtitle": "A single screenshot can reportedly make the Nvidia app's overlay re-index its whole gallery the next time it starts.",
+  "excerpt": "A single screenshot can reportedly make the Nvidia app's overlay re-index its whole gallery the next time it starts.",
+  "productName": "Gaming & GPUs",
+  "category": "Laptops & PC",
+  "subtopic": "Gaming & GPUs",
+  "tags": [
+    "Gaming & GPUs",
+    "Laptops & PC",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-24",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/nvidia-app-overlay-ssd-writes-q82-w672-h.webp",
+  "imageAlt": "Nvidia app bug reportedly writes about 30 GB to a user's SSD at startup after a single screenshot (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/Nvidia-app-bug-reportedly-writes-about-30-GB-to-a-user-s-SSD-at-startup-after-a-single-screenshot.1487511.0.html",
+  "keyTakeaways": [
+    "A single screenshot can reportedly make the Nvidia app's overlay re-index its whole gallery the next time it starts.",
+    "On a PC with about 27,000 files, one re-index took about 40 minutes, and the user estimates around 30 GB of SSD writes per launch.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "A single screenshot can reportedly make the Nvidia app's overlay re-index its whole gallery the next time it starts. On a PC with about 27,000 files, one re-index took about 40 minutes, and the user estimates around 30 GB of SSD writes per launch.",
+        "Affected Gaming & GPUs owners should review the full technical details and any official workarounds published by Notebookcheck before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Gaming & GPUs can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Gaming & GPUs serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Notebookcheck report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Gaming & GPUs, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying Gaming & GPUs so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "missing-arc-this-open-source-mac-browser-carries-the-torch-with-built-in-ai",
+  "title": "Missing Arc? This open-source Mac browser carries the torch with built-in AI",
+  "subtitle": "Dew is the closest thing I've used to Arc since Arc started heading for the exit .",
+  "excerpt": "Dew is the closest thing I've used to Arc since Arc started heading for the exit .",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-11",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/12/dew-browser-featured-768x403.webp",
+  "imageAlt": "Missing Arc? This open-source Mac browser carries the torch with built-in AI (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/11/dew-browser-arc-clone-with-ai/",
+  "keyTakeaways": [
+    "Dew is the closest thing I've used to Arc since Arc started heading for the exit .",
+    "It's a Mac browser from Computer Agent Labs, and after a full week of using it as my daily driver, I can say it carries over just about everything I'd want from Arc, with AI added on top.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Dew is the closest thing I've used to Arc since Arc started heading for the exit . It's a Mac browser from Computer Agent Labs, and after a full week of using it as my daily driver, I can say it carries over just about everything I'd want from Arc, with AI added on top.",
+        "Right now it only runs on Macs with Apple silicon and macOS 15 or later. The site says Windows and Linux versions are coming very soon, but there's no Intel Mac build planned. The download is free, and Dew runs Chromium and WebKit side by side."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "modders-use-ai-assisted-custom-firmware-to-fix-gigabyte-and-msi-oled-monitor",
+  "title": "Modders use AI-assisted custom firmware to fix Gigabyte and MSI OLED monitor issues",
+  "subtitle": "The first of these projects comes from Redditor babalenong, who was becoming increasingly annoyed at their Gigabyte MO27Q28G monitor gradually dimming during the particularly da...",
+  "excerpt": "The first of these projects comes from Redditor babalenong, who was becoming increasingly annoyed at their Gigabyte MO27Q28G monitor gradually dimming during the particularly dark early stages of Path of Exi...",
+  "productName": "Monitors & Storage",
+  "category": "Laptops & PC",
+  "subtopic": "Monitors & Storage",
+  "tags": [
+    "Monitors & Storage",
+    "Laptops & PC",
+    "TechSpot"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-28-ts3_thumbs-17e.jpg",
+  "imageAlt": "Modders use AI-assisted custom firmware to fix Gigabyte and MSI OLED monitor issues (TechSpot)",
+  "imageCaption": "Photo via TechSpot.",
+  "sourceName": "TechSpot",
+  "sourceUrl": "https://www.techspot.com/news/115127-modders-use-ai-assisted-custom-firmware-fix-dimming.html",
+  "keyTakeaways": [
+    "The first of these projects comes from Redditor babalenong, who was becoming increasingly annoyed at their Gigabyte MO27Q28G monitor gradually dimming during the particularly dark early stages of Path of Exile 2.",
+    "Impacts Monitors & Storage users in the Laptops & PC (Monitors & Storage) category.",
+    "Full original reporting and updates are linked directly from TechSpot below."
+  ],
+  "sections": [
+    {
+      "heading": "What TechSpot is reporting",
+      "paragraphs": [
+        "The first of these projects comes from Redditor babalenong, who was becoming increasingly annoyed at their Gigabyte MO27Q28G monitor gradually dimming during the particularly dark early stages of Path of Exile 2.",
+        "Affected Monitors & Storage owners should review the full technical details and any official workarounds published by TechSpot before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Monitors & Storage can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original TechSpot report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original TechSpot coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Monitors & Storage, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at TechSpot before updating or buying Monitors & Storage so you know whether a permanent fix has rolled out."
+}

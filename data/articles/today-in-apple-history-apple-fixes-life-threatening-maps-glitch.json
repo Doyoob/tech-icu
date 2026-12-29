@@ -1,0 +1,60 @@
+{
+  "slug": "today-in-apple-history-apple-fixes-life-threatening-maps-glitch",
+  "title": "Today in Apple history: Apple fixes 'life-threatening' Maps glitch",
+  "subtitle": "On December 10, 2012, Cupertino corrected an Apple Maps glitch that caused motorists in Australia to get stranded in the middle of nowhere.",
+  "excerpt": "On December 10, 2012, Cupertino corrected an Apple Maps glitch that caused motorists in Australia to get stranded in the middle of nowhere.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Cult of Mac"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-10",
+  "readTimeMinutes": 2,
+  "image": "https://www.cultofmac.com/wp-content/uploads/2025/12/Pink-Lakes-at-Murray-Sunset-National-Park.jpg",
+  "imageAlt": "Today in Apple history: Apple fixes 'life-threatening' Maps glitch (Cult of Mac)",
+  "imageCaption": "Photo via Cult of Mac.",
+  "sourceName": "Cult of Mac",
+  "sourceUrl": "https://www.cultofmac.com/apple-history/life-threatening-apple-maps-error",
+  "keyTakeaways": [
+    "On December 10, 2012, Cupertino corrected an Apple Maps glitch that caused motorists in Australia to get stranded in the middle of nowhere.",
+    "(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.",
+    "Full original reporting and updates are linked directly from Cult of Mac below."
+  ],
+  "sections": [
+    {
+      "heading": "What Cult of Mac is reporting",
+      "paragraphs": [
+        "On December 10, 2012, Cupertino corrected an Apple Maps glitch that caused motorists in Australia to get stranded in the middle of nowhere. (via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.",
+        "Affected Apps & Security owners should review the full technical details and any official workarounds published by Cult of Mac before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Cult of Mac report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Cult of Mac coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Cult of Mac before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

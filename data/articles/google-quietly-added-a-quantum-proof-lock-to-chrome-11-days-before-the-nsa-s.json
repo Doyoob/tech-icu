@@ -1,0 +1,61 @@
+{
+  "slug": "google-quietly-added-a-quantum-proof-lock-to-chrome-11-days-before-the-nsa-s",
+  "title": "Google quietly added a quantum-proof lock to Chrome 11 days before the NSA's warning",
+  "subtitle": "Google changed how Chrome checks one of its own security locks on November 21, and XDA Developers only spotted it while digging through Chromium's public code reviews.",
+  "excerpt": "Google changed how Chrome checks one of its own security locks on November 21, and XDA Developers only spotted it while digging through Chromium's public code reviews.",
+  "productName": "Chrome",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Chrome",
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-07",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/12/chrome-encryption-featured-768x403.webp",
+  "imageAlt": "Google quietly added a quantum-proof lock to Chrome 11 days before the NSA's warning (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/07/google-rushed-chrome-signing-key-change-before-nsa-warning/",
+  "keyTakeaways": [
+    "Google changed how Chrome checks one of its own security locks on November 21, and XDA Developers only spotted it while digging through Chromium's public code reviews.",
+    "The timing stands out now that the NSA is pushing everyone toward quantum-proof encryption.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Google changed how Chrome checks one of its own security locks on November 21, and XDA Developers only spotted it while digging through Chromium's public code reviews. The timing stands out now that the NSA is pushing everyone toward quantum-proof encryption.",
+        "The agency's December 2 warning said frontier AI companies had disclosed discoveries that affect some of today's encryption, without naming which. Google's change came eleven days earlier, and it hasn't said whether the two are connected. What Google actually changed Chrome has a system called Variations that lets Google switch features on and off without sending you an update."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Chrome can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Chrome, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Chrome so you know whether a permanent fix has rolled out."
+}

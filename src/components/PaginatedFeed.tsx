@@ -69,6 +69,7 @@ export function PaginatedFeed({
                       src={article.image}
                       alt={article.imageAlt}
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                     />
                   </div>

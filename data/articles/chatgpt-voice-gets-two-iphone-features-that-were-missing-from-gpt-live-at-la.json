@@ -1,0 +1,60 @@
+{
+  "slug": "chatgpt-voice-gets-two-iphone-features-that-were-missing-from-gpt-live-at-la",
+  "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+  "subtitle": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+  "excerpt": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+  "productName": "iPhone",
+  "category": "Phones",
+  "subtopic": "iPhone",
+  "tags": [
+    "iPhone",
+    "Phones",
+    "9to5Mac"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-18",
+  "readTimeMinutes": 2,
+  "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-voice-iphone-screen-sharing-gpt-live-1-2.webp?w=1600",
+  "imageAlt": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch (9to5Mac)",
+  "imageCaption": "Photo via 9to5Mac.",
+  "sourceName": "9to5Mac",
+  "sourceUrl": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+  "keyTakeaways": [
+    "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+    "With today's ChatGPT Voice update , ChatGPT can follow along with what's on your screen or in front of your camera even as it's talking to you.",
+    "Full original reporting and updates are linked directly from 9to5Mac below."
+  ],
+  "sections": [
+    {
+      "heading": "What 9to5Mac is reporting",
+      "paragraphs": [
+        "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone. With today's ChatGPT Voice update , ChatGPT can follow along with what's on your screen or in front of your camera even as it's talking to you.",
+        "Affected iPhone owners should review the full technical details and any official workarounds published by 9to5Mac before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on iPhone can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your iPhone serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original 9to5Mac report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit iPhone, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at 9to5Mac before updating or buying iPhone so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "google-fixes-gemini-privacy-flaw-that-could-have-exposed-your-chat-titles-to",
+  "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+  "subtitle": "✦ TL;DR Google has fixed a Gemini flaw that let outsiders see other users' chat titles, though not the full conversations.",
+  "excerpt": "✦ TL;DR Google has fixed a Gemini flaw that let outsiders see other users' chat titles, though not the full conversations.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-21",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/pixel-phone-showing-gemini-temporary-incognito-chat-button.jpg",
+  "imageAlt": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+  "keyTakeaways": [
+    "✦ TL;DR Google has fixed a Gemini flaw that let outsiders see other users' chat titles, though not the full conversations.",
+    "The bug came from Gemini task update notifications being marked public, so a request without a chat ID returned other users' updates.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Google has fixed a Gemini flaw that let outsiders see other users' chat titles, though not the full conversations. The bug came from Gemini task update notifications being marked public, so a request without a chat ID returned other users' updates.",
+        "A stable pseudonymous identifier could have let an observer track one account's activity over time. Privacy is a big part of many discussion surrounding AI , and users need to feel secure that their information isn't ending up where it shouldn't - unfortunately, though, it looks like Gemini may have inadvertently been exposing the titles of your chats to anyone who was watching. Security researcher Paul Koeck details his discovery , which ultimately ended up netting him a $31,337 bounty from Google's Vulnerability Reward Program - one of the highest payouts available , reserved for particularly severe issues."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-windows-11-and",
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "subtitle": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yes...",
+  "excerpt": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+  "productName": "Windows 11",
+  "category": "Software & OS",
+  "subtopic": "Windows 11",
+  "tags": [
+    "Windows 11",
+    "Software & OS",
+    "The Hacker News"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-24",
+  "readTimeMinutes": 2,
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+  "imageAlt": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server (The Hacker News)",
+  "imageCaption": "Photo via The Hacker News.",
+  "sourceName": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "keyTakeaways": [
+    "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+    "An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+    "Full original reporting and updates are linked directly from The Hacker News below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Hacker News is reporting",
+      "paragraphs": [
+        "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+        "Affected Windows 11 owners should review the full technical details and any official workarounds published by The Hacker News before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Hacker News report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Hacker News coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Hacker News before updating or buying Windows 11 so you know whether a permanent fix has rolled out."
+}

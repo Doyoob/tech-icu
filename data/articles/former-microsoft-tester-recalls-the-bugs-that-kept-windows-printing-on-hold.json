@@ -1,0 +1,60 @@
+{
+  "slug": "former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold",
+  "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+  "subtitle": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality.",
+  "excerpt": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "The Register"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-27",
+  "readTimeMinutes": 2,
+  "image": "https://image.theregister.com/?imageId=254867&width=800",
+  "imageAlt": "Former Microsoft tester recalls the bugs that kept Windows printing on hold (The Register)",
+  "imageCaption": "Photo via The Register.",
+  "sourceName": "The Register",
+  "sourceUrl": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+  "keyTakeaways": [
+    "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality.",
+    "If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer.",
+    "Full original reporting and updates are linked directly from The Register below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Register is reporting",
+      "paragraphs": [
+        "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer.",
+        "Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. \"We had a boatload of testers that were pounding on Windows every day, he recalls. \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Register report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Register coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Register before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

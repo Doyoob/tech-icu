@@ -1,0 +1,60 @@
+{
+  "slug": "apple-explains-how-to-prevent-iphone-duo-display-and-hinge-damage",
+  "title": "Apple Explains How to Prevent iPhone Duo Display and Hinge Damage",
+  "subtitle": "Apple has published a new iPhone Duo support document explaining how users should clean, handle, and protect their foldable iPhone.",
+  "excerpt": "Apple has published a new iPhone Duo support document explaining how users should clean, handle, and protect their foldable iPhone.",
+  "productName": "iPhone",
+  "category": "Phones",
+  "subtopic": "iPhone",
+  "tags": [
+    "iPhone",
+    "Phones",
+    "The Mac Observer"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-23",
+  "readTimeMinutes": 2,
+  "image": "https://www.macobserver.com/wp-content/uploads/2026/10/Apple-Confirms-iPhone-Duo-Display-Issue-Offers-Replacements.jpg",
+  "imageAlt": "Apple Explains How to Prevent iPhone Duo Display and Hinge Damage (The Mac Observer)",
+  "imageCaption": "Photo via The Mac Observer.",
+  "sourceName": "The Mac Observer",
+  "sourceUrl": "https://www.macobserver.com/news/apple-explains-how-to-prevent-iphone-duo-display-and-hinge-damage/",
+  "keyTakeaways": [
+    "Apple has published a new iPhone Duo support document explaining how users should clean, handle, and protect their foldable iPhone.",
+    "Published on December 22, the guide focuses on maintaining the nano-texture inner display and precision hinge while outlining several precautions to prevent accidental damage.",
+    "Full original reporting and updates are linked directly from The Mac Observer below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Mac Observer is reporting",
+      "paragraphs": [
+        "Apple has published a new iPhone Duo support document explaining how users should clean, handle, and protect their foldable iPhone. Published on December 22, the guide focuses on maintaining the nano-texture inner display and precision hinge while outlining several precautions to prevent accidental damage.",
+        "The recommendations come nearly two months after Apple acknowledged inner display [..."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on iPhone can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your iPhone serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original The Mac Observer report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit iPhone, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Mac Observer before updating or buying iPhone so you know whether a permanent fix has rolled out."
+}

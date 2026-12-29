@@ -1,0 +1,61 @@
+{
+  "slug": "mozilla-used-openai-s-gpt-6-cyber-to-find-146-firefox-bugs-in-three-weeks",
+  "title": "Mozilla used OpenAI's GPT-6 Cyber to find 146 Firefox bugs in three weeks",
+  "subtitle": "Mozilla says it used OpenAI's GPT-6 Cyber model to find 146 bugs in current Firefox code in about three weeks, and 17 of them were rated high-severity.",
+  "excerpt": "Mozilla says it used OpenAI's GPT-6 Cyber model to find 146 bugs in current Firefox code in about three weeks, and 17 of them were rated high-severity.",
+  "productName": "Firefox",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Firefox",
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-13",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/09/firefox-156-featured-768x403.webp",
+  "imageAlt": "Mozilla used OpenAI's GPT-6 Cyber to find 146 Firefox bugs in three weeks (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/13/mozilla-openai-gpt-6-cyber-146-firefox-bugs/",
+  "keyTakeaways": [
+    "Mozilla says it used OpenAI's GPT-6 Cyber model to find 146 bugs in current Firefox code in about three weeks, and 17 of them were rated high-severity.",
+    "The numbers come from an OpenAI customer story published on December 11, so they're Mozilla's own count as relayed by OpenAI.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Mozilla says it used OpenAI's GPT-6 Cyber model to find 146 bugs in current Firefox code in about three weeks, and 17 of them were rated high-severity. The numbers come from an OpenAI customer story published on December 11, so they're Mozilla's own count as relayed by OpenAI.",
+        "Mozilla built its own workflow around the model. Each target goes to an agent running in its own virtual machine, with access to Firefox's source code and Mozilla's fuzzing tools. The agent has to prove its theory, for example by producing a test case that actually crashes Firefox."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Firefox can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Firefox, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Firefox so you know whether a permanent fix has rolled out."
+}

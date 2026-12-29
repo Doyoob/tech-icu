@@ -1,0 +1,60 @@
+{
+  "slug": "nothing-s-ceo-is-looking-for-phone-owners-to-help-solve-battery-problem",
+  "title": "Nothing's CEO is looking for phone owners to help solve battery problem",
+  "subtitle": "Nothing CEO Carl Pei is investigating reports of a battery-drain issue on two Nothing Phone models, and is looking for affected owners to help.",
+  "excerpt": "Nothing CEO Carl Pei is investigating reports of a battery-drain issue on two Nothing Phone models, and is looking for affected owners to help.",
+  "productName": "Android",
+  "category": "Phones",
+  "subtopic": "Android",
+  "tags": [
+    "Android",
+    "Phones",
+    "MobileSyrup"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://images2026.mobilesyrup.com/uploads/2026/03/nothing-4a-pro-header-scaled.jpg",
+  "imageAlt": "Nothing's CEO is looking for phone owners to help solve battery problem (MobileSyrup)",
+  "imageCaption": "Photo via MobileSyrup.",
+  "sourceName": "MobileSyrup",
+  "sourceUrl": "https://mobilesyrup.com/2026/12/28/nothings-ceo-is-looking-for-phone-owners-to-help-solve-battery-problem/",
+  "keyTakeaways": [
+    "Nothing CEO Carl Pei is investigating reports of a battery-drain issue on two Nothing Phone models, and is looking for affected owners to help.",
+    "In a post on the Nothing community forum, Pei asked Nothing Phone 3a and 4a owners experiencing excessive overnight battery drain to \"try this over three nights\" to see if it [...",
+    "Full original reporting and updates are linked directly from MobileSyrup below."
+  ],
+  "sections": [
+    {
+      "heading": "What MobileSyrup is reporting",
+      "paragraphs": [
+        "Nothing CEO Carl Pei is investigating reports of a battery-drain issue on two Nothing Phone models, and is looking for affected owners to help. In a post on the Nothing community forum, Pei asked Nothing Phone 3a and 4a owners experiencing excessive overnight battery drain to \"try this over three nights\" to see if it [...",
+        "Affected Android owners should review the full technical details and any official workarounds published by MobileSyrup before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Android can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Android serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original MobileSyrup report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Android, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at MobileSyrup before updating or buying Android so you know whether a permanent fix has rolled out."
+}

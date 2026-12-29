@@ -1,0 +1,60 @@
+{
+  "slug": "asus-advises-owners-of-239-older-laptop-models-to-stop-using-them-over-touch",
+  "title": "Asus advises owners of 239 older laptop models to stop using them over touchpad driver flaw",
+  "subtitle": "Zenbook and Transformer Book models and even a water-cooled ROG laptop are on the list.",
+  "excerpt": "Zenbook and Transformer Book models and even a water-cooled ROG laptop are on the list.",
+  "productName": "Windows Laptops",
+  "category": "Laptops & PC",
+  "subtopic": "Windows Laptops",
+  "tags": [
+    "Windows Laptops",
+    "Laptops & PC",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/asus-zenbook-ux305-touchpad-driver-flaw-q82-w672-h.webp",
+  "imageAlt": "Asus advises owners of 239 older laptop models to stop using them over touchpad driver flaw (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/Asus-advises-owners-of-239-older-laptop-models-to-stop-using-them-over-touchpad-driver-flaw.1491388.0.html",
+  "keyTakeaways": [
+    "Zenbook and Transformer Book models and even a water-cooled ROG laptop are on the list.",
+    "The touchpad driver behind the problem no longer receives updates, but Asus offers a small tool that removes the risky files.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "Zenbook and Transformer Book models and even a water-cooled ROG laptop are on the list. The touchpad driver behind the problem no longer receives updates, but Asus offers a small tool that removes the risky files.",
+        "Affected Windows Laptops owners should review the full technical details and any official workarounds published by Notebookcheck before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows Laptops can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Notebookcheck report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Notebookcheck coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows Laptops, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying Windows Laptops so you know whether a permanent fix has rolled out."
+}

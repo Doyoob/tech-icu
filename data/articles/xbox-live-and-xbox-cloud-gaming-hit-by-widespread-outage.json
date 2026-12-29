@@ -1,0 +1,61 @@
+{
+  "slug": "xbox-live-and-xbox-cloud-gaming-hit-by-widespread-outage",
+  "title": "Xbox Live and Xbox Cloud Gaming hit by widespread outage",
+  "subtitle": "Microsoft confirms a major Xbox sign-in outage on December 22, affecting consoles, PC, mobile, and Cloud Gaming under incident 4667 with no estimated fix time yet.",
+  "excerpt": "Microsoft confirms a major Xbox sign-in outage on December 22, affecting consoles, PC, mobile, and Cloud Gaming under incident 4667 with no estimated fix time yet.",
+  "productName": "Xbox Live",
+  "category": "Smart Home & Gear",
+  "subtopic": "Gaming Consoles",
+  "tags": [
+    "Xbox Live",
+    "Gaming Consoles",
+    "Smart Home & Gear",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-22",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/Xbox-outage-q82-w672-h.webp",
+  "imageAlt": "Xbox Live and Xbox Cloud Gaming hit by widespread outage (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/Xbox-Live-and-Xbox-Cloud-Gaming-hit-by-widespread-outage.1486281.0.html",
+  "keyTakeaways": [
+    "Microsoft confirms a major Xbox sign-in outage on December 22, affecting consoles, PC, mobile, and Cloud Gaming under incident 4667 with no estimated fix time yet.",
+    "Impacts Xbox Live users in the Smart Home & Gear (Gaming Consoles) category.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "Microsoft confirms a major Xbox sign-in outage on December 22, affecting consoles, PC, mobile, and Cloud Gaming under incident 4667 with no estimated fix time yet.",
+        "Affected Xbox Live owners should review the full technical details and any official workarounds published by Notebookcheck before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Xbox Live can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Notebookcheck report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Notebookcheck coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Xbox Live, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying Xbox Live so you know whether a permanent fix has rolled out."
+}

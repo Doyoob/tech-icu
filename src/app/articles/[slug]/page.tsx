@@ -130,6 +130,7 @@ export default async function NewsArticlePage({ params }: PageProps) {
               <img
                 src={article.image}
                 alt={article.imageAlt}
+                referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -296,6 +297,7 @@ export default async function NewsArticlePage({ params }: PageProps) {
                       src={rel.image}
                       alt={rel.imageAlt}
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                     />
                   </div>

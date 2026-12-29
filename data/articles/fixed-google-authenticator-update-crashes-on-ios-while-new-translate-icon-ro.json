@@ -1,0 +1,60 @@
+{
+  "slug": "fixed-google-authenticator-update-crashes-on-ios-while-new-translate-icon-ro",
+  "title": "[Fixed] Google Authenticator update crashes on iOS, while new Translate icon rolls out",
+  "subtitle": "Today's update to Google Authenticator for iOS is crashing the two-factor authentication (2FA) app.",
+  "excerpt": "Today's update to Google Authenticator for iOS is crashing the two-factor authentication (2FA) app.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "9to5Google"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-01",
+  "readTimeMinutes": 2,
+  "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/11/Google-Authenticator-cover.jpg?quality=82&strip=all&w=1600",
+  "imageAlt": "[Fixed] Google Authenticator update crashes on iOS, while new Translate icon rolls out (9to5Google)",
+  "imageCaption": "Photo via 9to5Google.",
+  "sourceName": "9to5Google",
+  "sourceUrl": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+  "keyTakeaways": [
+    "Today's update to Google Authenticator for iOS is crashing the two-factor authentication (2FA) app.",
+    "Meanwhile, Google Translate has received its new gradient icon on iOS.",
+    "Full original reporting and updates are linked directly from 9to5Google below."
+  ],
+  "sections": [
+    {
+      "heading": "What 9to5Google is reporting",
+      "paragraphs": [
+        "Today's update to Google Authenticator for iOS is crashing the two-factor authentication (2FA) app. Meanwhile, Google Translate has received its new gradient icon on iOS.",
+        "Affected Apps & Security owners should review the full technical details and any official workarounds published by 9to5Google before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original 9to5Google report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original 9to5Google coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at 9to5Google before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

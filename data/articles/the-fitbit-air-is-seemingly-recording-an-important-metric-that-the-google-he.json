@@ -1,0 +1,60 @@
+{
+  "slug": "the-fitbit-air-is-seemingly-recording-an-important-metric-that-the-google-he",
+  "title": "The Fitbit Air is seemingly recording an important metric that the Google Health app won't show you",
+  "subtitle": "An owner's export shows minute-by-minute breathing readings.",
+  "excerpt": "An owner's export shows minute-by-minute breathing readings.",
+  "productName": "Smartwatches",
+  "category": "Audio & Wearables",
+  "subtopic": "Smartwatches",
+  "tags": [
+    "Smartwatches",
+    "Audio & Wearables",
+    "PhoneArena"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://m-cdn.phonearena.com/images/article/185826-two/The-Fitbit-Air-is-seemingly-recording-an-important-metric-that-the-Google-Health-app-wont-show-you.webp?1798502489",
+  "imageAlt": "The Fitbit Air is seemingly recording an important metric that the Google Health app won't show you (PhoneArena)",
+  "imageCaption": "Photo via PhoneArena.",
+  "sourceName": "PhoneArena",
+  "sourceUrl": "https://www.phonearena.com/news/the-fitbit-air-is-seemingly-recording-an-important-metric-that-the-google-health-app-wont-show-you_id185826",
+  "keyTakeaways": [
+    "An owner's export shows minute-by-minute breathing readings.",
+    "Impacts Smartwatches users in the Audio & Wearables (Smartwatches) category.",
+    "Full original reporting and updates are linked directly from PhoneArena below."
+  ],
+  "sections": [
+    {
+      "heading": "What PhoneArena is reporting",
+      "paragraphs": [
+        "An owner's export shows minute-by-minute breathing readings.",
+        "Affected Smartwatches owners should review the full technical details and any official workarounds published by PhoneArena before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Smartwatches can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PhoneArena report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PhoneArena coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Smartwatches, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PhoneArena before updating or buying Smartwatches so you know whether a permanent fix has rolled out."
+}

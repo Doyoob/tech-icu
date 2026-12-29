@@ -1,0 +1,60 @@
+{
+  "slug": "bsod-calls-timeout-on-basketball-machine",
+  "title": "BSOD calls timeout on basketball machine",
+  "subtitle": "Today's bork is a reminder to patch .",
+  "excerpt": "Today's bork is a reminder to patch .",
+  "productName": "Windows 11",
+  "category": "Software & OS",
+  "subtopic": "Windows 11",
+  "tags": [
+    "Windows 11",
+    "Software & OS",
+    "The Register"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-24",
+  "readTimeMinutes": 2,
+  "image": "https://image.theregister.com/?imageId=5318393&width=800",
+  "imageAlt": "BSOD calls timeout on basketball machine (The Register)",
+  "imageCaption": "Photo via The Register.",
+  "sourceName": "The Register",
+  "sourceUrl": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+  "keyTakeaways": [
+    "Today's bork is a reminder to patch .",
+    "NET, or to get your ball in the net.",
+    "Full original reporting and updates are linked directly from The Register below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Register is reporting",
+      "paragraphs": [
+        "Today's bork is a reminder to patch . NET, or to get your ball in the net.",
+        "Spotted by eagle-eyed Register reader Mike, from the UK county of Hertfordshire, a basketball game has disgraced itself rather spectacularly in a Northern European hotel. Where there should be encouragement for children and adults alike to part with hard-earned cash, or graphics to track progress, there is instead an unmistakable blue screen with all-too-familiar white text. Of course, we say familiar, but this particular blue-screen variant has long since been removed from modern Windows versions, meaning something like Windows 7 (or an embedded version) is running behind the scenes."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Register report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Register coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Register before updating or buying Windows 11 so you know whether a permanent fix has rolled out."
+}

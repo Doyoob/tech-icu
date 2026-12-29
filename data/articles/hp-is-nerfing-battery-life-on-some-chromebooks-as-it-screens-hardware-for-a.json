@@ -1,0 +1,61 @@
+{
+  "slug": "hp-is-nerfing-battery-life-on-some-chromebooks-as-it-screens-hardware-for-a",
+  "title": "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
+  "subtitle": "✦ TL;DR HP is limiting battery capacity to 50% on some Fortis Chromebooks after a stray manufacturing screw caused two thermal incidents.",
+  "excerpt": "✦ TL;DR HP is limiting battery capacity to 50% on some Fortis Chromebooks after a stray manufacturing screw caused two thermal incidents.",
+  "productName": "Chrome",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Chrome",
+    "Apps & Security",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-21",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2023/01/HP-Dragonfly-Pro-14-Windows-laptop-at-CES-2023-2.jpg",
+  "imageAlt": "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/hp-chromebook-battery-fire-3748943/",
+  "keyTakeaways": [
+    "✦ TL;DR HP is limiting battery capacity to 50% on some Fortis Chromebooks after a stray manufacturing screw caused two thermal incidents.",
+    "The extra screw can get stuck against the battery and slowly damage it, so HP must physically inspect possibly affected Chromebooks.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR HP is limiting battery capacity to 50% on some Fortis Chromebooks after a stray manufacturing screw caused two thermal incidents. The extra screw can get stuck against the battery and slowly damage it, so HP must physically inspect possibly affected Chromebooks.",
+        "Many of the laptops belong to schools, and some districts are collecting them, with no word yet on how long checks will take. HP introduced its Fortis series of Windows and Chromebook laptops back in 2022. Earlier this year, the company was made aware of two \"thermal incidents\" involving Fortis G1m and Fortis Flip G1m Chromebooks."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Chrome can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Chrome serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Android Authority report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Chrome, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Chrome so you know whether a permanent fix has rolled out."
+}

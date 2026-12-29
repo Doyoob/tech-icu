@@ -1,0 +1,60 @@
+{
+  "slug": "windows-11-kb5143579-emergency-update-released-and-you-shouldn-t-miss-this-o",
+  "title": "Windows 11 KB5143579 emergency update released, and you shouldn't miss this one, as Microsoft warns attackers are already exploiting the critical IIS flaw it fixes",
+  "subtitle": "Windows 11 KB5143579 is now rolling out, and it will install automatically on all PCs.",
+  "excerpt": "Windows 11 KB5143579 is now rolling out, and it will install automatically on all PCs.",
+  "productName": "Windows 11",
+  "category": "Software & OS",
+  "subtopic": "Windows 11",
+  "tags": [
+    "Windows 11",
+    "Software & OS",
+    "Windows Latest"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-11",
+  "readTimeMinutes": 2,
+  "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/2026-12-Security-Update-KB5143579-26300.10251.jpg",
+  "imageAlt": "Windows 11 KB5143579 emergency update released, and you shouldn't miss this one, as Microsoft warns attackers are already exploiting the critical IIS flaw it fixes (Windows Latest)",
+  "imageCaption": "Photo via Windows Latest.",
+  "sourceName": "Windows Latest",
+  "sourceUrl": "https://www.windowslatest.com/2026/12/11/windows-11-kb5143579-emergency-update-released-and-you-shouldnt-miss-this-one-as-microsoft-warns-attackers-are-already-exploiting-the-critical-iis-flaw-it-fixes/",
+  "keyTakeaways": [
+    "Windows 11 KB5143579 is now rolling out, and it will install automatically on all PCs.",
+    "I don't recommend skipping this out-of-band (emergency) update, as it patches a critical zero-day that attackers are already exploiting in Internet Information Services (IIS), Microsoft's web server for Windows.",
+    "Full original reporting and updates are linked directly from Windows Latest below."
+  ],
+  "sections": [
+    {
+      "heading": "What Windows Latest is reporting",
+      "paragraphs": [
+        "Windows 11 KB5143579 is now rolling out, and it will install automatically on all PCs. I don't recommend skipping this out-of-band (emergency) update, as it patches a critical zero-day that attackers are already exploiting in Internet Information Services (IIS), Microsoft's web server for Windows.",
+        "On Windows 11 26H2, the update is titled \"2026-12 Security Update (KB5143579) (26300. 10251)\" and replaces the original December 2026 Patch Tuesday update (KB5135566) . Since it's cumulative, you can go straight to this release if you missed Tuesday's Windows update."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Windows Latest report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Windows Latest coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Windows Latest before updating or buying Windows 11 so you know whether a permanent fix has rolled out."
+}

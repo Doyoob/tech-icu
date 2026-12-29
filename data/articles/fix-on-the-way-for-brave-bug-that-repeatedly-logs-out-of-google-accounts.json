@@ -1,0 +1,60 @@
+{
+  "slug": "fix-on-the-way-for-brave-bug-that-repeatedly-logs-out-of-google-accounts",
+  "title": "Fix on the way for Brave bug that repeatedly logs out of Google accounts",
+  "subtitle": "Brave has a fix for the annoying bug that keeps signing people out of their Google accounts every few hours, although for now it only exists in the Nightly channel.",
+  "excerpt": "Brave has a fix for the annoying bug that keeps signing people out of their Google accounts every few hours, although for now it only exists in the Nightly channel.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-14",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/12/brave-github-collaborator-dbsc-third-party-ephemeral-storage-cause.webp",
+  "imageAlt": "Fix on the way for Brave bug that repeatedly logs out of Google accounts (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/14/brave-google-accounts-logout-fix-dbsc/",
+  "keyTakeaways": [
+    "Brave has a fix for the annoying bug that keeps signing people out of their Google accounts every few hours, although for now it only exists in the Nightly channel.",
+    "The change landed through a pull request on Brave's GitHub that was merged on December 7.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Brave has a fix for the annoying bug that keeps signing people out of their Google accounts every few hours, although for now it only exists in the Nightly channel. The change landed through a pull request on Brave's GitHub that was merged on December 7.",
+        "The problem has been around since at least mid-November, when a user filed a bug report saying their Google account kept getting logged out on Brave 1. This week it blew up on the Brave subreddit too. One user said Google and Gmail were logging them out every hour while YouTube stayed signed in, and another commenter said the only thing that helped was allowing all third-party cookies, which they always keep off."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "google-rolls-out-new-chrome-159-update-with-16-security-fixes-including-a-cr",
+  "title": "Google rolls out new Chrome 159 update with 16 security fixes, including a critical File API flaw",
+  "subtitle": "Google has pushed out another Chrome security update, and this one fixes a Critical flaw in its File API.",
+  "excerpt": "Google has pushed out another Chrome security update, and this one fixes a Critical flaw in its File API.",
+  "productName": "Chrome",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Chrome",
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-18",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/09/chrome-update-security-fix-featured-768x403.webp",
+  "imageAlt": "Google rolls out new Chrome 159 update with 16 security fixes, including a critical File API flaw (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/18/chrome-159-16-security-fixes/",
+  "keyTakeaways": [
+    "Google has pushed out another Chrome security update, and this one fixes a Critical flaw in its File API.",
+    "Just a day after we covered the Chrome 159 update with 236 security fixes , the Chrome Releases blog announced that desktop Chrome has moved to version 159.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "Google has pushed out another Chrome security update, and this one fixes a Critical flaw in its File API. Just a day after we covered the Chrome 159 update with 236 security fixes , the Chrome Releases blog announced that desktop Chrome has moved to version 159.",
+        "113 on Windows and Mac and 159. It is rolling out over the coming days and weeks and brings 16 security fixes. The most serious of the bunch is CVE-2026-155242, a use after free bug in FileAPI that Google rates Critical."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Chrome can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Chrome, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying Chrome so you know whether a permanent fix has rolled out."
+}

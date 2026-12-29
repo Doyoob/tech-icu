@@ -1,0 +1,60 @@
+{
+  "slug": "i-gave-chatgpt-skydive-control-of-my-mac-and-now-i-can-t-stop-using-it",
+  "title": "I gave ChatGPT Skydive control of my Mac, and now I can't stop using it",
+  "subtitle": "AI chatbots have evolved quite a bit over the past couple of years.",
+  "excerpt": "AI chatbots have evolved quite a bit over the past couple of years.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-22",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/skydive-hands-on-1.jpg",
+  "imageAlt": "I gave ChatGPT Skydive control of my Mac, and now I can't stop using it (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/chatgpt-skydive-hands-on-how-to-use-3748612/",
+  "keyTakeaways": [
+    "AI chatbots have evolved quite a bit over the past couple of years.",
+    "In addition to tasks like writing emails and transcribing text, many AI tools already perform a variety of tasks on your behalf.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "AI chatbots have evolved quite a bit over the past couple of years. In addition to tasks like writing emails and transcribing text, many AI tools already perform a variety of tasks on your behalf.",
+        "Google's Gemini, for example, has a task automation feature that lets the AI assistant interact with apps on your Android phone to book a cab or order food for you. However, Gemini's task automation capabilities are currently limited to a handful of apps and services. OpenAI, on the other hand, is taking things a step further with a new ChatGPT feature called Skydive."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

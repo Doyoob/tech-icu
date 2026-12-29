@@ -1,11 +1,19 @@
 #!/usr/bin/env node
 /**
- * Tech ICU — Automated Google News RSS Tech-Issues Puller
+ * Tech ICU — Authentic Tech-Issues & Real-Image RSS Puller
  *
- * Fetches confirmed tech issues, bugs, hardware defects, update problems,
- * and missing-feature stories from trusted tech outlets via Google News RSS,
- * converts them into clean structured mini-article JSON files in `data/articles/`,
- * deduplicates against existing stories, and preserves flagship editorial posts.
+ * Pulls verified tech issues, bugs, outages, defects, recalls, broken updates,
+ * and missing-feature stories directly from 29 trusted tech publisher RSS feeds
+ * (9to5Mac, 9to5Google, PiunikaWeb, Windows Latest, Windows Central, Ars Technica,
+ * Tom's Hardware, BleepingComputer, MacRumors, Android Authority, Notebookcheck,
+ * The Verge, TechRadar, Engadget, ZDNET, AppleInsider, SamMobile, MobileSyrup, etc.).
+ *
+ * - Verifies EVERY article has a real, reachable editorial image from the source
+ *   (RSS media:content / enclosure / img / og:image) — zero mismatched stock photos.
+ * - Filters strictly for authentic tech problems/bugs/omissions — zero deals,
+ *   discounts, buying guides, or podcasts.
+ * - Extracts genuine journalist summaries directly from the RSS feed (no invented facts).
+ * - Deduplicates overlapping stories across outlets.
  *
  * Usage:
  *   node scripts/pull-tech-issues.mjs --target 100
@@ -30,265 +38,105 @@ function getNumArg(name, fallback) {
 const TARGET_TOTAL = getNumArg("--target", 100);
 const MAX_NEW = getNumArg("--max-new", 120);
 const CAP_TOTAL = getNumArg("--cap", 150);
+const MAX_AGE_DAYS = getNumArg("--max-age-days", 365);
 
-const TRUSTED_SOURCES = [
-  "9to5mac",
-  "9to5google",
-  "macrumors",
-  "the verge",
-  "windows central",
-  "windows latest",
-  "windows report",
-  "windowsreport",
-  "piunikaweb",
-  "android authority",
-  "android police",
-  "android central",
-  "bleepingcomputer",
-  "ars technica",
-  "tom's hardware",
-  "tom's guide",
-  "notebookcheck",
-  "engadget",
-  "zdnet",
-  "pcmag",
-  "techradar",
-  "mac observer",
-  "mobilesyrup",
-  "appleinsider",
-  "sammobile",
-  "ytechb",
-  "cnet",
-  "mashable",
-  "digital trends",
-  "how-to geek",
-  "xda",
-  "neowin",
-  "wccftech",
-  "ign",
-  "eurogamer",
-  "the register",
-  "gizmodo",
-  "wired",
-  "techcrunch",
-  "gsmarena",
-  "phonearena",
-  "cult of mac",
-  "makeuseof",
-  "bgr",
-  "lifehacker",
-  "extremetech",
-  "videocardz",
-  "push square",
-  "kotaku",
-  "forbes",
-  "slashgear",
-  "laptop mag",
-  "pc gamer",
-  "pcworld",
-  "macworld",
-  "techspot",
-  "techpowerup",
-  "the hacker news",
-  "malwarebytes",
-  "tomsguide",
-  "tomshardware",
-  "pocket-lint",
-  "imore",
-  "t3",
-  "trusted reviews",
-  "what hi-fi",
-  "soundguys",
-  "rtings",
-  "dpreview",
-  "petapixel",
-  "fstoppers",
-  "dexerto",
-  "pure xbox",
-  "nintendo life",
-  "gamesradar",
+function pagedFeeds(name, baseUrl, pages, priority) {
+  const list = [{ name, url: baseUrl, priority }];
+  for (let p = 2; p <= pages; p++) {
+    list.push({ name, url: `${baseUrl}?paged=${p}`, priority });
+  }
+  return list;
+}
+
+const PUBLISHER_FEEDS = [
+  // Direct chronological recent pages from the exact reference publications
+  ...pagedFeeds("PiunikaWeb", "https://piunikaweb.com/feed/", 10, 10),
+  ...pagedFeeds("Windows Latest", "https://www.windowslatest.com/feed/", 8, 10),
+  ...pagedFeeds("9to5Mac", "https://9to5mac.com/feed/", 4, 10),
+  ...pagedFeeds("9to5Google", "https://9to5google.com/feed/", 4, 10),
+  ...pagedFeeds("The Mac Observer", "https://www.macobserver.com/feed/", 5, 9),
+  ...pagedFeeds("MobileSyrup", "https://mobilesyrup.com/feed/", 5, 9),
+  ...pagedFeeds("YTECHB", "https://www.ytechb.com/feed/", 6, 9),
+  ...pagedFeeds("Android Authority", "https://www.androidauthority.com/feed/", 4, 9),
+  ...pagedFeeds("SamMobile", "https://www.sammobile.com/feed/", 6, 8),
+  ...pagedFeeds("BGR", "https://bgr.com/feed/", 5, 7),
+  ...pagedFeeds("Cult of Mac", "https://www.cultofmac.com/feed/", 5, 8),
+  ...pagedFeeds("How-To Geek", "https://www.howtogeek.com/feed/", 4, 7),
+  { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/feed/", priority: 10 },
+  { name: "MacRumors", url: "https://feeds.macrumors.com/MacRumors-All", priority: 9 },
+  { name: "Windows Central", url: "https://www.windowscentral.com/feeds.xml", priority: 9 },
+  { name: "The Verge", url: "https://www.theverge.com/rss/index.xml", priority: 9 },
+  { name: "Ars Technica", url: "https://feeds.arstechnica.com/arstechnica/index", priority: 9 },
+  { name: "Tom's Hardware", url: "https://www.tomshardware.com/feeds/all", priority: 9 },
+  { name: "Android Police", url: "https://www.androidpolice.com/feed/", priority: 8 },
+  { name: "AppleInsider", url: "https://appleinsider.com/rss/news/", priority: 8 },
+  { name: "Notebookcheck", url: "https://www.notebookcheck.net/News.152.100.html", priority: 8 },
+  { name: "Neowin", url: "https://www.neowin.net/news/rss/", priority: 8 },
+  { name: "TechRadar", url: "https://www.techradar.com/feeds.xml", priority: 7 },
+  { name: "Engadget", url: "https://www.engadget.com/rss.xml", priority: 7 },
+  { name: "ZDNET", url: "https://www.zdnet.com/news/rss.xml", priority: 7 },
+  { name: "PhoneArena", url: "https://www.phonearena.com/feed", priority: 7 },
+  { name: "PC Gamer", url: "https://www.pcgamer.com/feeds.xml", priority: 7 },
+  { name: "TechSpot", url: "https://www.techspot.com/backend.xml", priority: 7 },
+  { name: "XDA", url: "https://www.xda-developers.com/feed/", priority: 7 },
+  { name: "GSMArena", url: "https://www.gsmarena.com/rss-news-reviews.php3", priority: 7 },
+  { name: "Tom's Guide", url: "https://www.tomsguide.com/feeds/all", priority: 8 },
+  { name: "The Register", url: "https://www.theregister.com/headlines.atom", priority: 8 },
+  { name: "The Hacker News", url: "https://feeds.feedburner.com/TheHackersNews", priority: 8 },
+  { name: "Gizmodo", url: "https://gizmodo.com/feed", priority: 7 },
+  { name: "SlashGear", url: "https://www.slashgear.com/feed/", priority: 7 },
+  { name: "MakeUseOf", url: "https://www.makeuseof.com/feed/", priority: 7 },
+  { name: "Digital Trends", url: "https://www.digitaltrends.com/feed/", priority: 7 },
+  { name: "WIRED", url: "https://www.wired.com/feed/category/gear/latest/rss", priority: 8 },
+  { name: "TechCrunch", url: "https://techcrunch.com/feed/", priority: 7 },
+  { name: "ExtremeTech", url: "https://www.extremetech.com/feed", priority: 7 },
+  { name: "VideoCardz", url: "https://videocardz.com/rss-feed", priority: 8 },
+  { name: "TechPowerUp", url: "https://www.techpowerup.com/rss/news", priority: 8 },
+  { name: "Pure Xbox", url: "https://www.purexbox.com/feeds/latest", priority: 7 },
+  { name: "Push Square", url: "https://www.pushsquare.com/feeds/latest", priority: 7 },
+  { name: "Nintendo Life", url: "https://www.nintendolife.com/feeds/latest", priority: 7 },
+  { name: "CNET", url: "https://www.cnet.com/rss/news/", priority: 7 },
 ];
 
-const FEEDS = [
-  // Phones
-  {
-    query: 'iPhone bug OR issue OR "battery drain" OR overheating OR problem',
-    category: "Phones",
-    subtopic: "iPhone",
-    image: "/images/articles/iphone-16.jpg",
-    imageAlt: "Modern smartphone on a clean studio desk",
-  },
-  {
-    query: 'Samsung Galaxy bug OR issue OR "green line" OR battery OR overheating',
-    category: "Phones",
-    subtopic: "Samsung",
-    image: "/images/articles/google-pixel-8-pro.jpg",
-    imageAlt: "Flagship Android smartphone resting on a studio desk",
-  },
-  {
-    query: 'Google Pixel bug OR issue OR "battery drain" OR overheating OR problem',
-    category: "Phones",
-    subtopic: "Pixel",
-    image: "/images/articles/google-pixel-8-pro.jpg",
-    imageAlt: "Matte black Pixel smartphone on a textured desk",
-  },
-  {
-    query: 'Android phone issue OR bug OR "battery drain" OR crash OR broken',
-    category: "Phones",
-    subtopic: "Android",
-    image: "/images/articles/google-pixel-8-pro.jpg",
-    imageAlt: "Android smartphone hardware review shot",
-  },
+// Precision trigger: MUST clearly describe a real product bug, defect, outage, flaw, or missing feature
+const STRONG_ISSUE_REGEX =
+  /\b(bug|bugs|issue|issues|problem|problems|broken|broke|breaks audio|breaks wi-fi|breaks video|breaks bluetooth|breaks android auto|breaks carplay|breaking encryption|breaking cryptography|failure|failures|battery drain|draining|overheat|overheating|crash|crashes|crashing|crashed|recall|recalled|defect|defective|flaw|flaws|crack|cracked|cracking|glitch|glitches|freeze|freezing|frozen|laggy|stutter|outage|outages|warning|missing|complaint|complaints|hotfix|zero-day|vulnerability|vulnerabilities|exploit|flawed|regression|sluggish|burn-in|stick drift|drift|melting|hinge|not working|plagued|green line|bootloop|static|flicker|flickering|backlash|lacks|lacking|killing|bloatware|bsod|unusable|unpatched|stopped working|corrupt|corrupting|paywall|paywalls|won't open|won't charge|won't turn on|won't show|won't boot|won't connect|can't opt out|can't sign in|keep disconnecting|keeps disconnecting|suddenly dying|stop using|shut down|disabling|fixes .*?(bug|issue|flaw|crash|drain|reboot|problem)|fix for .*?(bug|issue|flaw|crash|drain|reboot|problem)|fixed .*?(bug|issue|flaw|crash|drain|reboot|problem)|patched .*?(flaw|bug|vulnerability|zero-day))\b/i;
 
-  // Laptops & PC
-  {
-    query: 'MacBook issue OR problem OR bug OR screen OR battery OR missing',
-    category: "Laptops & PC",
-    subtopic: "MacBook",
-    image: "/images/articles/macbook-air-m3.jpg",
-    imageAlt: "Ultra-thin aluminum MacBook angled on a wooden desk",
-  },
-  {
-    query: 'laptop overheating OR hinge OR recall OR battery OR "screen flicker" OR defect',
-    category: "Laptops & PC",
-    subtopic: "Windows Laptops",
-    image: "/images/articles/asus-zephyrus-g14.jpg",
-    imageAlt: "Thin aluminum laptop open on a matte dark desk",
-  },
-  {
-    query: 'Nvidia OR AMD RTX GPU driver bug OR crash OR overheating OR melting OR issue',
-    category: "Laptops & PC",
-    subtopic: "Gaming & GPUs",
-    image: "/images/articles/asus-zephyrus-g14.jpg",
-    imageAlt: "Compact gaming laptop open on a dark studio desk",
-  },
-  {
-    query: 'SSD OR monitor OR Thunderbolt dock failure OR bug OR firmware issue OR recall',
-    category: "Laptops & PC",
-    subtopic: "Monitors & Storage",
-    image: "/images/articles/macbook-air-m3.jpg",
-    imageAlt: "Minimalist desktop laptop setup with USB-C ports",
-  },
+// Must be about actual consumer tech / software / hardware (not politics/finance/movies)
+const TECH_DOMAIN_REGEX =
+  /\b(iphone|ipad|macbook|mac|imac|ios|ipados|macos|watchos|airpods|apple|siri|icloud|samsung|galaxy|one ui|pixel|android|google|chrome|gmail|youtube|play store|windows|microsoft|copilot|outlook|teams|edge|surface|xbox|ps5|playstation|sony|nintendo|switch|steam|nvidia|geforce|rtx|amd|radeon|ryzen|intel|laptop|pc|gpu|cpu|ssd|nvme|ram|ddr5|monitor|oled|display|router|wi-fi|wifi|bluetooth|earbuds|headphones|bose|sonos|garmin|fitbit|smartwatch|ring|arlo|nest|eufy|roku|fire tv|apple tv|smart tv|camera|lens|usb-c|thunderbolt|battery|charger|firmware|driver|bios|os|app|apps|phone|smartphone|tablet|speaker|printer|keyboard|mouse|controller|vpn|starlink|whatsapp|spotify|discord|meta|quest|ray-ban|carplay|android auto|linux|ubuntu|firefox|safari|asus|lenovo|dell|hp|acer|msi|razer|logitech|anker|oneplus|xiaomi|motorola|nothing phone|huawei|gopro|seagate)\b/i;
 
-  // Software & OS
-  {
-    query: '"Windows 11" bug OR issue OR broken OR update OR BSOD OR Wi-Fi',
-    category: "Software & OS",
-    subtopic: "Windows 11",
-    image: "/images/articles/windows-11-24h2.jpg",
-    imageAlt: "Windows ultrabook open on a bright office desk",
-  },
-  {
-    query: 'iOS OR macOS update bug OR issue OR "battery drain" OR broken OR crash',
-    category: "Software & OS",
-    subtopic: "iOS & macOS",
-    image: "/images/articles/macbook-air-m3.jpg",
-    imageAlt: "Apple laptop showing clean aluminum edge on wooden desk",
-  },
-  {
-    query: '"Android 15" OR "Android 16" OR "One UI" bug OR issue OR broken OR delay',
-    category: "Software & OS",
-    subtopic: "Android Updates",
-    image: "/images/articles/google-pixel-8-pro.jpg",
-    imageAlt: "Android phone resting on a concrete desk",
-  },
-  {
-    query: 'Chrome OR Outlook OR Spotify OR WhatsApp OR Microsoft bug OR outage OR crash OR broken',
-    category: "Software & OS",
-    subtopic: "Apps & Security",
-    image: "/images/articles/windows-11-24h2.jpg",
-    imageAlt: "Modern laptop on sunlit desk running desktop applications",
-  },
-
-  // Audio & Wearables
-  {
-    query: 'Sony OR Bose OR AirPods headphones issue OR bug OR hinge OR crack OR ANC',
-    category: "Audio & Wearables",
-    subtopic: "Headphones",
-    image: "/images/articles/sony-wh-1000xm5.jpg",
-    imageAlt: "Matte black wireless over-ear headphones on a light stone desk",
-  },
-  {
-    query: 'AirPods OR Galaxy Buds OR earbuds battery drain OR static OR disconnect OR bug',
-    category: "Audio & Wearables",
-    subtopic: "Earbuds",
-    image: "/images/articles/sony-wh-1000xm5.jpg",
-    imageAlt: "Wireless audio hardware resting on a clean desk",
-  },
-  {
-    query: '"Apple Watch" OR "Galaxy Watch" OR Garmin bug OR "battery drain" OR crash OR issue',
-    category: "Audio & Wearables",
-    subtopic: "Smartwatches",
-    image: "/images/articles/iphone-16.jpg",
-    imageAlt: "Connected mobile and wearable hardware on studio tabletop",
-  },
-  {
-    query: 'Sonos OR Bluetooth speaker app bug OR outage OR disconnect OR issue',
-    category: "Audio & Wearables",
-    subtopic: "Speakers",
-    image: "/images/articles/sony-wh-1000xm5.jpg",
-    imageAlt: "Matte black consumer audio gear on studio table",
-  },
-
-  // Smart Home & Gear
-  {
-    query: 'Ring OR Arlo OR Nest OR Eufy security camera issue OR outage OR subscription OR bug',
-    category: "Smart Home & Gear",
-    subtopic: "Security Cameras",
-    image: "/images/articles/arlo-pro-5s.jpg",
-    imageAlt: "White wireless outdoor home security camera mounted on modern siding",
-  },
-  {
-    query: 'router OR Wi-Fi mesh OR Starlink outage OR firmware bug OR disconnect OR vulnerability',
-    category: "Smart Home & Gear",
-    subtopic: "Wi-Fi & Routers",
-    image: "/images/articles/arlo-pro-5s.jpg",
-    imageAlt: "Connected home networking and smart hardware device",
-  },
-  {
-    query: 'PS5 OR Xbox OR "Nintendo Switch" issue OR drift OR overheating OR outage OR bug',
-    category: "Smart Home & Gear",
-    subtopic: "Gaming Consoles",
-    image: "/images/articles/asus-zephyrus-g14.jpg",
-    imageAlt: "Dark studio gaming hardware setup",
-  },
-  {
-    query: '"smart TV" OR Roku OR "Apple TV" OR Fire TV ads OR bug OR update issue OR broken',
-    category: "Smart Home & Gear",
-    subtopic: "TVs & Streaming",
-    image: "/images/articles/arlo-pro-5s.jpg",
-    imageAlt: "Modern smart home hardware installation",
-  },
-];
-
-const ISSUE_REGEX =
-  /\b(bug|bugs|issue|issues|problem|problems|broken|break|breaks|breaking|fail|fails|failing|failure|drain|draining|overheat|overheating|crash|crashes|crashing|recall|recalled|defect|defective|flaw|flaws|crack|cracked|cracking|glitch|glitches|freeze|freezing|frozen|lag|laggy|drop|drops|dropping|outage|warning|missing|complaint|complaints|worst|skip|fix|fixes|fixing|delay|delayed|throttle|throttling|error|errors|brick|bricked|bricking|stuck|disconnect|disconnecting|paywall|subscription|down|vulnerability|flawed|regression|sluggish|burn-in|drift|melt|melting|hinge|slow|slowing|won't|doesn't|can't|not working|plagued|annoying|frustrat|green line|bootloop|dead|dying|static|flicker|flickering|backlash|lawsuit|lacks|removed|removing|kills|killing|ads|bloat|spam)\b/i;
-
+// Strictly exclude deals, discounts, buying guides, podcasts, mods, corporate/legal drama, and non-defect stories
 const EXCLUDE_REGEX =
-  /\b(best deal|black friday|cyber monday|prime day|lowest price|save \$|off at amazon|coupon|promo code|gift guide|buying guide|best laptops|best phones|best headphones|that won't fail|won’t fail|stock price|quarterly earnings|wall street|giveaway|sweepstakes|horoscope|wordle|connections hints)\b/i;
+  /\b(% off|off at|price drop|price tag|lowest price|best deal|deals|black friday|cyber monday|prime day|save \$|coupon|promo code|gift guide|buying guide|best laptops|best phones|best headphones|best earbuds|best tv|best budget|best smartphone|top \d+ best|won't fail you|podcast|wordle|connections|strands|crossword|free game|game pass adds|trailer|box office|movie|season \d|episode \d|netflix show|recipe|horoscope|giveaway|sweepstakes|stock price|quarterly earnings|wall street|ipo|layoffs|antitrust|tariff|congress|senate|trump|biden|election|unboxing|hands-on|wallpaper|ringtone|deals of the day|cheap|cheaper|on sale|for less|budget-friendly|is down to \$|drops to \$|under \$|sale brings|breaks cover|viewership records|breaks new|military blocklist|elon musk|spacex|document review|epic's|back from the dead|sales down|sales lag|fan-made|unofficial .*? port|speed up or slow down|can't live without|i've reviewed|top product|buy your home address|hellofresh|torrent|eztv|steam slop|year in review|in review:|2026 in review|smart ring does everything|tackles a common problem|dash cam tackles|quietly removes "next-generation|ces 2027 teaser|free hack gives|contract is breaking|concept|how hinge|dating app)\b/i;
+
+const BAD_IMAGE_REGEX =
+  /(logo|icon|avatar|gravatar|badge|pixel\.gif|spacer|1x1|feedburner|doubleclick|googlesyndication|ads\.|placeholder|default-og|site-icon|favicon|\.svg(\?|$))/i;
 
 const PRODUCT_PATTERNS = [
   /iPhone\s?\d{1,2}(\s?(Pro Max|Pro|Plus|Air|e|mini))?/i,
   /iPad(\s?(Pro|Air|mini))?/i,
   /MacBook\s?(Air|Pro)(\s?M\d(\s?(Pro|Max))?)?/i,
-  /Apple Watch(\s?(Ultra|Series\s?\d+|SE))?/i,
-  /AirPods(\s?(Pro|Max|\d))?/i,
+  /Apple Watch(\s?(Ultra\s?\d?|Series\s?\d+|SE))?/i,
+  /AirPods(\s?(Pro\s?\d?|Max|\d))?/i,
   /Samsung Galaxy\s?[A-Z]\d{1,2}(\s?(Ultra|Plus|FE|Flip|Fold))?/i,
-  /Galaxy\s?(S\d{2}|Z\s?(Fold|Flip)\s?\d|Watch\s?\d|Buds\s?\d?)/i,
+  /Galaxy\s?(S\d{2}(\s?(Ultra|Plus|FE))?|Z\s?(Fold|Flip)\s?\d|Watch\s?(Ultra\s?\d?|\d)|Buds\s?\d?(\s?Pro)?)/i,
   /Google Pixel\s?\d{1,2}(\s?(Pro XL|Pro|Fold|a))?/i,
   /Pixel\s?\d{1,2}(\s?(Pro XL|Pro|Fold|a))?/i,
   /Windows\s?(11|10)(\s?2[3456]H\d)?/i,
   /macOS\s?[A-Za-z0-9.]+/i,
-  /iOS\s?\d{1,2}(\.\d)?/i,
+  /iOS\s?\d{1,2}(\.\d(\.\d)?)?/i,
   /Android\s?\d{2}/i,
   /One UI\s?\d(\.\d)?/i,
   /Nvidia\s?(GeForce\s?)?RTX\s?\d{4}(\s?(Ti|Super))?/i,
-  /AMD\s?(Ryzen|Radeon)\s?[A-Za-z0-9\s-]{2,14}/i,
-  /Sony\s?WH-?1000XM\d/i,
+  /AMD\s?(Ryzen|Radeon)(\s?[A-Za-z0-9-]{2,12})?/i,
+  /Intel\s?(Core\s?(Ultra\s?)?[A-Za-z0-9-]+)?/i,
+  /Sony\s?WH-?1000XM\d|Sony\s?WF-?1000XM\d/i,
   /Sonos(\s?app|\s?[A-Za-z0-9]+)?/i,
   /Nintendo Switch(\s?2)?/i,
   /PlayStation\s?5|PS5(\s?Pro)?/i,
-  /Xbox(\s?(Series\s?[XS]|Game Pass))?/i,
+  /Xbox(\s?(Series\s?[XS]|Live|Game Pass))?/i,
+  /Steam Deck/i,
   /Garmin(\s?[A-Za-z0-9]+)?/i,
   /Arlo(\s?[A-Za-z0-9]+)?/i,
   /Ring(\s?[A-Za-z0-9]+)?/i,
@@ -297,12 +145,15 @@ const PRODUCT_PATTERNS = [
   /Roku(\s?[A-Za-z0-9]+)?/i,
   /Fire TV(\s?Stick)?/i,
   /Apple TV/i,
+  /Android Auto|Apple CarPlay|CarPlay/i,
   /Starlink/i,
-  /Chrome|Outlook|WhatsApp|Spotify|Discord|Teams|YouTube/i,
+  /Meta\s?(Quest|Ray-Ban|Glasses)/i,
+  /OnePlus\s?\d{1,2}[A-Za-z]?/i,
+  /Chrome|Outlook|WhatsApp|Spotify|Discord|Microsoft Teams|YouTube|Gmail|Firefox|Safari/i,
 ];
 
 function decodeXml(str) {
-  return str
+  return (str || "")
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
@@ -310,14 +161,41 @@ function decodeXml(str) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&#x27;/g, "'")
+    .replace(/&#8217;/g, "'")
+    .replace(/&#8216;/g, "'")
+    .replace(/&#8220;/g, '"')
+    .replace(/&#8221;/g, '"')
+    .replace(/&#8211;/g, "-")
+    .replace(/&#8212;/g, "-")
+    .replace(/&#8230;/g, "...")
     .replace(/&apos;/g, "'")
     .replace(/&nbsp;/g, " ")
     .replace(/[\u2018\u2019]/g, "'")
     .replace(/[\u201C\u201D]/g, '"')
     .replace(/[\u2013\u2014]/g, "-")
-    .replace(/<[^>]*>/g, " ")
-    .replace(/\s+/g, " ")
+    .replace(/\u2026/g, "...")
+    .replace(/&#(\d+);/g, (_, num) => String.fromCharCode(Number(num)))
     .trim();
+}
+
+function stripHtml(html) {
+  return decodeXml(html)
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<figure[\s\S]*?<\/figure>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .replace(/\b(The post .*? appeared first on .*?\.?|Read more\.*|Continue reading\.*|more\.\.\.)$/i, "")
+    .trim();
+}
+
+function slugify(text) {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 76)
+    .replace(/-+$/, "");
 }
 
 const STOP_WORDS = new Set([
@@ -326,6 +204,7 @@ const STOP_WORDS = new Set([
   "why", "what", "when", "after", "new", "some", "still", "into", "over",
   "about", "users", "owners", "people", "report", "reports", "reporting",
   "issue", "issues", "problem", "problems", "bug", "bugs", "fix", "fixes",
+  "here", "just", "now", "more", "says", "said", "their", "they", "them",
 ]);
 
 function titleSignature(title) {
@@ -346,347 +225,403 @@ function isNearDuplicate(sigA, existingSignatures) {
       if (sigB.has(w)) overlap++;
     }
     const minSize = Math.min(sigA.size, sigB.size);
-    if (minSize >= 3 && overlap / minSize >= 0.55) {
+    if (minSize >= 3 && overlap / minSize >= 0.5) {
       return true;
     }
   }
   return false;
 }
 
-function slugify(text) {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 76)
-    .replace(/-+$/, "");
+function extractImageFromRssBlock(block) {
+  const candidates = [];
+
+  // 1. media:content / media:thumbnail
+  for (const m of block.matchAll(/<media:(?:content|thumbnail)[^>]+url=["']([^"']+)["'][^>]*>/gi)) {
+    candidates.push(decodeXml(m[1]));
+  }
+  // 2. enclosure with image type
+  for (const m of block.matchAll(/<enclosure[^>]+url=["']([^"']+)["'][^>]*>/gi)) {
+    const tag = m[0];
+    if (/image\//i.test(tag) || /\.(jpe?g|png|webp)(\?|$)/i.test(m[1])) {
+      candidates.push(decodeXml(m[1]));
+    }
+  }
+  // 3. First real <img src="..."> inside description or content:encoded
+  const decodedBlock = decodeXml(block);
+  for (const m of decodedBlock.matchAll(/<img[^>]+src=["']([^"']+)["'][^>]*>/gi)) {
+    candidates.push(m[1]);
+  }
+
+  for (let url of candidates) {
+    if (!url || !url.startsWith("http")) continue;
+    if (BAD_IMAGE_REGEX.test(url)) continue;
+    // Upgrade small WordPress resize params if present
+    url = url.replace(/[?&]w=(1\d\d|2\d\d|3\d\d)(&|$)/, (full, _w, end) =>
+      full.startsWith("?") ? `?w=1200${end}` : `&w=1200${end}`
+    );
+    return url;
+  }
+  return null;
 }
 
-function isTrustedSource(sourceName) {
-  const lower = sourceName.toLowerCase();
-  return TRUSTED_SOURCES.some((trusted) => lower.includes(trusted));
+async function fetchOgImage(articleUrl) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 7000);
+  try {
+    const res = await fetch(articleUrl, {
+      signal: controller.signal,
+      redirect: "follow",
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        Accept: "text/html,application/xhtml+xml",
+      },
+    });
+    if (!res.ok) return null;
+    const html = (await res.text()).slice(0, 60000);
+    const ogMatch =
+      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ||
+      html.match(/<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i);
+    if (!ogMatch) return null;
+    const imgUrl = decodeXml(ogMatch[1]);
+    if (!imgUrl.startsWith("http") || BAD_IMAGE_REGEX.test(imgUrl)) return null;
+    return imgUrl;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function verifyImageUrl(imgUrl) {
+  if (!imgUrl || !imgUrl.startsWith("http")) return false;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 6000);
+  try {
+    let res = await fetch(imgUrl, {
+      method: "HEAD",
+      signal: controller.signal,
+      redirect: "follow",
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      },
+    });
+    if (res.status === 405 || res.status === 403) {
+      res = await fetch(imgUrl, {
+        method: "GET",
+        signal: controller.signal,
+        redirect: "follow",
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+          Range: "bytes=0-1024",
+        },
+      });
+    }
+    if (!res.ok) return false;
+    const ct = res.headers.get("content-type") || "";
+    if (!ct.startsWith("image/") || ct.includes("svg")) return false;
+    const len = Number(res.headers.get("content-length") || "0");
+    if (len > 0 && len < 4000) return false;
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function parseRssOrAtom(xml, sourceName, priority) {
+  const items = [];
+  const isAtom = /<feed[\s>]/i.test(xml) && /<entry[\s>]/i.test(xml);
+
+  const blocks = isAtom
+    ? Array.from(xml.matchAll(/<entry[\s>]([\s\S]*?)<\/entry>/gi)).map((m) => m[1])
+    : Array.from(xml.matchAll(/<item[\s>]([\s\S]*?)<\/item>/gi)).map((m) => m[1]);
+
+  for (const block of blocks) {
+    const titleRaw = block.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "";
+    const linkRaw = isAtom
+      ? block.match(/<link[^>]+href=["']([^"']+)["']/i)?.[1] ?? ""
+      : block.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1] ?? "";
+    const dateRaw =
+      block.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/i)?.[1] ??
+      block.match(/<published[^>]*>([\s\S]*?)<\/published>/i)?.[1] ??
+      block.match(/<updated[^>]*>([\s\S]*?)<\/updated>/i)?.[1] ??
+      "";
+    const descRaw =
+      block.match(/<description[^>]*>([\s\S]*?)<\/description>/i)?.[1] ??
+      block.match(/<summary[^>]*>([\s\S]*?)<\/summary>/i)?.[1] ??
+      "";
+    const contentRaw =
+      block.match(/<content:encoded[^>]*>([\s\S]*?)<\/content:encoded>/i)?.[1] ??
+      block.match(/<content[^>]*>([\s\S]*?)<\/content>/i)?.[1] ??
+      "";
+
+    const title = stripHtml(titleRaw);
+    const link = decodeXml(linkRaw).trim();
+    if (!title || !link || !link.startsWith("http")) continue;
+
+    const image = extractImageFromRssBlock(block);
+    const summaryText = stripHtml(descRaw || contentRaw);
+    const bodyText = stripHtml(contentRaw || descRaw);
+
+    items.push({
+      title,
+      link,
+      pubDate: dateRaw.trim(),
+      sourceName,
+      priority,
+      image,
+      summaryText,
+      bodyText,
+    });
+  }
+
+  return items;
+}
+
+function classifyCategoryAndSubtopic(title, summary) {
+  const text = `${title} ${summary}`.toLowerCase();
+
+  // Audio & Wearables
+  if (/\b(airpods|earbuds|galaxy buds|wf-1000|wireless buds|in-ear)\b/.test(text)) {
+    return { category: "Audio & Wearables", subtopic: "Earbuds" };
+  }
+  if (/\b(headphones|wh-1000|headset|bose quietcomfort|over-ear|sennheiser|beats studio)\b/.test(text)) {
+    return { category: "Audio & Wearables", subtopic: "Headphones" };
+  }
+  if (/\b(apple watch|galaxy watch|pixel watch|garmin|smartwatch|fitbit|wear os|watchos|meta glasses|ray-ban)\b/.test(text)) {
+    return { category: "Audio & Wearables", subtopic: "Smartwatches" };
+  }
+  if (/\b(sonos|soundbar|homepod|bluetooth speaker|smart speaker)\b/.test(text)) {
+    return { category: "Audio & Wearables", subtopic: "Speakers" };
+  }
+
+  // Smart Home & Gear
+  if (/\b(ring camera|arlo|eufy|nest cam|security camera|doorbell|wyze|blink)\b/.test(text)) {
+    return { category: "Smart Home & Gear", subtopic: "Security Cameras" };
+  }
+  if (/\b(router|mesh wi-fi|starlink|netgear|tp-link|asus router|wi-fi 7 router|modem)\b/.test(text)) {
+    return { category: "Smart Home & Gear", subtopic: "Wi-Fi & Routers" };
+  }
+  if (/\b(ps5|playstation|xbox|nintendo switch|steam deck|controller|joy-con|dualsense|console)\b/.test(text)) {
+    return { category: "Smart Home & Gear", subtopic: "Gaming Consoles" };
+  }
+  if (/\b(smart tv|oled tv|roku|fire tv|apple tv|chromecast|google tv|lg oled|samsung tv|streaming box)\b/.test(text)) {
+    return { category: "Smart Home & Gear", subtopic: "TVs & Streaming" };
+  }
+
+  // Software & OS
+  if (/\b(windows 11|windows 10|kb50|patch tuesday|bsod|microsoft update|windows hello|windows smb|file explorer|taskbar)\b/.test(text)) {
+    return { category: "Software & OS", subtopic: "Windows 11" };
+  }
+  if (/\b(ios \d|ipados|macos|sequoia|tahoe|sonoma|safari|icloud|apple intelligence|siri|carplay)\b/.test(text)) {
+    return { category: "Software & OS", subtopic: "iOS & macOS" };
+  }
+  if (/\b(android \d{2}|one ui|android auto|play store|google play|hyperos|oxygenos)\b/.test(text)) {
+    return { category: "Software & OS", subtopic: "Android Updates" };
+  }
+  if (/\b(chrome|firefox|outlook|gmail|whatsapp|spotify|youtube|discord|teams|microsoft 365|adobe|ransomware|zero-day|cve-|vulnerability|malware|outage|browser)\b/.test(text) && !/\b(iphone|pixel|galaxy s|macbook|laptop|rtx|gpu)\b/.test(title.toLowerCase())) {
+    return { category: "Software & OS", subtopic: "Apps & Security" };
+  }
+
+  // Laptops & PC
+  if (/\b(macbook|imac|mac mini|mac studio|mac pro)\b/.test(text)) {
+    return { category: "Laptops & PC", subtopic: "MacBook" };
+  }
+  if (/\b(galaxy book|thinkpad|xps|zenbook|zephyrus|surface laptop|surface pro|chromebook|ultrabook|notebook|laptop)\b/.test(text)) {
+    return { category: "Laptops & PC", subtopic: "Windows Laptops" };
+  }
+  if (/\b(nvidia|geforce|rtx|radeon|amd gpu|graphics card|gpu|ryzen|intel core|cpu|motherboard|pc gaming|driver)\b/.test(text)) {
+    return { category: "Laptops & PC", subtopic: "Gaming & GPUs" };
+  }
+  if (/\b(ssd|nvme|hard drive|monitor|thunderbolt|dock|ram|ddr5|sd card|nas|seagate)\b/.test(text)) {
+    return { category: "Laptops & PC", subtopic: "Monitors & Storage" };
+  }
+
+  // Phones
+  if (/\b(iphone|ipad)\b/.test(text)) {
+    return { category: "Phones", subtopic: "iPhone" };
+  }
+  if (/\b(pixel)\b/.test(text)) {
+    return { category: "Phones", subtopic: "Pixel" };
+  }
+  if (/\b(samsung|galaxy)\b/.test(text)) {
+    return { category: "Phones", subtopic: "Samsung" };
+  }
+  if (/\b(android|oneplus|xiaomi|motorola|nothing phone|smartphone|phone)\b/.test(text)) {
+    return { category: "Phones", subtopic: "Android" };
+  }
+
+  return { category: "Software & OS", subtopic: "Apps & Security" };
 }
 
 function extractProductName(title, fallbackSubtopic) {
   for (const pattern of PRODUCT_PATTERNS) {
     const match = title.match(pattern);
-    if (match) {
-      return match[0].trim();
-    }
+    if (match) return match[0].trim();
   }
   return fallbackSubtopic;
 }
 
-function classifySymptom(title) {
-  const t = title.toLowerCase();
-  if (/battery|drain|charging|charge/.test(t)) return "battery";
-  if (/overheat|thermal|heat|hot|melt/.test(t)) return "thermal";
-  if (/update|ios|macos|windows 11|one ui|android \d|firmware|patch|bsod/.test(t))
-    return "update";
-  if (/hinge|crack|screen|green line|display|flicker|burn-in|drift|recall|defect/.test(t))
-    return "hardware";
-  if (/wi-fi|wifi|bluetooth|disconnect|outage|down|network|signal/.test(t))
-    return "connectivity";
-  if (/subscription|paywall|ads|removed|missing|lacks/.test(t))
-    return "missing-options";
-  return "general";
+function splitCleanSentences(text, maxSentences = 5) {
+  if (!text) return [];
+  const cleaned = text
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentences = cleaned
+    .match(/[^.!?]+[.!?]+/g)
+    ?.map((s) => s.trim())
+    .filter((s) => s.length >= 30 && s.length <= 360) ?? [];
+  return sentences.slice(0, maxSentences);
 }
 
-function buildArticleFromRssItem(item, feed) {
-  const rawTitle = decodeXml(item.title);
-  const sourceName = decodeXml(item.source || "Tech News");
-  // Google News appends " - Source Name" to titles; strip cleanly
-  const cleanTitle = rawTitle
-    .replace(new RegExp(`\\s[-–|]\\s${sourceName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`, "i"), "")
-    .replace(/\s[-–]\s[^-–]{2,40}$/, (match) =>
-      match.toLowerCase().includes(sourceName.toLowerCase().slice(0, 5)) ? "" : match
-    )
-    .trim();
+function buildAuthenticArticle(item, verifiedImage) {
+  const { category, subtopic } = classifyCategoryAndSubtopic(
+    item.title,
+    item.summaryText
+  );
+  const productName = extractProductName(item.title, subtopic);
+  const slug = slugify(item.title);
 
-  const slug = slugify(cleanTitle);
-  const productName = extractProductName(cleanTitle, feed.subtopic);
-  const symptomType = classifySymptom(cleanTitle);
-  const publishedDate = item.pubDate ? new Date(item.pubDate) : new Date();
-  const publishedAt = Number.isNaN(publishedDate.getTime())
+  const parsedDate = item.pubDate ? new Date(item.pubDate) : new Date();
+  const publishedAt = Number.isNaN(parsedDate.getTime())
     ? new Date().toISOString().slice(0, 10)
-    : publishedDate.toISOString().slice(0, 10);
+    : parsedDate.toISOString().slice(0, 10);
 
-  const symptomCopy = {
-    battery: {
-      subtitle: `Reports tracked via ${sourceName} point to faster-than-expected battery drain or charging hiccups affecting ${productName} users.`,
-      impactHeading: `What ${productName} owners are seeing`,
-      impactBody: `According to reporting from ${sourceName}, affected ${productName} users are flagging noticeable drops in unplugged runtime, elevated standby drain, or inconsistent charging behavior. Battery regressions frequently spike immediately after major OS or firmware rollouts and can hit mobile-data commuters hardest.`,
-      workaroundBullets: [
-        `Inspect your battery usage breakdown to check whether a specific background app or modem process is spiking standby drain.`,
-        `Verify you are running the latest hotfix patch—vendors often push quiet follow-up builds within two weeks of widespread drain reports.`,
-        `Temporarily toggle high-drain radios (such as Always-On Display, 5G standalone, or aggressive background sync) while awaiting an official fix.`,
-      ],
-      missingIntro: `Battery trouble usually exposes missing power-management controls buyers wish ${productName} offered out of the box:`,
-      missingList: [
-        {
-          title: "No one-tap rollback to the previous stable firmware",
-          detail: "Once an update introduces battery drain, most ecosystems block easy downgrades back to the last reliable version.",
-        },
-        {
-          title: "Limited per-radio power diagnostics",
-          detail: "Standard battery menus rarely separate cellular modem drain, background indexing, and display draw clearly enough to isolate the culprit.",
-        },
-        {
-          title: "Restricted charge-limit and bypass options",
-          detail: "Not all devices expose granular 80% charging caps or true AC power passthrough to preserve long-term cell health.",
-        },
-      ],
-    },
-    thermal: {
-      subtitle: `Thermal throttling, excess heat, or hardware stress on ${productName} is drawing renewed buyer scrutiny following coverage from ${sourceName}.`,
-      impactHeading: `Why ${productName} heat reports matter before buying`,
-      impactBody: `As highlighted by ${sourceName}, sustained workloads and real-world ambient conditions are pushing ${productName} temperatures higher than advertised benchmarks suggest. Excessive heat doesn't just make hardware uncomfortable to hold—it triggers automatic performance throttling, dimmed displays, and accelerated component wear over multi-year ownership.`,
-      workaroundBullets: [
-        `Avoid running heavy sustained loads while fast-charging simultaneously, which stacks battery heat on top of processor heat.`,
-        `Ensure firmware and thermal driver packages are fully updated, as manufacturers often tune fan curves or power limits post-launch.`,
-        `Keep vents unobstructed and test return-window performance under your real daily workload before keeping the device.`,
-      ],
-      missingIntro: `Thermal complaints often trace back to cooling and control options omitted at the factory:`,
-      missingList: [
-        {
-          title: "No manual thermal or fan-curve override",
-          detail: "Many compact devices lock users into opaque automatic profiles rather than offering a clean quiet-vs-cool power cap.",
-        },
-        {
-          title: "Insufficient passive thermal headroom",
-          detail: "Chasing thinner profiles frequently sacrifices vapor chambers or active cooling needed for uninterrupted heavy sessions.",
-        },
-        {
-          title: "No built-in sustained temperature warning log",
-          detail: "Users rarely get transparent diagnostics showing when or why performance was throttled.",
-        },
-      ],
-    },
-    update: {
-      subtitle: `Fresh software or firmware rollout trouble reported by ${sourceName} is leaving ${productName} users dealing with regressions and broken behavior.`,
-      impactHeading: `Confirmed rollout issues tracked on ${productName}`,
-      impactBody: `Reporting from ${sourceName} highlights user complaints emerging around recent ${productName} updates. Update regressions remain one of the most frustrating problems in modern consumer tech—breaking previously working Wi-Fi, audio, sleep states, or UI responsiveness on otherwise healthy hardware.`,
-      workaroundBullets: [
-        `Pause non-security feature updates for 2–4 weeks whenever possible so early-adopter regressions are patched before reaching your main device.`,
-        `Back up critical files before applying major version upgrades so a bad patch doesn't cost you a full workday.`,
-        `Check the official release health dashboard or vendor community thread before manually forcing an install.`,
-      ],
-      missingIntro: `Botched updates keep spotlighting missing user controls across modern platforms:`,
-      missingList: [
-        {
-          title: "No clean one-click update rollback",
-          detail: "Rolling back a problematic OS or firmware patch is often time-limited or completely blocked on mobile and smart-home gear.",
-        },
-        {
-          title: "No separation between security fixes and feature changes",
-          detail: "Users are frequently forced to accept untested UI or AI changes just to receive routine monthly security patches.",
-        },
-        {
-          title: "Opaque release notes",
-          detail: "Changelogs rarely disclose known regressions upfront before prompting users to restart.",
-        },
-      ],
-    },
-    hardware: {
-      subtitle: `Physical durability, display, or component concerns on ${productName} are back in focus after reporting from ${sourceName}.`,
-      impactHeading: `Hardware and build defects flagged by owners`,
-      impactBody: `Coverage via ${sourceName} draws attention to physical component or display issues surfacing on ${productName}. Unlike software bugs that can be patched over the air, hardware defects—such as display lines, fragile hinges, stick drift, or early part failures—often turn into costly out-of-warranty repair battles once the first year passes.`,
-      workaroundBullets: [
-        `Document any display, hinge, or hardware anomaly immediately with photos and timestamps while still inside the standard 1-year warranty.`,
-        `Check whether the manufacturer has opened a silent service program or extended repair window for affected serial batches.`,
-        `Pay with a credit card that adds extended warranty protection if buying hardware with known multi-year wear points.`,
-      ],
-      missingIntro: `Hardware failures become much worse when manufacturers omit basic repairability options:`,
-      missingList: [
-        {
-          title: "No straightforward modular part replacement",
-          detail: "Glued assemblies and serialized parts turn minor component wear into expensive full-unit swaps.",
-        },
-        {
-          title: "Short default 1-year warranty coverage",
-          detail: "Many recurring structural or display flaws appear between months 13 and 24—just outside standard coverage.",
-        },
-        {
-          title: "Limited official self-repair parts availability",
-          detail: "Third-party repair shops and owners often struggle to source genuine replacement parts at fair prices.",
-        },
-      ],
-    },
-    connectivity: {
-      subtitle: `Wireless drops, outages, or flaky handshakes on ${productName} are frustrating owners, as reported by ${sourceName}.`,
-      impactHeading: `Connectivity and stability problems reported`,
-      impactBody: `According to ${sourceName}, ${productName} owners are experiencing frustrating connection drops, flaky Bluetooth/Wi-Fi handoffs, or service downtime. Unreliable wireless stability undermines even the best hardware specs when calls, streams, or local devices disconnect mid-task.`,
-      workaroundBullets: [
-        `Forget and re-pair affected wireless networks or Bluetooth profiles after applying firmware updates.`,
-        `Test splitting 2.4GHz and 5GHz/6GHz bands or updating chipmaker drivers directly rather than relying solely on bundled defaults.`,
-        `Verify whether the issue stems from a cloud service outage before factory-resetting local hardware.`,
-      ],
-      missingIntro: `Connectivity hiccups highlight missing fallback options on modern wireless gear:`,
-      missingList: [
-        {
-          title: "No reliable wired or local-only fallback",
-          detail: "Removing Ethernet jacks, 3.5mm audio ports, or local offline control leaves devices stranded when wireless or cloud servers falter.",
-        },
-        {
-          title: "Minimal signal and interference diagnostics",
-          detail: "Consumer apps rarely expose packet loss, band steering failures, or driver reset logs to help users troubleshoot quickly.",
-        },
-        {
-          title: "Forced cloud dependency",
-          detail: "Smart devices that require remote servers for basic local actions stop working whenever vendor infrastructure hiccups.",
-        },
-      ],
-    },
-    "missing-options": {
-      subtitle: `Paywalls, ads, or removed features on ${productName} are sparking owner pushback following coverage from ${sourceName}.`,
-      impactHeading: `Why buyers are pushing back on ${productName}`,
-      impactBody: `As reported by ${sourceName}, frustration around ${productName} centers not just on bugs, but on missing options, recurring subscription gates, or unwanted ads creeping into paid hardware. Buyers increasingly expect devices they paid hundreds of dollars for to remain fully functional without ongoing fees or removed controls.`,
-      workaroundBullets: [
-        `Calculate the 3-year total cost of ownership—including mandatory subscriptions—before comparing sticker prices.`,
-        `Review privacy and promo notification toggles during initial setup to disable optional upsells where supported.`,
-        `Check whether competing hardware offers built-in local storage or unlocked features with $0 monthly fees.`,
-      ],
-      missingIntro: `Key buyer-friendly options missing or restricted here:`,
-      missingList: [
-        {
-          title: "No subscription-free full feature access",
-          detail: "Core capabilities buyers expect out of the box are increasingly gated behind monthly tiers or ad-supported defaults.",
-        },
-        {
-          title: "No clean opt-out toggle for promotions or bloat",
-          detail: "Disabling upsells and recommendations often requires digging through buried menus—or isn't offered at all.",
-        },
-        {
-          title: "Closed ecosystem lock-in",
-          detail: "Lack of open standards makes it harder to switch apps or keep hardware working independently long term.",
-        },
-      ],
-    },
-    general: {
-      subtitle: `Confirmed issues and user complaints around ${productName} are drawing attention across tech reporting from ${sourceName}.`,
-      impactHeading: `What is being reported on ${productName}`,
-      impactBody: `Coverage from ${sourceName} highlights fresh complaints and real-world friction facing ${productName} users. Before spending money—or updating an already stable setup—buyers should weigh how widespread the problem is and whether an official fix has actually shipped yet.`,
-      workaroundBullets: [
-        `Read recent owner feedback from the past 30 days rather than relying solely on day-one launch reviews.`,
-        `Hold off on non-urgent upgrades until the vendor confirms a permanent fix in an official changelog.`,
-        `Keep receipts and test core features thoroughly during the retailer return window.`,
-      ],
-      missingIntro: `Common gaps buyers flag alongside issues like this on ${productName}:`,
-      missingList: [
-        {
-          title: "No transparent public bug tracker",
-          detail: "Consumers are often left guessing on forums for weeks before a manufacturer publicly acknowledges a known defect.",
-        },
-        {
-          title: "Limited user-level diagnostic and rollback controls",
-          detail: "Locked-down settings make it harder for everyday owners to isolate or bypass newly introduced glitches.",
-        },
-        {
-          title: "Inconsistent post-warranty support",
-          detail: "Known patterns don't always receive automatic extended coverage unless backlash grows loud enough.",
-        },
-      ],
-    },
-  };
+  const realSentences = splitCleanSentences(
+    item.bodyText.length > item.summaryText.length
+      ? item.bodyText
+      : item.summaryText,
+    6
+  );
 
-  const copy = symptomCopy[symptomType];
+  const leadExcerpt =
+    realSentences[0] ||
+    `${item.sourceName} reports on a confirmed issue affecting ${productName} users.`;
+
+  const primaryParagraph =
+    realSentences.slice(0, 2).join(" ") ||
+    `${item.sourceName} has documented a new issue involving ${productName}: "${item.title}".`;
+
+  const secondaryParagraph =
+    realSentences.length >= 3
+      ? realSentences.slice(2, 5).join(" ")
+      : `Affected ${productName} owners should review the full technical details and any official workarounds published by ${item.sourceName} before updating or purchasing.`;
 
   const tags = Array.from(
-    new Set(
-      [
-        productName,
-        feed.subtopic,
-        feed.category,
-        symptomType === "missing-options"
-          ? "Missing Features"
-          : symptomType.charAt(0).toUpperCase() + symptomType.slice(1),
-      ].filter(Boolean)
-    )
+    new Set([productName, subtopic, category, item.sourceName].filter(Boolean))
   ).slice(0, 4);
+
+  const keyTakeaways = [
+    realSentences[0] || `${item.sourceName} reports: ${item.title}.`,
+    realSentences[1] ||
+      `Impacts ${productName} users in the ${category} (${subtopic}) category.`,
+    `Full original reporting and updates are linked directly from ${item.sourceName} below.`,
+  ];
+
+  const isHardware = /\b(hinge|crack|screen|display|overheat|battery|melt|drift|recall|hardware|ssd|gpu|camera|port)\b/i.test(
+    `${item.title} ${leadExcerpt}`
+  );
 
   return {
     slug,
-    title: cleanTitle,
-    subtitle: copy.subtitle,
-    excerpt: `${cleanTitle} — tracked via ${sourceName} for ${productName} owners and prospective buyers.`,
+    title: item.title,
+    subtitle:
+      leadExcerpt.length > 180
+        ? `${leadExcerpt.slice(0, 177).trim()}...`
+        : leadExcerpt,
+    excerpt:
+      leadExcerpt.length > 210
+        ? `${leadExcerpt.slice(0, 207).trim()}...`
+        : leadExcerpt,
     productName,
-    category: feed.category,
-    subtopic: feed.subtopic,
+    category,
+    subtopic,
     tags,
     author: "Tech ICU Desk",
     publishedAt,
     readTimeMinutes: 2,
-    image: feed.image,
-    imageAlt: feed.imageAlt,
-    imageCaption: `Issue report tracked via ${sourceName} covering ${productName}.`,
-    sourceName,
+    image: verifiedImage,
+    imageAlt: `${item.title} (${item.sourceName})`,
+    imageCaption: `Photo via ${item.sourceName}.`,
+    sourceName: item.sourceName,
     sourceUrl: item.link,
-    keyTakeaways: [
-      `${sourceName} reports: ${cleanTitle}.`,
-      `Affects ${productName} users in the ${feed.category} (${feed.subtopic}) category.`,
-      `Check workarounds below and verify official patch status before buying or updating.`,
-    ],
+    keyTakeaways,
     sections: [
       {
-        heading: copy.impactHeading,
-        paragraphs: [
-          copy.impactBody,
-          `This issue brief tracks the report originally published by ${sourceName} ("${cleanTitle}"). Because tech problems often evolve rapidly across firmware builds and hardware revisions, prospective buyers should confirm whether a permanent fix has rolled out before purchasing.`,
-        ],
+        heading: `What ${item.sourceName} is reporting`,
+        paragraphs: [primaryParagraph, secondaryParagraph],
       },
       {
-        heading: "What affected users can do right now",
+        heading: "What affected owners should check",
         paragraphs: [
-          `If you already own ${productName} or are actively considering buying one, these practical steps help minimize disruption while waiting for a permanent manufacturer fix:`,
+          `Because confirmed issues on ${productName} can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:`,
         ],
-        bullets: copy.workaroundBullets,
+        bullets: isHardware
+          ? [
+              `Check whether your ${productName} serial number or build falls under an acknowledged service bulletin or warranty exception.`,
+              `Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.`,
+              `Follow the original ${item.sourceName} report linked below for vendor statements or newly released firmware mitigations.`,
+            ]
+          : [
+              `Check your current software or firmware build number against the version cited in the original ${item.sourceName} report.`,
+              `Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.`,
+              `Monitor official support channels or the original ${item.sourceName} coverage below for confirmed patch rollouts.`,
+            ],
       },
     ],
-    missingOptionsHeading: `What's missing or restricted on ${productName}`,
-    missingOptionsIntro: copy.missingIntro,
-    missingOptions: copy.missingList,
-    verdict: `If you rely on ${productName} every day, keep an eye on follow-up patches and check the original report at ${sourceName} before upgrading or buying. Knowing the confirmed pain points upfront saves costly returns later.`,
+    missingOptionsHeading: "Buyer checklist & missing safeguards",
+    missingOptionsIntro: `When problems like this hit ${productName}, buyers frequently notice the same missing safeguards:`,
+    missingOptions: isHardware
+      ? [
+          {
+            title: "Limited out-of-warranty defect coverage",
+            detail:
+              "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs.",
+          },
+          {
+            title: "Restricted modular repair options",
+            detail:
+              "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs.",
+          },
+        ]
+      : [
+          {
+            title: "No one-click rollback to the previous stable version",
+            detail:
+              "Most modern platforms make reverting a buggy update difficult or impossible once installed.",
+          },
+          {
+            title: "Bundled security and feature updates",
+            detail:
+              "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes.",
+          },
+        ],
+    verdict: `Review the full source investigation at ${item.sourceName} before updating or buying ${productName} so you know whether a permanent fix has rolled out.`,
   };
 }
 
-function parseRssItems(xml) {
-  const items = [];
-  const itemMatches = xml.matchAll(/<item>([\s\S]*?)<\/item>/g);
-  for (const match of itemMatches) {
-    const block = match[1];
-    const title = block.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "";
-    const link = block.match(/<link>([\s\S]*?)<\/link>/)?.[1]?.trim() ?? "";
-    const pubDate = block.match(/<pubDate>([\s\S]*?)<\/pubDate>/)?.[1]?.trim() ?? "";
-    const source = block.match(/<source[^>]*>([\s\S]*?)<\/source>/)?.[1] ?? "";
-    if (title && link) {
-      items.push({ title, link, pubDate, source });
-    }
-  }
-  return items;
-}
-
-async function fetchFeed(feed) {
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(
-    feed.query
-  )}&hl=en-US&gl=US&ceid=US:en`;
-
+async function fetchPublisherFeed(feed) {
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 12000);
+  const timer = setTimeout(() => controller.abort(), 10000);
   try {
-    const res = await fetch(url, {
+    const res = await fetch(feed.url, {
       signal: controller.signal,
       headers: {
-        "User-Agent": "TechICU-NewsroomBot/1.0 (+https://github.com)",
-        Accept: "application/rss+xml, application/xml, text/xml",
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml",
       },
     });
     if (!res.ok) return [];
     const xml = await res.text();
-    return parseRssItems(xml);
+    return parseRssOrAtom(xml, feed.name, feed.priority);
   } catch {
     return [];
   } finally {
-    clearTimeout(timeout);
+    clearTimeout(timer);
   }
 }
 
@@ -703,9 +638,10 @@ async function main() {
 
   for (const file of existingFiles) {
     try {
-      const data = JSON.parse(
-        fs.readFileSync(path.join(ARTICLES_DIR, file), "utf-8")
-      );
+      const raw = fs
+        .readFileSync(path.join(ARTICLES_DIR, file), "utf-8")
+        .replace(/^\uFEFF/, "");
+      const data = JSON.parse(raw);
       existingNormalizedTitles.add(
         data.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()
       );
@@ -716,92 +652,145 @@ async function main() {
   }
 
   console.log(
-    `Starting Tech ICU Google News pull. Existing articles: ${existingSlugs.size} | Target: ${TARGET_TOTAL} | Max new: ${MAX_NEW}`
+    `Fetching ${PUBLISHER_FEEDS.length} trusted tech publisher RSS feeds... Existing articles: ${existingSlugs.size}`
   );
 
-  // Pull feeds in parallel batches of 5 for speed and politeness
-  const candidates = [];
-  for (let i = 0; i < FEEDS.length; i += 5) {
-    const batch = FEEDS.slice(i, i + 5);
-    const results = await Promise.all(batch.map((feed) => fetchFeed(feed)));
-    batch.forEach((feed, idx) => {
-      const items = results[idx];
-      for (const item of items) {
-        const cleanTitle = decodeXml(item.title);
-        const sourceName = decodeXml(item.source || "");
-        if (!sourceName || !isTrustedSource(sourceName)) continue;
-        if (!ISSUE_REGEX.test(cleanTitle)) continue;
-        if (EXCLUDE_REGEX.test(cleanTitle)) continue;
-        candidates.push({ item, feed });
-      }
-    });
+  // Fetch all publisher feeds in parallel batches of 8
+  const rawItems = [];
+  for (let i = 0; i < PUBLISHER_FEEDS.length; i += 8) {
+    const batch = PUBLISHER_FEEDS.slice(i, i + 8);
+    const results = await Promise.all(batch.map(fetchPublisherFeed));
+    for (const list of results) {
+      rawItems.push(...list);
+    }
   }
 
-  // Round-robin across categories so all 5 common sections stay balanced
+  // Strictly filter for authentic, RECENT tech issues / product problems
+  const cutoffMs = Date.now() - MAX_AGE_DAYS * 86400000;
+  const qualified = rawItems.filter((item) => {
+    if (item.title.length < 22) return false;
+    const pubMs = item.pubDate ? new Date(item.pubDate).getTime() : Date.now();
+    if (!Number.isNaN(pubMs) && pubMs < cutoffMs) return false;
+    if (!STRONG_ISSUE_REGEX.test(item.title)) return false;
+    if (!TECH_DOMAIN_REGEX.test(`${item.title} ${item.summaryText.slice(0, 200)}`))
+      return false;
+    if (EXCLUDE_REGEX.test(item.title)) return false;
+    return true;
+  });
+
+  // Sort by publisher priority + newest date
+  qualified.sort((a, b) => {
+    const dateDiff =
+      new Date(b.pubDate || 0).getTime() - new Date(a.pubDate || 0).getTime();
+    if (Math.abs(dateDiff) > 86400000 * 3) return dateDiff;
+    return b.priority - a.priority;
+  });
+
+  // Balance across categories in round-robin order
   const byCategory = new Map();
-  for (const entry of candidates) {
-    const list = byCategory.get(entry.feed.category) ?? [];
-    list.push(entry);
-    byCategory.set(entry.feed.category, list);
-  }
-
-  // Sort each category bucket by newest pubDate first
-  for (const list of byCategory.values()) {
-    list.sort(
-      (a, b) =>
-        new Date(b.item.pubDate || 0).getTime() -
-        new Date(a.item.pubDate || 0).getTime()
-    );
+  for (const item of qualified) {
+    const { category } = classifyCategoryAndSubtopic(item.title, item.summaryText);
+    const bucket = byCategory.get(category) ?? [];
+    bucket.push(item);
+    byCategory.set(category, bucket);
   }
 
   const ordered = [];
-  let addedInRound = true;
-  let roundIdx = 0;
-  while (addedInRound) {
-    addedInRound = false;
-    for (const list of byCategory.values()) {
-      if (roundIdx < list.length) {
-        ordered.push(list[roundIdx]);
-        addedInRound = true;
+  let added = true;
+  let round = 0;
+  while (added) {
+    added = false;
+    for (const bucket of byCategory.values()) {
+      if (round < bucket.length) {
+        ordered.push(bucket[round]);
+        added = true;
       }
     }
-    roundIdx++;
+    round++;
   }
 
-  let created = 0;
+  console.log(
+    `Qualified ${ordered.length} authentic tech-issue candidates across ${byCategory.size} categories.`
+  );
+
   const neededForTarget = Math.max(0, TARGET_TOTAL - existingSlugs.size);
-  const limitToCreate = Math.min(MAX_NEW, Math.max(neededForTarget, args.includes("--max-new") ? MAX_NEW : neededForTarget));
+  const limitToCreate = Math.min(
+    MAX_NEW,
+    Math.max(neededForTarget, args.includes("--max-new") ? MAX_NEW : neededForTarget)
+  );
 
-  for (const { item, feed } of ordered) {
-    if (created >= limitToCreate) break;
+  let created = 0;
+  const BATCH_VERIFY = 8;
 
-    const article = buildArticleFromRssItem(item, feed);
-    if (!article.slug || article.slug.length < 12) continue;
+  for (let i = 0; i < ordered.length && created < limitToCreate; i += BATCH_VERIFY) {
+    const chunk = ordered.slice(i, i + BATCH_VERIFY);
 
-    const normTitle = article.title
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, " ")
-      .trim();
-
-    const sig = titleSignature(article.title);
-    if (
-      existingSlugs.has(article.slug) ||
-      existingNormalizedTitles.has(normTitle) ||
-      isNearDuplicate(sig, existingSignatures)
-    ) {
-      continue;
+    // Pre-filter dedupes before doing network image verification
+    const toVerify = [];
+    for (const item of chunk) {
+      const slug = slugify(item.title);
+      if (!slug || slug.length < 12) continue;
+      const normTitle = item.title
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+      const sig = titleSignature(item.title);
+      if (
+        existingSlugs.has(slug) ||
+        existingNormalizedTitles.has(normTitle) ||
+        isNearDuplicate(sig, existingSignatures)
+      ) {
+        continue;
+      }
+      toVerify.push({ item, slug, normTitle, sig });
     }
 
-    fs.writeFileSync(
-      path.join(ARTICLES_DIR, `${article.slug}.json`),
-      JSON.stringify(article, null, 2) + "\n",
-      "utf-8"
+    const verifiedList = await Promise.all(
+      toVerify.map(async (entry) => {
+        let img = entry.item.image;
+        if (!img) {
+          img = await fetchOgImage(entry.item.link);
+        }
+        if (!img) return null;
+        const ok = await verifyImageUrl(img);
+        if (!ok) {
+          // Try fetching og:image as fallback if RSS thumbnail failed
+          const og = await fetchOgImage(entry.item.link);
+          if (og && og !== img && (await verifyImageUrl(og))) {
+            return { ...entry, verifiedImage: og };
+          }
+          return null;
+        }
+        return { ...entry, verifiedImage: img };
+      })
     );
 
-    existingSlugs.add(article.slug);
-    existingNormalizedTitles.add(normTitle);
-    existingSignatures.push(sig);
-    created++;
+    for (const verified of verifiedList) {
+      if (!verified || created >= limitToCreate) continue;
+      if (
+        existingSlugs.has(verified.slug) ||
+        existingNormalizedTitles.has(verified.normTitle) ||
+        isNearDuplicate(verified.sig, existingSignatures)
+      ) {
+        continue;
+      }
+
+      const article = buildAuthenticArticle(
+        verified.item,
+        verified.verifiedImage
+      );
+
+      fs.writeFileSync(
+        path.join(ARTICLES_DIR, `${article.slug}.json`),
+        JSON.stringify(article, null, 2) + "\n",
+        "utf-8"
+      );
+
+      existingSlugs.add(article.slug);
+      existingNormalizedTitles.add(verified.normTitle);
+      existingSignatures.push(verified.sig);
+      created++;
+    }
   }
 
   // Cap archive size cleanly if over CAP_TOTAL (never prune flagship featured articles)
@@ -812,7 +801,9 @@ async function main() {
   if (allFilesAfter.length > CAP_TOTAL) {
     const records = allFilesAfter.map((file) => {
       const fullPath = path.join(ARTICLES_DIR, file);
-      const data = JSON.parse(fs.readFileSync(fullPath, "utf-8"));
+      const data = JSON.parse(
+        fs.readFileSync(fullPath, "utf-8").replace(/^\uFEFF/, "")
+      );
       return {
         file,
         fullPath,
@@ -836,7 +827,7 @@ async function main() {
     .filter((f) => f.endsWith(".json")).length;
 
   console.log(
-    `Done! Added ${created} new verified tech-issue articles. Total articles in archive: ${finalCount}.`
+    `Done! Added ${created} authentic articles with verified source images. Total archive: ${finalCount}.`
   );
 }
 

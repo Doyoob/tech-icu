@@ -1,0 +1,60 @@
+{
+  "slug": "some-motorola-edge-and-moto-g-phones-are-suddenly-dying-leaving-owners-facin",
+  "title": "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs",
+  "subtitle": "✦ TL;DR Motorola phone owners are reporting motherboard failures affecting several Edge and Moto G models.",
+  "excerpt": "✦ TL;DR Motorola phone owners are reporting motherboard failures affecting several Edge and Moto G models.",
+  "productName": "Android",
+  "category": "Phones",
+  "subtopic": "Android",
+  "tags": [
+    "Android",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2025/04/Motorola-Moto-Edge-60-Fusion-featured.jpg",
+  "imageAlt": "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/motorola-phone-motherboard-failure-3750155/",
+  "keyTakeaways": [
+    "✦ TL;DR Motorola phone owners are reporting motherboard failures affecting several Edge and Moto G models.",
+    "One Edge 50 Fusion discussion on Motorola's community forum spans 48 pages and contains nearly 480 posts.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Motorola phone owners are reporting motherboard failures affecting several Edge and Moto G models. One Edge 50 Fusion discussion on Motorola's community forum spans 48 pages and contains nearly 480 posts.",
+        "Some owners face repair bills exceeding their phones' original purchase prices, while others report replacement parts shortages. When Motorola launched the Edge 50 Neo in 2024, we welcomed it as the company's first smartphone to offer five years of Android OS upgrades . But a generous software update commitment means little if the hardware doesn't last long enough to benefit from it."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Android can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Android, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Android so you know whether a permanent fix has rolled out."
+}

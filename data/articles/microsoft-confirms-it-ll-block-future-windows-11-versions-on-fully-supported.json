@@ -1,0 +1,60 @@
+{
+  "slug": "microsoft-confirms-it-ll-block-future-windows-11-versions-on-fully-supported",
+  "title": "Microsoft confirms it'll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours",
+  "subtitle": "Microsoft has quietly confirmed that it'll block you from installing future major versions of Windows 11 on a PC that's missing a specific Secure Boot certificate called Windows...",
+  "excerpt": "Microsoft has quietly confirmed that it'll block you from installing future major versions of Windows 11 on a PC that's missing a specific Secure Boot certificate called Windows UEFI CA 2023 .",
+  "productName": "Windows 11",
+  "category": "Software & OS",
+  "subtopic": "Windows 11",
+  "tags": [
+    "Windows 11",
+    "Software & OS",
+    "Windows Latest"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-17",
+  "readTimeMinutes": 2,
+  "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-system-requirement-error.png",
+  "imageAlt": "Microsoft confirms it'll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours (Windows Latest)",
+  "imageCaption": "Photo via Windows Latest.",
+  "sourceName": "Windows Latest",
+  "sourceUrl": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+  "keyTakeaways": [
+    "Microsoft has quietly confirmed that it'll block you from installing future major versions of Windows 11 on a PC that's missing a specific Secure Boot certificate called Windows UEFI CA 2023 .",
+    "This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on.",
+    "Full original reporting and updates are linked directly from Windows Latest below."
+  ],
+  "sections": [
+    {
+      "heading": "What Windows Latest is reporting",
+      "paragraphs": [
+        "Microsoft has quietly confirmed that it'll block you from installing future major versions of Windows 11 on a PC that's missing a specific Secure Boot certificate called Windows UEFI CA 2023 . This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on.",
+        "Now, if you've been following the development of Secure Boot, you might remember that Microsoft specifically told us in October 2026 that Windows 11 would continue to boot just fine even if we missed the Secure Boot update. That still remains the case, but Microsoft never said it would offer future Windows feature releases, such as 27H2/28H2, to PCs without newer Secure Boot trust certificates. For example, I've got a PC that I intentionally blocked from receiving the certificates, and it still boots just fine, gets monthly updates and new features, and was even offered Windows 11 26H2."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Windows Latest report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Windows Latest coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Windows Latest before updating or buying Windows 11 so you know whether a permanent fix has rolled out."
+}

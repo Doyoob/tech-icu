@@ -1,0 +1,60 @@
+{
+  "slug": "microsoft-knew-about-windows-11-s-task-manager-cpu-bug-for-39-days-but-still",
+  "title": "Microsoft knew about Windows 11's Task Manager CPU bug for 39 days, but still shipped it to everyone",
+  "subtitle": "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked.",
+  "excerpt": "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked.",
+  "productName": "Windows 11",
+  "category": "Software & OS",
+  "subtopic": "Windows 11",
+  "tags": [
+    "Windows 11",
+    "Software & OS",
+    "Windows Latest"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-18",
+  "readTimeMinutes": 2,
+  "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/CPU-frequency-stuck-at-1.15-under-light-use-after-Windows-11-December-2026-update.jpg",
+  "imageAlt": "Microsoft knew about Windows 11's Task Manager CPU bug for 39 days, but still shipped it to everyone (Windows Latest)",
+  "imageCaption": "Photo via Windows Latest.",
+  "sourceName": "Windows Latest",
+  "sourceUrl": "https://www.windowslatest.com/2026/12/18/microsoft-knew-about-windows-11s-task-manager-cpu-bug-for-39-days-but-still-shipped-it-to-everyone/",
+  "keyTakeaways": [
+    "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked.",
+    "For example, on one of my PCs with an Ultra 7 155H, the CPU speed under Performance is stuck at 1.",
+    "Full original reporting and updates are linked directly from Windows Latest below."
+  ],
+  "sections": [
+    {
+      "heading": "What Windows Latest is reporting",
+      "paragraphs": [
+        "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked. For example, on one of my PCs with an Ultra 7 155H, the CPU speed under Performance is stuck at 1.",
+        "If you've installed recent Windows updates, you shouldn't blindly believe the data in Task Manager and should use third-party tools until bugs are patched. Microsoft has been aware of the issue for almost two months, but the bug still made it into the production release, and the company doesn't have a fix yet. In March 2026, Microsoft promised it would make Windows a better operating system , and we later heard from Nadella that the company would focus on getting the fundamentals right ."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Windows 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Windows Latest report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Windows Latest coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Windows 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Windows Latest before updating or buying Windows 11 so you know whether a permanent fix has rolled out."
+}
