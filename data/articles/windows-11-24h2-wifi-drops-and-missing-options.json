@@ -29,7 +29,7 @@
                          "heading":  "Intermittent Wi-Fi dropouts after sleep",
                          "paragraphs":  [
                                             "Across Microsoft Feedback Hub, r/Windows11, and OEM forums from Lenovo, Dell, and ASUS, one of the most persistent 24H2 headaches is wireless instability right after resuming from sleep. The laptop displays a connected Wi-Fi icon with no throughput until you toggle Airplane Mode or reset the adapter.",
-                                            "In many cases, updating directly from the chipmaker\u0027s site (Intel or MediaTek) rather than waiting on Windows Updateâ€”and disabling \u0027Allow the computer to turn off this device to save power\u0027 inside Device Managerâ€”cuts down the drops, though users shouldn\u0027t have to dig into legacy Control Panel dialogs in 2026."
+                                            "In many cases, updating directly from the chipmaker\u0027s site (Intel or MediaTek) rather than waiting on Windows Update—and disabling \u0027Allow the computer to turn off this device to save power\u0027 inside Device Manager—cuts down the drops, though users shouldn\u0027t have to dig into legacy Control Panel dialogs in 2026."
                                         ]
                      },
                      {
@@ -39,7 +39,7 @@
                                         ],
                          "bullets":  [
                                          "Set \u0027When I close the lid\u0027 on battery to Hibernate instead of Sleep.",
-                                         "Unplug AC power before putting the laptop to sleepâ€”Windows sometimes locks into a high-power sleep state if unplugged mid-transition.",
+                                         "Unplug AC power before putting the laptop to sleep—Windows sometimes locks into a high-power sleep state if unplugged mid-transition.",
                                          "Run \u0027powercfg /sleepstudy\u0027 in an elevated terminal to spot which background service woke your machine."
                                      ]
                      }

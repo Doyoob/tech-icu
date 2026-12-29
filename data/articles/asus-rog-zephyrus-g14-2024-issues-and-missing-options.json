@@ -19,9 +19,9 @@
     "imageCaption":  "The 2024 aluminum chassis looks sleek, but hides completely soldered memory with zero SO-DIMM slots.",
     "trending":  true,
     "keyTakeaways":  [
-                         "ASUS removed the SO-DIMM RAM slot in the 2024 redesignâ€”locking base 16GB buyers out of 32GB upgrades forever.",
+                         "ASUS removed the SO-DIMM RAM slot in the 2024 redesign—locking base 16GB buyers out of 32GB upgrades forever.",
                          "Preinstalled Armoury Crate frequently keeps the Nvidia dGPU awake on battery, slashing runtime below 3 hours.",
-                         "Sustained gaming pushes temps above the F-key row past 50Â°C with a noticeable high-pitched third fan."
+                         "Sustained gaming pushes temps above the F-key row past 50°C with a noticeable high-pitched third fan."
                      ],
     "sections":  [
                      {
@@ -34,7 +34,7 @@
                      {
                          "heading":  "USB-C charging wears the battery over time",
                          "paragraphs":  [
-                                            "Travelers hoping to leave the proprietary 180W rectangular brick at home should note a confirmed hardware quirk: 100W USB-C charging does not cleanly bypass the battery once your charge cap is reached. Instead, it continuously micro-cycles the cell under load, leading to 8â€“12% faster first-year battery wear among desk USB-C users."
+                                            "Travelers hoping to leave the proprietary 180W rectangular brick at home should note a confirmed hardware quirk: 100W USB-C charging does not cleanly bypass the battery once your charge cap is reached. Instead, it continuously micro-cycles the cell under load, leading to 8–12% faster first-year battery wear among desk USB-C users."
                                         ]
                      }
                  ],
@@ -43,7 +43,7 @@
     "missingOptions":  [
                            {
                                "title":  "No RAM upgrade slot (100% soldered)",
-                               "detail":  "Buying the heavily promoted 16GB RTX 4060 model traps you at 16GB permanentlyâ€”you must spend $400+ more upfront for 32GB."
+                               "detail":  "Buying the heavily promoted 16GB RTX 4060 model traps you at 16GB permanently—you must spend $400+ more upfront for 32GB."
                            },
                            {
                                "title":  "No anti-glare matte display option",

@@ -18,8 +18,8 @@
     "imageAlt":  "White wireless outdoor home security camera mounted on modern wood and brick wall",
     "imageCaption":  "Outdoor winter mounting exposes both lithium cold-weather shutdowns and Arlo\u0027s closed subscription model.",
     "keyTakeaways":  [
-                         "After the 30-day trial, Arlo removes cloud clip history, person/package detection, and activity zones unless you pay $7.99â€“$17.99/mo.",
-                         "Freezing weather slashes real battery life to 2â€“5 weeks and automatically disables battery recharging below 32Â°F (0Â°C).",
+                         "After the 30-day trial, Arlo removes cloud clip history, person/package detection, and activity zones unless you pay $7.99–$17.99/mo.",
+                         "Freezing weather slashes real battery life to 2–5 weeks and automatically disables battery recharging below 32°F (0°C).",
                          "No on-camera microSD slot, no standard USB-C port, and no RTSP stream for local NVRs."
                      ],
     "sections":  [
@@ -50,7 +50,7 @@
                            },
                            {
                                "title":  "No RTSP / ONVIF local NVR support",
-                               "detail":  "Streams stay locked inside Arlo\u0027s appâ€”blocking Synology NAS, Frigate, or Home Assistant local recording."
+                               "detail":  "Streams stay locked inside Arlo\u0027s app—blocking Synology NAS, Frigate, or Home Assistant local recording."
                            },
                            {
                                "title":  "No standard USB-C charging port",

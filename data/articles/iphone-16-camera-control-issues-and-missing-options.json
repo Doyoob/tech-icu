@@ -21,13 +21,13 @@
     "keyTakeaways":  [
                          "Many owners disable Camera Control light-press gestures after accidental zoom shifts and awkward portrait-mode reach.",
                          "At $799, the display remains locked at 60Hz with no Always-On Display option.",
-                         "The USB-C port is still capped at 480 Mbps USB 2.0 speedsâ€”slowing down large video transfers."
+                         "The USB-C port is still capped at 480 Mbps USB 2.0 speeds—slowing down large video transfers."
                      ],
     "sections":  [
                      {
                          "heading":  "Camera Control feels awkward in real daily use",
                          "paragraphs":  [
-                                            "Apple marketed the capacitive Camera Control button as the defining hardware upgrade on the iPhone 16 series. In practice, forums like MacRumors and r/iphone are filled with owners admitting they switched it to double-clickâ€”or turned off its swipe adjustments entirely.",
+                                            "Apple marketed the capacitive Camera Control button as the defining hardware upgrade on the iPhone 16 series. In practice, forums like MacRumors and r/iphone are filled with owners admitting they switched it to double-click—or turned off its swipe adjustments entirely.",
                                             "Positioned too far inward for comfortable portrait one-handed reach and requiring a stiff press that can subtly shake night shots, the button often ends up slower than tapping the on-screen shutter. Case cutouts around the recessed sapphire surface also make sliding gestures fiddly."
                                         ]
                      },
@@ -43,7 +43,7 @@
     "missingOptions":  [
                            {
                                "title":  "No 120Hz ProMotion refresh rate",
-                               "detail":  "Scrolling remains locked to 60Hzâ€”immediately noticeable if you have ever used an iPad Pro, MacBook Pro, or rival flagship."
+                               "detail":  "Scrolling remains locked to 60Hz—immediately noticeable if you have ever used an iPad Pro, MacBook Pro, or rival flagship."
                            },
                            {
                                "title":  "No Always-On Display option",
@@ -51,7 +51,7 @@
                            },
                            {
                                "title":  "No USB 3 fast data transfer (stuck on USB 2.0)",
-                               "detail":  "Moving 4K video clips off the phone over a cable crawls at 480 Mbpsâ€”20x slower than the Pro models."
+                               "detail":  "Moving 4K video clips off the phone over a cable crawls at 480 Mbps—20x slower than the Pro models."
                            },
                            {
                                "title":  "No dedicated telephoto zoom lens",

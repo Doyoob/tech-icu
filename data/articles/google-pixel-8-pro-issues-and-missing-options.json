@@ -19,7 +19,7 @@
     "imageCaption":  "On home Wi-Fi the Pixel 8 Pro shines, but weak 5G coverage exposes the Exynos 5300 modem\u0027s efficiency gap.",
     "trending":  true,
     "keyTakeaways":  [
-                         "5G cellular days regularly drop screen-on time to 4â€“4.5 hours alongside noticeable warmth during Android Auto or hotspot use.",
+                         "5G cellular days regularly drop screen-on time to 4–4.5 hours alongside noticeable warmth during Android Auto or hotspot use.",
                          "Owners documented 120Hz scrolling micro-stutter in Reddit, X, and Play Store feeds on Google\u0027s own Issue Tracker.",
                          "Wired charging caps around 30W (~80 min full charge) and there is no ultrasonic fingerprint reader."
                      ],
@@ -28,7 +28,7 @@
                          "heading":  "Why 5G commutes drain the Pixel 8 Pro so fast",
                          "paragraphs":  [
                                             "Most glowing Pixel 8 Pro reviews were tested largely on strong office Wi-Fi. Once buyers take the phone onto daily 5G commutes or inside buildings with weak bars, Samsung\u0027s Exynos 5300 modem draws noticeably more power and generates more warmth than competing Qualcomm Snapdragon flagships.",
-                                            "Hundreds of threads on r/GooglePixel report identical results: switching Preferred Network Type from 5G down to LTE immediately recovers 25% to 30% more battery lifeâ€”a frustrating compromise to make on a former $999 flagship."
+                                            "Hundreds of threads on r/GooglePixel report identical results: switching Preferred Network Type from 5G down to LTE immediately recovers 25% to 30% more battery life—a frustrating compromise to make on a former $999 flagship."
                                         ]
                      },
                      {
@@ -46,7 +46,7 @@
                                "detail":  "The optical under-display sensor blasts a bright white flash in dark bedrooms and struggles with thicker tempered glass protectors."
                            },
                            {
-                               "title":  "No fast 45Wâ€“80W wired charging",
+                               "title":  "No fast 45W–80W wired charging",
                                "detail":  "Topping up from empty takes ~80 minutes and slows even further if the phone is already warm from navigation."
                            },
                            {

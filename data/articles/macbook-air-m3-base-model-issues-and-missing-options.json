@@ -35,7 +35,7 @@
                      {
                          "heading":  "Fanless throttling and the Midnight smudge tax",
                          "paragraphs":  [
-                                            "With no internal fan, sustained 4K exports or batch RAW photo edits push M3 temperatures past 100Â°C before macOS dials back performance by 20% to 30%. Meanwhile, buyers who pick the popular Midnight finish continue reporting stubborn palm-rest oil smudges and tiny bright silver chips around the USB-C port cutouts despite Apple\u0027s updated anodization seal."
+                                            "With no internal fan, sustained 4K exports or batch RAW photo edits push M3 temperatures past 100°C before macOS dials back performance by 20% to 30%. Meanwhile, buyers who pick the popular Midnight finish continue reporting stubborn palm-rest oil smudges and tiny bright silver chips around the USB-C port cutouts despite Apple\u0027s updated anodization seal."
                                         ]
                      }
                  ],
@@ -48,7 +48,7 @@
                            },
                            {
                                "title":  "No dual external displays with the lid open",
-                               "detail":  "Plugging in two monitors forces clamshell modeâ€”shutting off your laptop screen, webcam, and Touch ID key."
+                               "detail":  "Plugging in two monitors forces clamshell mode—shutting off your laptop screen, webcam, and Touch ID key."
                            },
                            {
                                "title":  "No 120Hz ProMotion or matte screen option",
@@ -59,7 +59,7 @@
                                "detail":  "You are locked into Apple\u0027s steep $200-per-tier factory storage pricing for the life of the machine."
                            }
                        ],
-    "verdict":  "Skip any discounted 8GB MacBook Air M3 completely. If you want an Air, start at 16GB/512GBâ€”and if you live on dual monitors or hate carrying hubs, step up to a 14-inch MacBook Pro or a port-rich Windows ultrabook.",
+    "verdict":  "Skip any discounted 8GB MacBook Air M3 completely. If you want an Air, start at 16GB/512GB—and if you live on dual monitors or hate carrying hubs, step up to a 14-inch MacBook Pro or a port-rich Windows ultrabook.",
     "alternativeNote":  {
                             "productName":  "MacBook Pro 14 (16GB+) or ASUS Zenbook 14 OLED",
                             "reason":  "Adds built-in HDMI, a 120Hz screen, and far fewer port and cooling compromises.",
