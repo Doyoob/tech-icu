@@ -1,6 +1,6 @@
 "use client";
 
-import Script from "next/script";
+import { useEffect, useRef } from "react";
 import { adConfig } from "@/lib/ad-config";
 
 export type AdSlotVariant = "native" | "sidebar";
@@ -11,43 +11,97 @@ interface AdSlotProps {
   className?: string;
 }
 
-const SLOT_META: Record<
-  AdSlotVariant,
-  { minHeight: string; description: string }
-> = {
-  native: {
-    minHeight: "min-h-[110px]",
-    description: "Native Banner Slot (Adsterra / Monetag)",
-  },
-  sidebar: {
-    minHeight: "min-h-[250px]",
-    description: "300 × 250 Sidebar Slot",
-  },
-};
+/**
+ * Renders Adsterra's Native Banner cleanly inside Next.js App Router,
+ * re-initializing properly on client-side route transitions.
+ */
+function NativeBannerUnit({ slotId }: { slotId: string }) {
+  const hostRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host || !adConfig.nativeBannerScriptSrc) return;
+
+    host.innerHTML = "";
+
+    const container = document.createElement("div");
+    container.id = adConfig.nativeBannerContainerId;
+    host.appendChild(container);
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.setAttribute("data-cfasync", "false");
+    script.src = adConfig.nativeBannerScriptSrc;
+    host.appendChild(script);
+
+    return () => {
+      host.innerHTML = "";
+    };
+  }, [slotId]);
+
+  return (
+    <div
+      ref={hostRef}
+      className="min-h-[110px] w-full overflow-hidden"
+    />
+  );
+}
 
 /**
- * Lightweight Phase 1 Ad Slot (max 2 on-page units per view).
- * Uses `strategy="lazyOnload"` when live scripts are configured so Core Web Vitals
- * and Google SEO rankings stay fast.
+ * Renders Adsterra's 300x250 sync iframe banner inside an isolated srcDoc
+ * iframe so `atOptions` + `document.write` execute cleanly without blocking
+ * React hydration or breaking SPA navigation.
  */
+function SidebarBanner300x250() {
+  const key = adConfig.sidebarBannerKey;
+  const src = adConfig.sidebarScriptSrc;
+
+  const srcDoc = `<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body { margin: 0; padding: 0; overflow: hidden; background: transparent; display: flex; align-items: center; justify-content: center; width: 300px; height: 250px; }
+    </style>
+  </head>
+  <body>
+    <script>
+      atOptions = {
+        'key' : '${key}',
+        'format' : 'iframe',
+        'height' : 250,
+        'width' : 300,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="${src}"></script>
+  </body>
+</html>`;
+
+  return (
+    <div className="flex w-full justify-center">
+      <iframe
+        title="Advertisement"
+        srcDoc={srcDoc}
+        width={300}
+        height={250}
+        loading="lazy"
+        scrolling="no"
+        frameBorder={0}
+        className="h-[250px] w-[300px] border-0 overflow-hidden"
+      />
+    </div>
+  );
+}
+
 export function AdSlot({
   slotId,
   variant = "native",
   className = "",
 }: AdSlotProps) {
-  const meta = SLOT_META[variant];
   const isLive = adConfig.provider !== "none";
 
-  const liveSrc =
-    variant === "native"
-      ? adConfig.nativeBannerScriptSrc
-      : adConfig.sidebarScriptSrc;
-  const liveContainerId =
-    variant === "native"
-      ? adConfig.nativeBannerContainerId
-      : adConfig.sidebarContainerId;
-
-  if (isLive && liveSrc) {
+  if (isLive && variant === "native" && adConfig.nativeBannerScriptSrc) {
     return (
       <aside
         aria-label="Advertisement"
@@ -55,19 +109,31 @@ export function AdSlot({
         data-ad-provider={adConfig.provider}
         className={`w-full ${className}`}
       >
-        <p className="mb-1 text-center text-[10px] font-medium uppercase tracking-[0.14em] text-neutral-400 dark:text-neutral-500">
+        <p className="mb-1.5 text-center text-[10px] font-medium uppercase tracking-[0.14em] text-neutral-400 dark:text-neutral-500">
           Advertisement
         </p>
-        <div
-          id={liveContainerId}
-          className={`flex w-full items-center justify-center ${meta.minHeight}`}
-        />
-        <Script
-          id={`ad-slot-${slotId}`}
-          src={liveSrc}
-          strategy="lazyOnload"
-          data-cfasync="false"
-        />
+        <NativeBannerUnit slotId={slotId} />
+      </aside>
+    );
+  }
+
+  if (
+    isLive &&
+    variant === "sidebar" &&
+    adConfig.sidebarScriptSrc &&
+    adConfig.sidebarBannerKey
+  ) {
+    return (
+      <aside
+        aria-label="Advertisement"
+        data-ad-slot={slotId}
+        data-ad-provider={adConfig.provider}
+        className={`w-full ${className}`}
+      >
+        <p className="mb-1.5 text-center text-[10px] font-medium uppercase tracking-[0.14em] text-neutral-400 dark:text-neutral-500">
+          Advertisement
+        </p>
+        <SidebarBanner300x250 />
       </aside>
     );
   }
@@ -86,10 +152,11 @@ export function AdSlot({
         Advertisement
       </p>
       <div
-        className={`flex w-full flex-col items-center justify-center gap-0.5 border border-neutral-200 bg-neutral-50 text-center text-neutral-400 dark:border-neutral-800 dark:bg-[#161616] dark:text-neutral-500 ${meta.minHeight}`}
+        className={`flex w-full items-center justify-center border border-neutral-200 bg-neutral-50 text-xs text-neutral-400 dark:border-neutral-800 dark:bg-[#161616] dark:text-neutral-500 ${
+          variant === "sidebar" ? "min-h-[250px]" : "min-h-[110px]"
+        }`}
       >
-        <span className="text-xs font-medium">{meta.description}</span>
-        <span className="font-mono text-[10px] opacity-80">{slotId}</span>
+        <span className="font-mono text-[10px]">{slotId}</span>
       </div>
     </aside>
   );
