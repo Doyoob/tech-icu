@@ -1,0 +1,60 @@
+{
+  "slug": "researcher-reveals-ios-zero-day-after-waiting-nearly-five-months-for-apple-t",
+  "title": "Researcher Reveals iOS Zero-Day After Waiting Nearly Five Months for Apple to Fix It",
+  "subtitle": "Security researcher lostfnm has publicly disclosed a new iOS zero-day vulnerability after waiting nearly five months for Apple to address the security issue.",
+  "excerpt": "Security researcher lostfnm has publicly disclosed a new iOS zero-day vulnerability after waiting nearly five months for Apple to address the security issue.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "The Mac Observer"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-17",
+  "readTimeMinutes": 2,
+  "image": "https://www.macobserver.com/wp-content/uploads/2026/04/Apple-to-Release-iOS-18-Security-Update-to-Fix-DarkSword-Exploit-on-More-iPhones.png",
+  "imageAlt": "Researcher Reveals iOS Zero-Day After Waiting Nearly Five Months for Apple to Fix It (The Mac Observer)",
+  "imageCaption": "Photo via The Mac Observer.",
+  "sourceName": "The Mac Observer",
+  "sourceUrl": "https://www.macobserver.com/news/researcher-reveals-ios-zero-day-after-waiting-nearly-five-months-for-apple-to-fix-it/",
+  "keyTakeaways": [
+    "Security researcher lostfnm has publicly disclosed a new iOS zero-day vulnerability after waiting nearly five months for Apple to address the security issue.",
+    "The vulnerability, dubbed hotd0g, allows malicious iPhone apps to read and modify files belonging to other installed apps.",
+    "Full original reporting and updates are linked directly from The Mac Observer below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Mac Observer is reporting",
+      "paragraphs": [
+        "Security researcher lostfnm has publicly disclosed a new iOS zero-day vulnerability after waiting nearly five months for Apple to address the security issue. The vulnerability, dubbed hotd0g, allows malicious iPhone apps to read and modify files belonging to other installed apps.",
+        "According to the researcher's technical disclosure on GitHub, the vulnerability affects versions ranging from [..."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Mac Observer report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Mac Observer coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Mac Observer before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

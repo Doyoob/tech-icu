@@ -1,0 +1,61 @@
+{
+  "slug": "pixel-11-users-are-still-struggling-with-a-scrolling-bug-that-google-acknowl",
+  "title": "Pixel 11 users are still struggling with a scrolling bug that Google acknowledged months ago",
+  "subtitle": "✦ TL;DR Pixel 11 series users continue to report sluggish scrolling, inconsistent swipe responses, and abrupt stops mid-scroll.",
+  "excerpt": "✦ TL;DR Pixel 11 series users continue to report sluggish scrolling, inconsistent swipe responses, and abrupt stops mid-scroll.",
+  "productName": "Pixel 11",
+  "category": "Phones",
+  "subtopic": "Pixel",
+  "tags": [
+    "Pixel 11",
+    "Pixel",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/google-pixel-11-pro-xl-software-home-screen-1-scaled-e1788295365438.jpg",
+  "imageAlt": "Pixel 11 users are still struggling with a scrolling bug that Google acknowledged months ago (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/google-pixel-11-scrolling-touch-sensitivity-issues-3750815/",
+  "keyTakeaways": [
+    "✦ TL;DR Pixel 11 series users continue to report sluggish scrolling, inconsistent swipe responses, and abrupt stops mid-scroll.",
+    "Google Support acknowledged the issue months ago and indicated in November that its engineering team had developed a fix.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Pixel 11 series users continue to report sluggish scrolling, inconsistent swipe responses, and abrupt stops mid-scroll. Google Support acknowledged the issue months ago and indicated in November that its engineering team had developed a fix.",
+        "Recent reports suggest that the issue persists even after installing the December software update. Some Google Pixel users are still facing persistent scrolling issues, months after Google Support acknowledged the problem and said that it had been passed on to its engineering team. This isn't like the touchscreen issues we reported back in June that caused Pixels to interpret swipes in the opposite direction."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Pixel 11 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Pixel 11, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Pixel 11 so you know whether a permanent fix has rolled out."
+}
