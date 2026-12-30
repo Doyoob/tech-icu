@@ -1,0 +1,61 @@
+{
+  "slug": "youtube-shorts-bug-is-skipping-videos-before-they-ve-even-finished-playing",
+  "title": "YouTube Shorts bug is skipping videos before they've even finished playing",
+  "subtitle": "✦ TL;DR YouTube users are reporting a playback bug that causes Shorts to automatically skip to the next video before the current one finishes.",
+  "excerpt": "✦ TL;DR YouTube users are reporting a playback bug that causes Shorts to automatically skip to the next video before the current one finishes.",
+  "productName": "YouTube",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "YouTube",
+    "Apps & Security",
+    "Software & OS",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/Google-Pixel-10-Pro-XL-YouTube-Short.jpg",
+  "imageAlt": "YouTube Shorts bug is skipping videos before they've even finished playing (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/youtube-shorts-premature-video-skipping-bug-3751118/",
+  "keyTakeaways": [
+    "✦ TL;DR YouTube users are reporting a playback bug that causes Shorts to automatically skip to the next video before the current one finishes.",
+    "The issue primarily appears to affect Android users, with common troubleshooting steps failing to resolve it for some.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR YouTube users are reporting a playback bug that causes Shorts to automatically skip to the next video before the current one finishes. The issue primarily appears to affect Android users, with common troubleshooting steps failing to resolve it for some.",
+        "The cause of the bug remains unclear, and Google has yet to officially acknowledge it. YouTube users are reporting a frustrating playback bug that's causing Shorts to automatically skip to the next video in the queue, even when users aren't handling their device. The issue has been reported several times within the month of December."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on YouTube can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit YouTube, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying YouTube so you know whether a permanent fix has rolled out."
+}

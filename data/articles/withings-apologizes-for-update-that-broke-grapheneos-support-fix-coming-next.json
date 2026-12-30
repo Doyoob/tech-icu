@@ -1,0 +1,60 @@
+{
+  "slug": "withings-apologizes-for-update-that-broke-grapheneos-support-fix-coming-next",
+  "title": "Withings apologizes for update that broke GrapheneOS support, fix coming next week",
+  "subtitle": "✦ TL;DR Withings is reversing an Android app change that broke support for custom ROMs like GrapheneOS, and has apologized.",
+  "excerpt": "✦ TL;DR Withings is reversing an Android app change that broke support for custom ROMs like GrapheneOS, and has apologized.",
+  "productName": "Android",
+  "category": "Phones",
+  "subtopic": "Android",
+  "tags": [
+    "Android",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2023/02/grapheneos-boot-animation.jpg",
+  "imageAlt": "Withings apologizes for update that broke GrapheneOS support, fix coming next week (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/withings-grapheneos-3751112/",
+  "keyTakeaways": [
+    "✦ TL;DR Withings is reversing an Android app change that broke support for custom ROMs like GrapheneOS, and has apologized.",
+    "The change enforced Google Play Integrity checks, which blocked devices running unofficial Android forks from connecting.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Withings is reversing an Android app change that broke support for custom ROMs like GrapheneOS, and has apologized. The change enforced Google Play Integrity checks, which blocked devices running unofficial Android forks from connecting.",
+        "The fix is due in an update sometime next week, restoring access as it worked before. Running a custom ROM on your phone can sometimes mean having to deal with unexpected compatibility issues, but today we've got good news for one group of these users who are no longer facing a loss of device connectivity, as Withings backtracks on a recent, controversial change. Withings is best known for its smartwatches and smart scales, and yesterday we learned that the company had just made changes to its Android app that broke support for devices running custom ROMs like GrapheneOS ."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Android can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Android, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Android so you know whether a permanent fix has rolled out."
+}
