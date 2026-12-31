@@ -1,0 +1,60 @@
+{
+  "slug": "12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get",
+  "title": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls",
+  "subtitle": "There is no evidence anyone abused it in the past, but it has now been fixed, and Linux users are urged to apply the patch without delay.",
+  "excerpt": "There is no evidence anyone abused it in the past, but it has now been fixed, and Linux users are urged to apply the patch without delay.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "TechRadar"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://cdn.mos.cms.futurecdn.net/4df2346ff72793b08163ca192630a245-1920-80.jpg",
+  "imageAlt": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls (TechRadar)",
+  "imageCaption": "Photo via TechRadar.",
+  "sourceName": "TechRadar",
+  "sourceUrl": "https://www.techradar.com/pro/security/12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get-past-firewalls",
+  "keyTakeaways": [
+    "There is no evidence anyone abused it in the past, but it has now been fixed, and Linux users are urged to apply the patch without delay.",
+    "Japanese security researchers Ikotas Labs disclosed finding a bug in the kernel's Netfilter subsystem they named BunkerBuster.",
+    "Full original reporting and updates are linked directly from TechRadar below."
+  ],
+  "sections": [
+    {
+      "heading": "What TechRadar is reporting",
+      "paragraphs": [
+        "There is no evidence anyone abused it in the past, but it has now been fixed, and Linux users are urged to apply the patch without delay. Japanese security researchers Ikotas Labs disclosed finding a bug in the kernel's Netfilter subsystem they named BunkerBuster.",
+        "It allows remote attackers to bypass host-based IPv6 firewall rules and access restricted services (for example, SSH), even if the firewall was set up to block external access. It is now being tracked as CVE-2026-157642, but it has not yet been assigned a severity score. \"The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet through,\" Ikotas Labs explained in their security advisory."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original TechRadar report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original TechRadar coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at TechRadar before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}
