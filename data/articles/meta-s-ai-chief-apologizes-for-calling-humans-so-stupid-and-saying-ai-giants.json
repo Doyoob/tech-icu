@@ -1,0 +1,60 @@
+{
+  "slug": "meta-s-ai-chief-apologizes-for-calling-humans-so-stupid-and-saying-ai-giants",
+  "title": "Meta's AI chief apologizes for calling humans 'so stupid' and saying AI giants will hollow out the economy",
+  "subtitle": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI.",
+  "excerpt": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Tom's Hardware"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-31",
+  "readTimeMinutes": 2,
+  "image": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
+  "imageAlt": "Meta's AI chief apologizes for calling humans 'so stupid' and saying AI giants will hollow out the economy (Tom's Hardware)",
+  "imageCaption": "Photo via Tom's Hardware.",
+  "sourceName": "Tom's Hardware",
+  "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+  "keyTakeaways": [
+    "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI.",
+    "\"We're such re***ds,\" he said.",
+    "Full original reporting and updates are linked directly from Tom's Hardware below."
+  ],
+  "sections": [
+    {
+      "heading": "What Tom's Hardware is reporting",
+      "paragraphs": [
+        "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. \"We're such re***ds,\" he said.",
+        "AI is definitely going to be better at building businesses than humans. \" The New York Times obtained leaked audio from the event, during which Wang repeatedly emphasized that AI will replace human workers. He initially told the Times his words were taken out of context, but he has since apologized on X."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Tom's Hardware report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Tom's Hardware coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Tom's Hardware before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

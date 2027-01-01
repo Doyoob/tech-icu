@@ -1,4 +1,5 @@
 export type NewsCategory =
+  | "AI Issues"
   | "Phones"
   | "Laptops & PC"
   | "Software & OS"
@@ -13,6 +14,18 @@ export interface CategoryNavItem {
 }
 
 export const CATEGORY_NAV: CategoryNavItem[] = [
+  {
+    name: "AI Issues",
+    slug: "ai-issues",
+    description:
+      "AI controversies, privacy backlash, hallucinations, outages, forced AI features, and safety flaws.",
+    subtopics: [
+      "ChatGPT & OpenAI",
+      "Gemini & Claude",
+      "Copilot & Apple AI",
+      "Privacy & Backlash",
+    ],
+  },
   {
     name: "Phones",
     slug: "phones",
@@ -63,6 +76,7 @@ export function slugToCategory(slug: string): CategoryNavItem | null {
 }
 
 export const LEGACY_CATEGORY_REDIRECTS: Record<string, string> = {
+  ai: "ai-issues",
   apple: "phones",
   windows: "software-os",
   android: "phones",

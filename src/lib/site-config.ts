@@ -1,9 +1,9 @@
 export const siteConfig = {
   brandName: "Tech ICU",
-  fullTitle: "Tech ICU — Confirmed Tech Issues, Bugs & Missing Options",
-  tagline: "Independent reporting on confirmed hardware flaws, software bugs, and what brands left out.",
+  fullTitle: "Tech ICU — Confirmed Tech Issues, AI Controversies & Missing Options",
+  tagline: "Independent reporting on confirmed hardware flaws, software bugs, AI controversies, and what brands left out.",
   description:
-    "Daily mini-articles tracking confirmed hardware defects, software bugs, update regressions, and missing features across Apple, Windows, Android, audio, cameras, and smart home tech.",
+    "Daily mini-articles tracking confirmed hardware defects, software bugs, AI controversies and backlash, update regressions, and missing features across phones, laptops, AI tools, audio, and smart home tech.",
   url: (
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL

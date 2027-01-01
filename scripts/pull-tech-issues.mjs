@@ -49,6 +49,15 @@ function pagedFeeds(name, baseUrl, pages, priority) {
 }
 
 const PUBLISHER_FEEDS = [
+  // Dedicated AI & AI-controversy feeds from trusted tech outlets
+  { name: "The Verge", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", priority: 10 },
+  ...pagedFeeds("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", 3, 10),
+  ...pagedFeeds("The Decoder", "https://the-decoder.com/feed/", 3, 9),
+  { name: "ZDNET", url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", priority: 9 },
+  { name: "Futurism", url: "https://futurism.com/categories/ai-artificial-intelligence/feed", priority: 9 },
+  { name: "Ars Technica", url: "https://feeds.arstechnica.com/arstechnica/technology-lab", priority: 9 },
+  { name: "404 Media", url: "https://www.404media.co/rss/", priority: 9 },
+  { name: "Mashable", url: "https://mashable.com/feeds/rss/tech", priority: 8 },
   // Direct chronological recent pages from the exact reference publications
   ...pagedFeeds("PiunikaWeb", "https://piunikaweb.com/feed/", 10, 10),
   ...pagedFeeds("Windows Latest", "https://www.windowslatest.com/feed/", 8, 10),
@@ -98,13 +107,13 @@ const PUBLISHER_FEEDS = [
   { name: "CNET", url: "https://www.cnet.com/rss/news/", priority: 7 },
 ];
 
-// Precision trigger: MUST clearly describe a real product bug, defect, outage, flaw, or missing feature
+// Precision trigger: MUST clearly describe a real product bug, defect, outage, flaw, AI controversy, or missing feature
 const STRONG_ISSUE_REGEX =
-  /\b(bug|bugs|issue|issues|problem|problems|broken|broke|breaks audio|breaks wi-fi|breaks video|breaks bluetooth|breaks android auto|breaks carplay|breaking encryption|breaking cryptography|failure|failures|battery drain|draining|overheat|overheating|crash|crashes|crashing|crashed|recall|recalled|defect|defective|flaw|flaws|crack|cracked|cracking|glitch|glitches|freeze|freezing|frozen|laggy|stutter|outage|outages|warning|missing|complaint|complaints|hotfix|zero-day|vulnerability|vulnerabilities|exploit|flawed|regression|sluggish|burn-in|stick drift|drift|melting|hinge|not working|plagued|green line|bootloop|static|flicker|flickering|backlash|lacks|lacking|killing|bloatware|bsod|unusable|unpatched|stopped working|corrupt|corrupting|paywall|paywalls|won't open|won't charge|won't turn on|won't show|won't boot|won't connect|can't opt out|can't sign in|keep disconnecting|keeps disconnecting|suddenly dying|stop using|shut down|disabling|fixes .*?(bug|issue|flaw|crash|drain|reboot|problem)|fix for .*?(bug|issue|flaw|crash|drain|reboot|problem)|fixed .*?(bug|issue|flaw|crash|drain|reboot|problem)|patched .*?(flaw|bug|vulnerability|zero-day))\b/i;
+  /\b(bug|bugs|issue|issues|problem|problems|broken|broke|breaks audio|breaks wi-fi|breaks video|breaks bluetooth|breaks android auto|breaks carplay|breaking encryption|breaking cryptography|failure|failures|battery drain|draining|overheat|overheating|crash|crashes|crashing|crashed|recall|recalled|defect|defective|flaw|flaws|crack|cracked|cracking|glitch|glitches|freeze|freezing|frozen|laggy|stutter|outage|outages|warning|missing|complaint|complaints|hotfix|zero-day|vulnerability|vulnerabilities|exploit|flawed|regression|sluggish|burn-in|stick drift|drift|melting|hinge|not working|plagued|green line|bootloop|static|flicker|flickering|backlash|lacks|lacking|killing|bloatware|bsod|unusable|unpatched|stopped working|corrupt|corrupting|paywall|paywalls|won't open|won't charge|won't turn on|won't show|won't boot|won't connect|can't opt out|can't sign in|keep disconnecting|keeps disconnecting|suddenly dying|stop using|shut down|disabling|controversy|controversial|outrage|hallucinat\w*|scandal|sued|lawsuit|lawsuits|copyright|deepfake|deepfakes|scraped|scraping|fingerprinting|ai slop|misleading|inaccurate|unsafe|jailbreak|privacy|breach|banned|bans|refuses|pushback|criticized|criticism|apologizes|apology|forced|forcing|deceptive|misinformation|bias|biased|stealing|stole|stolen|fixes .*?(bug|issue|flaw|crash|drain|reboot|problem)|fix for .*?(bug|issue|flaw|crash|drain|reboot|problem)|fixed .*?(bug|issue|flaw|crash|drain|reboot|problem)|patched .*?(flaw|bug|vulnerability|zero-day))\b/i;
 
-// Must be about actual consumer tech / software / hardware (not politics/finance/movies)
+// Must be about actual consumer tech / software / hardware / AI (not movies/recipes/sports)
 const TECH_DOMAIN_REGEX =
-  /\b(iphone|ipad|macbook|mac|imac|ios|ipados|macos|watchos|airpods|apple|siri|icloud|samsung|galaxy|one ui|pixel|android|google|chrome|gmail|youtube|play store|windows|microsoft|copilot|outlook|teams|edge|surface|xbox|ps5|playstation|sony|nintendo|switch|steam|nvidia|geforce|rtx|amd|radeon|ryzen|intel|laptop|pc|gpu|cpu|ssd|nvme|ram|ddr5|monitor|oled|display|router|wi-fi|wifi|bluetooth|earbuds|headphones|bose|sonos|garmin|fitbit|smartwatch|ring|arlo|nest|eufy|roku|fire tv|apple tv|smart tv|camera|lens|usb-c|thunderbolt|battery|charger|firmware|driver|bios|os|app|apps|phone|smartphone|tablet|speaker|printer|keyboard|mouse|controller|vpn|starlink|whatsapp|spotify|discord|meta|quest|ray-ban|carplay|android auto|linux|ubuntu|firefox|safari|asus|lenovo|dell|hp|acer|msi|razer|logitech|anker|oneplus|xiaomi|motorola|nothing phone|huawei|gopro|seagate)\b/i;
+  /\b(chatgpt|openai|claude|anthropic|gemini|copilot|apple intelligence|grok|xai|midjourney|sora|perplexity|meta ai|deepseek|llama|ai overview|ai overviews|ai mode|ai slop|ai chatbot|ai model|ai agent|ai feature|artificial intelligence|llm|cursor|notebooklm|character\.ai|iphone|ipad|macbook|mac|imac|ios|ipados|macos|watchos|airpods|apple|siri|icloud|samsung|galaxy|one ui|pixel|android|google|chrome|gmail|youtube|play store|windows|microsoft|outlook|teams|edge|surface|xbox|ps5|playstation|sony|nintendo|switch|steam|nvidia|geforce|rtx|amd|radeon|ryzen|intel|laptop|pc|gpu|cpu|ssd|nvme|ram|ddr5|monitor|oled|display|router|wi-fi|wifi|bluetooth|earbuds|headphones|bose|sonos|garmin|fitbit|smartwatch|ring|arlo|nest|eufy|roku|fire tv|apple tv|smart tv|camera|lens|usb-c|thunderbolt|battery|charger|firmware|driver|bios|os|app|apps|phone|smartphone|tablet|speaker|printer|keyboard|mouse|controller|vpn|starlink|whatsapp|spotify|discord|meta|quest|ray-ban|carplay|android auto|linux|ubuntu|firefox|safari|asus|lenovo|dell|hp|acer|msi|razer|logitech|anker|oneplus|xiaomi|motorola|nothing phone|huawei|gopro|seagate)\b/i;
 
 // Strictly exclude deals, discounts, buying guides, podcasts, mods, corporate/legal drama, and non-defect stories
 const EXCLUDE_REGEX =
@@ -114,6 +123,13 @@ const BAD_IMAGE_REGEX =
   /(logo|icon|avatar|gravatar|badge|pixel\.gif|spacer|1x1|feedburner|doubleclick|googlesyndication|ads\.|placeholder|default-og|site-icon|favicon|\.svg(\?|$))/i;
 
 const PRODUCT_PATTERNS = [
+  /ChatGPT(\s?[A-Za-z0-9.]+)?|OpenAI(\s?Sora|\s?GPT-\d(\.\d)?)?/i,
+  /Claude(\s?[A-Za-z0-9.]+)?|Anthropic/i,
+  /Google Gemini(\s?\d(\.\d)?)?|Gemini(\s?(Live|Pro|Ultra|\d(\.\d)?))?/i,
+  /Microsoft Copilot|Copilot(\+| Recall)?|Windows Recall/i,
+  /Apple Intelligence/i,
+  /Grok(\s?\d(\.\d)?)?|xAI/i,
+  /Midjourney|Perplexity|Meta AI|DeepSeek|NotebookLM|Character\.AI|AI Overviews/i,
   /iPhone\s?\d{1,2}(\s?(Pro Max|Pro|Plus|Air|e|mini))?/i,
   /iPad(\s?(Pro|Air|mini))?/i,
   /MacBook\s?(Air|Pro)(\s?M\d(\s?(Pro|Max))?)?/i,
@@ -383,6 +399,25 @@ function parseRssOrAtom(xml, sourceName, priority) {
 
 function classifyCategoryAndSubtopic(title, summary) {
   const text = `${title} ${summary}`.toLowerCase();
+  const titleLower = title.toLowerCase();
+
+  // AI Issues & Controversies (check title & lead strongly so AI scandals land here first)
+  if (
+    /\b(chatgpt|openai|claude|anthropic|gemini|grok|xai|midjourney|sora|perplexity|meta ai|deepseek|llama|ai overview|ai overviews|ai mode|ai slop|ai chatbot|ai model|ai agent|ai feature|artificial intelligence|llm|apple intelligence|copilot|windows recall|character\.ai|deepfake|hallucinat|vibe-cod)\b/.test(
+      titleLower
+    )
+  ) {
+    if (/\b(chatgpt|openai|sora|gpt-)\b/.test(text)) {
+      return { category: "AI Issues", subtopic: "ChatGPT & OpenAI" };
+    }
+    if (/\b(gemini|claude|anthropic|ai overview)\b/.test(text)) {
+      return { category: "AI Issues", subtopic: "Gemini & Claude" };
+    }
+    if (/\b(copilot|apple intelligence|siri|windows recall|vibe-cod)\b/.test(text)) {
+      return { category: "AI Issues", subtopic: "Copilot & Apple AI" };
+    }
+    return { category: "AI Issues", subtopic: "Privacy & Backlash" };
+  }
 
   // Audio & Wearables
   if (/\b(airpods|earbuds|galaxy buds|wf-1000|wireless buds|in-ear)\b/.test(text)) {
@@ -521,9 +556,12 @@ function buildAuthenticArticle(item, verifiedImage) {
     `Full original reporting and updates are linked directly from ${item.sourceName} below.`,
   ];
 
-  const isHardware = /\b(hinge|crack|screen|display|overheat|battery|melt|drift|recall|hardware|ssd|gpu|camera|port)\b/i.test(
-    `${item.title} ${leadExcerpt}`
-  );
+  const isAiIssue = category === "AI Issues";
+  const isHardware =
+    !isAiIssue &&
+    /\b(hinge|crack|screen|display|overheat|battery|melt|drift|recall|hardware|ssd|gpu|camera|port)\b/i.test(
+      `${item.title} ${leadExcerpt}`
+    );
 
   return {
     slug,
@@ -555,11 +593,21 @@ function buildAuthenticArticle(item, verifiedImage) {
         paragraphs: [primaryParagraph, secondaryParagraph],
       },
       {
-        heading: "What affected owners should check",
+        heading: isAiIssue
+          ? "What AI users should check right now"
+          : "What affected owners should check",
         paragraphs: [
-          `Because confirmed issues on ${productName} can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:`,
+          isAiIssue
+            ? `AI policies, privacy toggles, and model behavior change quickly across updates. If you use ${productName}, check these settings before trusting it with sensitive work:`
+            : `Because confirmed issues on ${productName} can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:`,
         ],
-        bullets: isHardware
+        bullets: isAiIssue
+          ? [
+              `Review your account privacy and training opt-out controls—many AI platforms enable model training or telemetry by default.`,
+              `Double-check critical facts, code, or security recommendations generated by ${productName} against primary documentation.`,
+              `Read the full investigation at ${item.sourceName} linked below for the company's official response or policy reversal.`,
+            ]
+          : isHardware
           ? [
               `Check whether your ${productName} serial number or build falls under an acknowledged service bulletin or warranty exception.`,
               `Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.`,
@@ -572,9 +620,26 @@ function buildAuthenticArticle(item, verifiedImage) {
             ],
       },
     ],
-    missingOptionsHeading: "Buyer checklist & missing safeguards",
-    missingOptionsIntro: `When problems like this hit ${productName}, buyers frequently notice the same missing safeguards:`,
-    missingOptions: isHardware
+    missingOptionsHeading: isAiIssue
+      ? "Missing transparency & opt-out controls"
+      : "Buyer checklist & missing safeguards",
+    missingOptionsIntro: isAiIssue
+      ? `Controversies around ${productName} keep highlighting the same missing user controls across major AI platforms:`
+      : `When problems like this hit ${productName}, buyers frequently notice the same missing safeguards:`,
+    missingOptions: isAiIssue
+      ? [
+          {
+            title: "No simple global opt-out for forced AI features",
+            detail:
+              "OS and app vendors frequently inject AI buttons, scanners, or summaries without a single clean master switch to disable them.",
+          },
+          {
+            title: "Limited transparency into silent model or policy changes",
+            detail:
+              "Users are rarely notified clearly when safety guardrails, privacy defaults, or model quality shift behind the scenes.",
+          },
+        ]
+      : isHardware
       ? [
           {
             title: "Limited out-of-warranty defect coverage",

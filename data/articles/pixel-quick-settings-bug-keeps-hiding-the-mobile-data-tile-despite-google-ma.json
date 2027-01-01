@@ -1,0 +1,60 @@
+{
+  "slug": "pixel-quick-settings-bug-keeps-hiding-the-mobile-data-tile-despite-google-ma",
+  "title": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed",
+  "subtitle": "✦ TL;DR A months-old Pixel bug is still causing the Mobile Data Quick Settings tile to disappear after a reboot.",
+  "excerpt": "✦ TL;DR A months-old Pixel bug is still causing the Mobile Data Quick Settings tile to disappear after a reboot.",
+  "productName": "Pixel",
+  "category": "Phones",
+  "subtopic": "Pixel",
+  "tags": [
+    "Pixel",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2026/04/android-17-beta-3-wi-fi-mobile-data-toggles-quick-settings-scaled.jpg",
+  "imageAlt": "Pixel Quick Settings bug keeps hiding the mobile data tile despite Google marking it as fixed (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/",
+  "keyTakeaways": [
+    "✦ TL;DR A months-old Pixel bug is still causing the Mobile Data Quick Settings tile to disappear after a reboot.",
+    "Users have found temporary workarounds, including repositioning the tile and waiting a minute or two before unlocking their phones after a restart.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR A months-old Pixel bug is still causing the Mobile Data Quick Settings tile to disappear after a reboot. Users have found temporary workarounds, including repositioning the tile and waiting a minute or two before unlocking their phones after a restart.",
+        "Google marked the bug as fixed in October, but recent reports suggest the issue hasn't been resolved for everyone. A Pixel Quick Settings bug that first showed up back in August looks ready to follow us into 2027. Those affected are still reporting that their Pixel's Quick Settings mobile data tile disappears every time they restart their device."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Pixel can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Authority report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Authority coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Pixel, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Pixel so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "furilabs-unveils-550-flx1x-phone-with-dimensity-soc-usb-c-3-1-and-privacy-sw",
+  "title": "FuriLabs unveils $550 FLX1X phone with Dimensity SoC, USB-C 3.1 and privacy switches",
+  "subtitle": "Built around Debian-based FuriOS with integrated Android app support, FuriLabs' new FLX1X keeps three physical hardware switches to disconnect the camera, microphone, and modem/...",
+  "excerpt": "Built around Debian-based FuriOS with integrated Android app support, FuriLabs' new FLX1X keeps three physical hardware switches to disconnect the camera, microphone, and modem/GPS.",
+  "productName": "Wi-Fi & Routers",
+  "category": "Smart Home & Gear",
+  "subtopic": "Wi-Fi & Routers",
+  "tags": [
+    "Wi-Fi & Routers",
+    "Smart Home & Gear",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-27",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/Furilabs-FLXIX-Linux-smartphone-with-privacy-hardware-kill-switches-png-q82-w672-h.webp",
+  "imageAlt": "FuriLabs unveils $550 FLX1X phone with Dimensity SoC, USB-C 3.1 and privacy switches (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/FuriLabs-unveils-550-FLX1X-phone-with-Dimensity-SoC-USB-C-3-1-and-privacy-switches.1488926.0.html",
+  "keyTakeaways": [
+    "Built around Debian-based FuriOS with integrated Android app support, FuriLabs' new FLX1X keeps three physical hardware switches to disconnect the camera, microphone, and modem/GPS.",
+    "Replacing the sold-out FLX1s+, this fourth-generation release moves up to USB-C 3.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "Built around Debian-based FuriOS with integrated Android app support, FuriLabs' new FLX1X keeps three physical hardware switches to disconnect the camera, microphone, and modem/GPS. Replacing the sold-out FLX1s+, this fourth-generation release moves up to USB-C 3.",
+        "1 and adds Asahi Dragontrail glass, upgraded stereo speakers, a sturdier shell, and a limited-edition white colorway."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Wi-Fi & Routers can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Wi-Fi & Routers serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Notebookcheck report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Wi-Fi & Routers, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying Wi-Fi & Routers so you know whether a permanent fix has rolled out."
+}

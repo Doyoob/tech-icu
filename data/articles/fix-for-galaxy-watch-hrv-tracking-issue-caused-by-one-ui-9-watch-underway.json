@@ -1,0 +1,61 @@
+{
+  "slug": "fix-for-galaxy-watch-hrv-tracking-issue-caused-by-one-ui-9-watch-underway",
+  "title": "Fix for Galaxy Watch HRV tracking issue caused by One UI 9 Watch underway",
+  "subtitle": "Recently, Samsung released the stable One UI 9 Watch (Wear OS 7) update for several eligible Galaxy Watch models.",
+  "excerpt": "Recently, Samsung released the stable One UI 9 Watch (Wear OS 7) update for several eligible Galaxy Watch models.",
+  "productName": "One UI 9",
+  "category": "Audio & Wearables",
+  "subtopic": "Smartwatches",
+  "tags": [
+    "One UI 9",
+    "Smartwatches",
+    "Audio & Wearables",
+    "SamMobile"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-31",
+  "readTimeMinutes": 2,
+  "image": "https://www.sammobile.com/wp-content/uploads/2026/11/Galaxy-Watch-9-review-2.jpg",
+  "imageAlt": "Fix for Galaxy Watch HRV tracking issue caused by One UI 9 Watch underway (SamMobile)",
+  "imageCaption": "Photo via SamMobile.",
+  "sourceName": "SamMobile",
+  "sourceUrl": "https://www.sammobile.com/news/fix-galaxy-watch-hrv-tracking-issue-caused-by-one-ui-9-watch-underway/",
+  "keyTakeaways": [
+    "Recently, Samsung released the stable One UI 9 Watch (Wear OS 7) update for several eligible Galaxy Watch models.",
+    "While the new software brings several UI changes and new features, it also seems to have introduced an issue affecting heart rate variability (HRV) readings.",
+    "Full original reporting and updates are linked directly from SamMobile below."
+  ],
+  "sections": [
+    {
+      "heading": "What SamMobile is reporting",
+      "paragraphs": [
+        "Recently, Samsung released the stable One UI 9 Watch (Wear OS 7) update for several eligible Galaxy Watch models. While the new software brings several UI changes and new features, it also seems to have introduced an issue affecting heart rate variability (HRV) readings.",
+        "Several Galaxy Watch users are reporting unusually low HRV readings after installing the update. If you are among those affected, you will be glad to know that the South Korean tech giant is aware of the problem and says it will address it through a future software update. Galaxy Watch users report significant drops in HRV readings HRV, or heart rate variability, measures the variation in time between consecutive heartbeats."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on One UI 9 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original SamMobile report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original SamMobile coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit One UI 9, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at SamMobile before updating or buying One UI 9 so you know whether a permanent fix has rolled out."
+}

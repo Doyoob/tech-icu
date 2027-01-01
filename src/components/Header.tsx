@@ -91,7 +91,7 @@ export function Header({ tickerItems }: HeaderProps) {
 
       {/* Main Editorial Masthead with Common Category Dropdowns */}
       <div className="mx-auto flex h-15 max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
-        <div className="flex items-center gap-7">
+        <div className="flex items-center gap-5 xl:gap-6">
           <Link
             href="/"
             onClick={closeAllDropdowns}
@@ -103,7 +103,7 @@ export function Header({ tickerItems }: HeaderProps) {
 
           <nav
             aria-label="Primary sections"
-            className="hidden items-center gap-1 lg:flex"
+            className="hidden items-center gap-0.5 lg:flex xl:gap-1"
           >
             {CATEGORY_NAV.map((item) => {
               const isOpen =
@@ -119,7 +119,7 @@ export function Header({ tickerItems }: HeaderProps) {
                     <Link
                       href={`/category/${item.slug}`}
                       onClick={closeAllDropdowns}
-                      className="px-2.5 py-2 text-[13px] font-semibold text-neutral-700 transition-colors hover:text-[#D92D20] dark:text-neutral-300 dark:hover:text-[#EF4444]"
+                      className="whitespace-nowrap px-2 py-2 text-[13px] font-semibold text-neutral-700 transition-colors hover:text-[#D92D20] dark:text-neutral-300 dark:hover:text-[#EF4444]"
                     >
                       {item.name}
                     </Link>

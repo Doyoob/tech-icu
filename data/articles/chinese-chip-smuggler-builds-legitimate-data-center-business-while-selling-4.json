@@ -1,0 +1,60 @@
+{
+  "slug": "chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-4",
+  "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+  "subtitle": "Chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U.",
+  "excerpt": "Chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U.",
+  "productName": "Gaming & GPUs",
+  "category": "Laptops & PC",
+  "subtopic": "Gaming & GPUs",
+  "tags": [
+    "Gaming & GPUs",
+    "Laptops & PC",
+    "Tom's Hardware"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://cdn.mos.cms.futurecdn.net/Uv5wjssM7zH4Bq9VGAsRV3-1920-80.jpg",
+  "imageAlt": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips (Tom's Hardware)",
+  "imageCaption": "Photo via Tom's Hardware.",
+  "sourceName": "Tom's Hardware",
+  "sourceUrl": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+  "keyTakeaways": [
+    "Chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U.",
+    "faces when it comes to export controls.",
+    "Full original reporting and updates are linked directly from Tom's Hardware below."
+  ],
+  "sections": [
+    {
+      "heading": "What Tom's Hardware is reporting",
+      "paragraphs": [
+        "Chinese companies accused of AI chip smuggling reportedly also have legitimate lines of business, highlighting the complex problem that the U. faces when it comes to export controls.",
+        "The Financial Times highlights this with its investigation into Gate of the Era, a Chinese data center company that signed a $671 million (RMB 4. 5 billion) deal with the local government in 2024 to operate a data center in Wuhu. The city, located about 200 miles west of Shanghai, is an emerging data center hub in China."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Gaming & GPUs can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Tom's Hardware report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Tom's Hardware coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Gaming & GPUs, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Tom's Hardware before updating or buying Gaming & GPUs so you know whether a permanent fix has rolled out."
+}

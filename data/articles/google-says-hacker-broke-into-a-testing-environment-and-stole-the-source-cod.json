@@ -1,0 +1,60 @@
+{
+  "slug": "google-says-hacker-broke-into-a-testing-environment-and-stole-the-source-cod",
+  "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab",
+  "subtitle": "A hacker broke into a testing environment and stole the code of two advanced AI models, Gemini 4 Hydrogen and Gemini ‌4 Carbon, Google announced Tuesday.",
+  "excerpt": "A hacker broke into a testing environment and stole the code of two advanced AI models, Gemini 4 Hydrogen and Gemini ‌4 Carbon, Google announced Tuesday.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "Futurism"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://futurism.com/wp-content/uploads/2026/12/google-hacker-stole-ai-models.jpg?quality=85&w=2048",
+  "imageAlt": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab (Futurism)",
+  "imageCaption": "Photo via Futurism.",
+  "sourceName": "Futurism",
+  "sourceUrl": "https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models",
+  "keyTakeaways": [
+    "A hacker broke into a testing environment and stole the code of two advanced AI models, Gemini 4 Hydrogen and Gemini ‌4 Carbon, Google announced Tuesday.",
+    "This cyberpunk-sounding heist, Reuters reported , is the first known case of AI theft from a major Silicon Valley firm.",
+    "Full original reporting and updates are linked directly from Futurism below."
+  ],
+  "sections": [
+    {
+      "heading": "What Futurism is reporting",
+      "paragraphs": [
+        "A hacker broke into a testing environment and stole the code of two advanced AI models, Gemini 4 Hydrogen and Gemini ‌4 Carbon, Google announced Tuesday. This cyberpunk-sounding heist, Reuters reported , is the first known case of AI theft from a major Silicon Valley firm.",
+        "The intrusion took place across December 24 and 25. In a blog post , Google explained that the unknown attacker \"exploited a vulnerability involving an employee credential\" to get copies of the code from the pair of Gemini models, which were released in November and are considered part of the titan's flagship line of AI products. Google says that it blocked the attacker's access to the testing environment, and that it doesn't see signs of model tampering or insider involvement."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Futurism report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Futurism coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Futurism before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

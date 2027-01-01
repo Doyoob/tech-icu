@@ -1,0 +1,60 @@
+{
+  "slug": "google-is-killing-camera-coach-on-pixel-phones-because-not-enough-people-use",
+  "title": "Google is killing Camera Coach on Pixel phones because not enough people used it",
+  "subtitle": "✦ TL;DR Google has revealed that it's discontinuing the Camera Coach feature on Pixel phones.",
+  "excerpt": "✦ TL;DR Google has revealed that it's discontinuing the Camera Coach feature on Pixel phones.",
+  "productName": "Pixel",
+  "category": "Phones",
+  "subtopic": "Pixel",
+  "tags": [
+    "Pixel",
+    "Phones",
+    "Android Authority"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/Google-Pixel-10-Pro-XL-camera-coach.jpg",
+  "imageAlt": "Google is killing Camera Coach on Pixel phones because not enough people used it (Android Authority)",
+  "imageCaption": "Photo via Android Authority.",
+  "sourceName": "Android Authority",
+  "sourceUrl": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+  "keyTakeaways": [
+    "✦ TL;DR Google has revealed that it's discontinuing the Camera Coach feature on Pixel phones.",
+    "The company says it's killing this photography feature because it saw 'limited use.",
+    "Full original reporting and updates are linked directly from Android Authority below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Authority is reporting",
+      "paragraphs": [
+        "✦ TL;DR Google has revealed that it's discontinuing the Camera Coach feature on Pixel phones. The company says it's killing this photography feature because it saw 'limited use.",
+        "' Google will also email Pixel 10a, Pixel 10, and Pixel 11 owners to inform them of this change. Credit: Ryan Haines / Android Authority Camera Coach is one of the more ambitious camera features on Pixel phones . The tool analyzes your camera viewfinder and then offers step-by-step shooting suggestions for better photos."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Pixel can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Pixel serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Android Authority report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Pixel, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Authority before updating or buying Pixel so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "super-mario-bros-glitch-lets-hackers-run-a-1-7kb-neural-network-in-the-nes-s",
+  "title": "Super Mario Bros. glitch lets hackers run a 1.7KB neural network in the NES's 2KB of RAM",
+  "subtitle": "speedrun glitch as the gateway, AI prompters slid a 1.",
+  "excerpt": "speedrun glitch as the gateway, AI prompters slid a 1.",
+  "productName": "Monitors & Storage",
+  "category": "Laptops & PC",
+  "subtopic": "Monitors & Storage",
+  "tags": [
+    "Monitors & Storage",
+    "Laptops & PC",
+    "TechSpot"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://www.techspot.com/images2/news/ts3_thumbs/2026/08/2026-08-17-ts3_thumbs-d73.jpg",
+  "imageAlt": "Super Mario Bros. glitch lets hackers run a 1.7KB neural network in the NES's 2KB of RAM (TechSpot)",
+  "imageCaption": "Photo via TechSpot.",
+  "sourceName": "TechSpot",
+  "sourceUrl": "https://www.techspot.com/news/115160-super-mario-bros-exploit-hackers-run-ai-doom.html",
+  "keyTakeaways": [
+    "speedrun glitch as the gateway, AI prompters slid a 1.",
+    "7KB neural network into the NES's RAM to run arbitrary code, including an approximation of Doom.",
+    "Full original reporting and updates are linked directly from TechSpot below."
+  ],
+  "sections": [
+    {
+      "heading": "What TechSpot is reporting",
+      "paragraphs": [
+        "speedrun glitch as the gateway, AI prompters slid a 1. 7KB neural network into the NES's RAM to run arbitrary code, including an approximation of Doom.",
+        "The researchers used AI and emulators to develop the hack, which relies entirely on simulated inputs from two NES controllers...."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Monitors & Storage can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original TechSpot report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original TechSpot coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Monitors & Storage, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at TechSpot before updating or buying Monitors & Storage so you know whether a permanent fix has rolled out."
+}

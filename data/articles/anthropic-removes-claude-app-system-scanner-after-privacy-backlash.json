@@ -4,8 +4,8 @@
   "subtitle": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Fi...",
   "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
   "productName": "iOS & macOS",
-  "category": "Software & OS",
-  "subtopic": "iOS & macOS",
+  "category": "AI Issues",
+  "subtopic": "Gemini & Claude",
   "tags": [
     "iOS & macOS",
     "Software & OS",

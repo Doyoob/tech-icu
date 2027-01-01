@@ -1,0 +1,60 @@
+{
+  "slug": "second-payouts-begin-from-apple-s-95-million-siri-privacy-settlement",
+  "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+  "subtitle": "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac .",
+  "excerpt": "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac .",
+  "productName": "iOS & macOS",
+  "category": "Software & OS",
+  "subtopic": "iOS & macOS",
+  "tags": [
+    "iOS & macOS",
+    "Software & OS",
+    "MacRumors"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-31",
+  "readTimeMinutes": 2,
+  "image": "https://images.macrumors.com/article-new/2021/07/siri-glow.png",
+  "imageAlt": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement (MacRumors)",
+  "imageCaption": "Photo via MacRumors.",
+  "sourceName": "MacRumors",
+  "sourceUrl": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+  "keyTakeaways": [
+    "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac .",
+    "The settlement's website says payments are going out on a rolling basis to eligible Class Members who successfully had their first one deposited, but it doesn't give an amount.",
+    "Full original reporting and updates are linked directly from MacRumors below."
+  ],
+  "sections": [
+    {
+      "heading": "What MacRumors is reporting",
+      "paragraphs": [
+        "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac . The settlement's website says payments are going out on a rolling basis to eligible Class Members who successfully had their first one deposited, but it doesn't give an amount.",
+        "The first payouts arrived in accounts in January under the name \"Lopez Voice Assistant\" and ranged from $8 to $40. Apple settled the 2019 lawsuit , which accused it of unlawfully recording private conversations through Siri. The company denied any wrongdoing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on iOS & macOS can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original MacRumors report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original MacRumors coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit iOS & macOS, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at MacRumors before updating or buying iOS & macOS so you know whether a permanent fix has rolled out."
+}

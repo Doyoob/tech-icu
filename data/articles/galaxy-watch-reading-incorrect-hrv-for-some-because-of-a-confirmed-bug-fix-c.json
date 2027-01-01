@@ -1,0 +1,60 @@
+{
+  "slug": "galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-c",
+  "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+  "subtitle": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9.",
+  "excerpt": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9.",
+  "productName": "Smartwatches",
+  "category": "Audio & Wearables",
+  "subtopic": "Smartwatches",
+  "tags": [
+    "Smartwatches",
+    "Audio & Wearables",
+    "9to5Google"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-watch-9-11.jpg?quality=82&strip=all&w=1600",
+  "imageAlt": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming (9to5Google)",
+  "imageCaption": "Photo via 9to5Google.",
+  "sourceName": "9to5Google",
+  "sourceUrl": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+  "keyTakeaways": [
+    "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9.",
+    "For now, consider those readings unreliable.",
+    "Full original reporting and updates are linked directly from 9to5Google below."
+  ],
+  "sections": [
+    {
+      "heading": "What 9to5Google is reporting",
+      "paragraphs": [
+        "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9. For now, consider those readings unreliable.",
+        "Affected Smartwatches owners should review the full technical details and any official workarounds published by 9to5Google before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Smartwatches can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original 9to5Google report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original 9to5Google coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Smartwatches, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at 9to5Google before updating or buying Smartwatches so you know whether a permanent fix has rolled out."
+}
