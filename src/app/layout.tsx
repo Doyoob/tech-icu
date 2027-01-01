@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { AdNetworkScript } from "@/components/AdNetworkScript";
@@ -63,6 +64,7 @@ export default function RootLayout({
           <Footer />
         </div>
         <AdNetworkScript />
+        <Analytics />
       </body>
     </html>
   );

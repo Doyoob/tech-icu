@@ -10,6 +10,7 @@
     "pull-articles": "node scripts/pull-tech-issues.mjs --max-new 10 --cap 150"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "lucide-react": "^0.511.0",
     "next": "^15.3.3",
     "react": "^19.1.0",
