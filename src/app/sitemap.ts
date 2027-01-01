@@ -3,6 +3,14 @@ import { getAllArticles } from "@/lib/articles";
 import { CATEGORY_NAV } from "@/types/article";
 import { siteConfig } from "@/lib/site-config";
 
+const STATIC_INFO_PATHS = [
+  "/about",
+  "/contact",
+  "/privacy-policy",
+  "/terms",
+  "/disclaimer",
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const articles = getAllArticles();
 
@@ -20,6 +28,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
+  const staticInfoUrls: MetadataRoute.Sitemap = STATIC_INFO_PATHS.map((p) => ({
+    url: `${siteConfig.url}${p}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.4,
+  }));
+
   return [
     {
       url: siteConfig.url,
@@ -28,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     ...categoryUrls,
+    ...staticInfoUrls,
     ...articleUrls,
   ];
 }
