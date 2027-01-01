@@ -1,0 +1,60 @@
+{
+  "slug": "playstation-privacy-policy-update-says-it-may-train-ai-on-users-personal-dat",
+  "title": "PlayStation privacy policy update says it may train AI on users personal data",
+  "subtitle": "PlayStation may have been using customers' personal data to train AI since September.",
+  "excerpt": "PlayStation may have been using customers' personal data to train AI since September.",
+  "productName": "Gaming Consoles",
+  "category": "Smart Home & Gear",
+  "subtopic": "Gaming Consoles",
+  "tags": [
+    "Gaming Consoles",
+    "Smart Home & Gear",
+    "Mashable"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://helios-i.mashable.com/imagery/articles/02JIPOrEY1Q2fWgXsT1GStW/hero-image.png",
+  "imageAlt": "PlayStation privacy policy update says it may train AI on users personal data (Mashable)",
+  "imageCaption": "Photo via Mashable.",
+  "sourceName": "Mashable",
+  "sourceUrl": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+  "keyTakeaways": [
+    "PlayStation may have been using customers' personal data to train AI since September.",
+    "The company quietly updated its privacy policy to allow such use Sept.",
+    "Full original reporting and updates are linked directly from Mashable below."
+  ],
+  "sections": [
+    {
+      "heading": "What Mashable is reporting",
+      "paragraphs": [
+        "PlayStation may have been using customers' personal data to train AI since September. The company quietly updated its privacy policy to allow such use Sept.",
+        "29, nearly three months before PlayStation alerted users to the change on Dec. There also doesn't appear to be any way to opt out. Users received emails notifying them of PlayStation's global privacy policy update the day after Christmas."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Gaming Consoles can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Mashable report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Mashable coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Gaming Consoles, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Mashable before updating or buying Gaming Consoles so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "apple-watch-s-controversial-always-listening-features-face-delay",
+  "title": "Apple Watch's controversial always-listening features face delay",
+  "subtitle": "Apple delays Siri Recap and Live Rewind as privacy concerns force the company to rethink its new Apple Watch AI features.",
+  "excerpt": "Apple delays Siri Recap and Live Rewind as privacy concerns force the company to rethink its new Apple Watch AI features.",
+  "productName": "Apple Watch",
+  "category": "Audio & Wearables",
+  "subtopic": "Smartwatches",
+  "tags": [
+    "Apple Watch",
+    "Smartwatches",
+    "Audio & Wearables",
+    "Cult of Mac"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-14",
+  "readTimeMinutes": 2,
+  "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Apple-watch-live-rewind_02.jpg.webp",
+  "imageAlt": "Apple Watch's controversial always-listening features face delay (Cult of Mac)",
+  "imageCaption": "Photo via Cult of Mac.",
+  "sourceName": "Cult of Mac",
+  "sourceUrl": "https://www.cultofmac.com/news/apple-watch-siri-recap-live-rewind-delayed-privacy-concerns",
+  "keyTakeaways": [
+    "Apple delays Siri Recap and Live Rewind as privacy concerns force the company to rethink its new Apple Watch AI features.",
+    "(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.",
+    "Full original reporting and updates are linked directly from Cult of Mac below."
+  ],
+  "sections": [
+    {
+      "heading": "What Cult of Mac is reporting",
+      "paragraphs": [
+        "Apple delays Siri Recap and Live Rewind as privacy concerns force the company to rethink its new Apple Watch AI features. (via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.",
+        "Affected Apple Watch owners should review the full technical details and any official workarounds published by Cult of Mac before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apple Watch can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Cult of Mac report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Cult of Mac coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apple Watch, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Cult of Mac before updating or buying Apple Watch so you know whether a permanent fix has rolled out."
+}
