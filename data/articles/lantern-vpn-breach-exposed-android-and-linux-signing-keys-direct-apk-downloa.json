@@ -1,0 +1,60 @@
+{
+  "slug": "lantern-vpn-breach-exposed-android-and-linux-signing-keys-direct-apk-downloa",
+  "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "subtitle": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.",
+  "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.",
+  "productName": "Android",
+  "category": "Phones",
+  "subtopic": "Android",
+  "tags": [
+    "Android",
+    "Phones",
+    "The Hacker News"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-29",
+  "readTimeMinutes": 2,
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+  "imageAlt": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One (The Hacker News)",
+  "imageCaption": "Photo via The Hacker News.",
+  "sourceName": "The Hacker News",
+  "sourceUrl": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "keyTakeaways": [
+    "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.",
+    "A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today.",
+    "Full original reporting and updates are linked directly from The Hacker News below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Hacker News is reporting",
+      "paragraphs": [
+        "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today.",
+        "There is no public evidence that anyone has used the key to push a fake update."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Android can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Hacker News report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Hacker News coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Android, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Hacker News before updating or buying Android so you know whether a permanent fix has rolled out."
+}

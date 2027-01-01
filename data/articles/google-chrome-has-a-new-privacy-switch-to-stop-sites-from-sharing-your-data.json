@@ -1,0 +1,61 @@
+{
+  "slug": "google-chrome-has-a-new-privacy-switch-to-stop-sites-from-sharing-your-data",
+  "title": "Google Chrome has a new privacy switch to stop sites from sharing your data - here's where to find it",
+  "subtitle": "If you live in California and use Chrome, check your settings before January 1.",
+  "excerpt": "If you live in California and use Chrome, check your settings before January 1.",
+  "productName": "ring your",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "ring your",
+    "Apps & Security",
+    "Software & OS",
+    "PiunikaWeb"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-28",
+  "readTimeMinutes": 2,
+  "image": "https://piunikaweb.com/wp-content/uploads/2026/08/google-chrome-gpc-featured-768x403.webp",
+  "imageAlt": "Google Chrome has a new privacy switch to stop sites from sharing your data - here's where to find it (PiunikaWeb)",
+  "imageCaption": "Photo via PiunikaWeb.",
+  "sourceName": "PiunikaWeb",
+  "sourceUrl": "https://piunikaweb.com/2026/12/28/chrome-opt-out-request-setting-california-only/",
+  "keyTakeaways": [
+    "If you live in California and use Chrome, check your settings before January 1.",
+    "That's when the state's Opt Me Out Act takes effect, and it requires browsers to offer an easy way to send opt-out preference signals.",
+    "Full original reporting and updates are linked directly from PiunikaWeb below."
+  ],
+  "sections": [
+    {
+      "heading": "What PiunikaWeb is reporting",
+      "paragraphs": [
+        "If you live in California and use Chrome, check your settings before January 1. That's when the state's Opt Me Out Act takes effect, and it requires browsers to offer an easy way to send opt-out preference signals.",
+        "Chrome already has a setting for that, called Send an opt-out request to sites regarding use of your data . Google's official Chrome Help page for it says the setting is currently only available to people living in California. The support page has been up since at least November 7, 2026, going by the earliest Wayback Machine capture, and California was the only eligible region even then."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on ring your can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original PiunikaWeb report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original PiunikaWeb coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit ring your, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at PiunikaWeb before updating or buying ring your so you know whether a permanent fix has rolled out."
+}

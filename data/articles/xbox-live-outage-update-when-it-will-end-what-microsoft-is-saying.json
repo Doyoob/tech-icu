@@ -1,0 +1,61 @@
+{
+  "slug": "xbox-live-outage-update-when-it-will-end-what-microsoft-is-saying",
+  "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
+  "subtitle": "EST According to Xbox, \"Sign-in and other online services have now recovered.",
+  "excerpt": "EST According to Xbox, \"Sign-in and other online services have now recovered.",
+  "productName": "Xbox Live",
+  "category": "Smart Home & Gear",
+  "subtopic": "Gaming Consoles",
+  "tags": [
+    "Xbox Live",
+    "Gaming Consoles",
+    "Smart Home & Gear",
+    "Mashable"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-22",
+  "readTimeMinutes": 2,
+  "image": "https://helios-i.mashable.com/imagery/articles/06lMwz5PZnMr6qOhCUTzGuT/hero-image.jpg",
+  "imageAlt": "Xbox Live outage update: When it will end, what Microsoft is saying (Mashable)",
+  "imageCaption": "Photo via Mashable.",
+  "sourceName": "Mashable",
+  "sourceUrl": "https://mashable.com/tech/xbox-live-down-outage-december-22-2026",
+  "keyTakeaways": [
+    "EST According to Xbox, \"Sign-in and other online services have now recovered.",
+    "Thank you for your patience today, and we're sorry for the disruption.",
+    "Full original reporting and updates are linked directly from Mashable below."
+  ],
+  "sections": [
+    {
+      "heading": "What Mashable is reporting",
+      "paragraphs": [
+        "EST According to Xbox, \"Sign-in and other online services have now recovered. Thank you for your patience today, and we're sorry for the disruption.",
+        "Time to jump back in, and let us know here if anything still seems off. \" For updates, please follow along here or on msft. it/6015xdJwD If your holiday plans involved spending some quality time with your Xbox , you might have to wait a little longer."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Xbox Live can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Mashable report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Mashable coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Xbox Live, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Mashable before updating or buying Xbox Live so you know whether a permanent fix has rolled out."
+}

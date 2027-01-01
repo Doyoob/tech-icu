@@ -1,0 +1,60 @@
+{
+  "slug": "apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scanda",
+  "title": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal",
+  "subtitle": "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over.",
+  "excerpt": "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over.",
+  "productName": "Gaming & GPUs",
+  "category": "Laptops & PC",
+  "subtopic": "Gaming & GPUs",
+  "tags": [
+    "Gaming & GPUs",
+    "Laptops & PC",
+    "9to5Mac"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-17",
+  "readTimeMinutes": 2,
+  "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-supplier-Foxconn-gets-dragged-into-the-Nvidia-Chinese-chip-sale-scandal.jpg?quality=82&strip=all&w=1600",
+  "imageAlt": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal (9to5Mac)",
+  "imageCaption": "Photo via 9to5Mac.",
+  "sourceName": "9to5Mac",
+  "sourceUrl": "https://9to5mac.com/2026/12/17/apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scandal/",
+  "keyTakeaways": [
+    "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over.",
+    "In particular, it now seems very clear that backdoor routes were used to make illegal sales of Nvidia chips to China, and now even Apple supplier Foxconn has been dragged into the mess ...",
+    "Full original reporting and updates are linked directly from 9to5Mac below."
+  ],
+  "sections": [
+    {
+      "heading": "What 9to5Mac is reporting",
+      "paragraphs": [
+        "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over. In particular, it now seems very clear that backdoor routes were used to make illegal sales of Nvidia chips to China, and now even Apple supplier Foxconn has been dragged into the mess ...",
+        "Affected Gaming & GPUs owners should review the full technical details and any official workarounds published by 9to5Mac before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Gaming & GPUs can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original 9to5Mac report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original 9to5Mac coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Gaming & GPUs, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at 9to5Mac before updating or buying Gaming & GPUs so you know whether a permanent fix has rolled out."
+}
