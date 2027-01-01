@@ -1,0 +1,60 @@
+{
+  "slug": "iphone-won-t-charge-in-the-cold-what-to-do-before-you-replace-the-battery",
+  "title": "iPhone Won't Charge in the Cold? What to Do Before You Replace the Battery",
+  "subtitle": "If your iPhone stops charging in cold weather, takes longer than usual to recharge, or shuts down despite having sufficient battery life, low temperatures could be responsible.",
+  "excerpt": "If your iPhone stops charging in cold weather, takes longer than usual to recharge, or shuts down despite having sufficient battery life, low temperatures could be responsible.",
+  "productName": "iPhone",
+  "category": "Phones",
+  "subtopic": "iPhone",
+  "tags": [
+    "iPhone",
+    "Phones",
+    "The Mac Observer"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-13",
+  "readTimeMinutes": 2,
+  "image": "https://www.macobserver.com/wp-content/uploads/2026/12/iPhone-Wont-Charge-in-the-Cold_-What-to-Do-Before-You-Replace-the-Battery.jpg",
+  "imageAlt": "iPhone Won't Charge in the Cold? What to Do Before You Replace the Battery (The Mac Observer)",
+  "imageCaption": "Photo via The Mac Observer.",
+  "sourceName": "The Mac Observer",
+  "sourceUrl": "https://www.macobserver.com/tips/how-to/iphone-wont-charge-in-the-cold-what-to-do-before-you-replace-the-battery/",
+  "keyTakeaways": [
+    "If your iPhone stops charging in cold weather, takes longer than usual to recharge, or shuts down despite having sufficient battery life, low temperatures could be responsible.",
+    "Apple uses built-in temperature protection mechanisms that temporarily restrict charging to prevent damage to the lithium-ion battery.",
+    "Full original reporting and updates are linked directly from The Mac Observer below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Mac Observer is reporting",
+      "paragraphs": [
+        "If your iPhone stops charging in cold weather, takes longer than usual to recharge, or shuts down despite having sufficient battery life, low temperatures could be responsible. Apple uses built-in temperature protection mechanisms that temporarily restrict charging to prevent damage to the lithium-ion battery.",
+        "These restrictions can affect both wired and wireless charging, even when [..."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on iPhone can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your iPhone serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original The Mac Observer report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit iPhone, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Mac Observer before updating or buying iPhone so you know whether a permanent fix has rolled out."
+}

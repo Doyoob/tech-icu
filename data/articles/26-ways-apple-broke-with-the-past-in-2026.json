@@ -1,0 +1,60 @@
+{
+  "slug": "26-ways-apple-broke-with-the-past-in-2026",
+  "title": "26 Ways Apple Broke With the Past in 2026",
+  "subtitle": "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief ex...",
+  "excerpt": "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief executive.",
+  "productName": "Earbuds",
+  "category": "Audio & Wearables",
+  "subtopic": "Earbuds",
+  "tags": [
+    "Earbuds",
+    "Audio & Wearables",
+    "MacRumors"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-31",
+  "readTimeMinutes": 2,
+  "image": "https://images.macrumors.com/article-new/2026/03/Apple-Park-Rainbow-Arches.jpg",
+  "imageAlt": "26 Ways Apple Broke With the Past in 2026 (MacRumors)",
+  "imageCaption": "Photo via MacRumors.",
+  "sourceName": "MacRumors",
+  "sourceUrl": "https://www.macrumors.com/2026/12/31/26-ways-apple-broke-with-the-past-in-2026/",
+  "keyTakeaways": [
+    "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief executive.",
+    "The changes extended beyond new hardware to the technology behind Siri , how customers pay for devices, and the future of older Macs.",
+    "Full original reporting and updates are linked directly from MacRumors below."
+  ],
+  "sections": [
+    {
+      "heading": "What MacRumors is reporting",
+      "paragraphs": [
+        "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief executive. The changes extended beyond new hardware to the technology behind Siri , how customers pay for devices, and the future of older Macs.",
+        "Here are 26 of the most notable departures in 2026: iPhone The iPhone folded : Every previous iPhone had used a single, fixed display. The iPhone Duo introduced an outer screen and a larger folding inner display, with a shorter and wider design. Its inner screen also supports two apps side by side, bringing a form of multitasking previously reserved for the iPad to the iPhone."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Earbuds can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original MacRumors report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original MacRumors coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Earbuds, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at MacRumors before updating or buying Earbuds so you know whether a permanent fix has rolled out."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "safari-vertical-tabs-missing-on-iphone-duo-where-to-find-the-setting-in-ios",
+  "title": "Safari Vertical Tabs Missing on iPhone Duo? Where to Find the Setting in iOS 27.3",
+  "subtitle": "Apple has introduced a new Vertical Tabs layout in Safari with iOS 27.",
+  "excerpt": "Apple has introduced a new Vertical Tabs layout in Safari with iOS 27.",
+  "productName": "iOS 27.3",
+  "category": "Software & OS",
+  "subtopic": "iOS & macOS",
+  "tags": [
+    "iOS 27.3",
+    "iOS & macOS",
+    "Software & OS",
+    "The Mac Observer"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-14",
+  "readTimeMinutes": 2,
+  "image": "https://www.macobserver.com/wp-content/uploads/2026/12/Safari-Vertical-Tabs-Missing-on-iPhone-Duo_-Where-to-Find-the-Setting-in-iOS-27.3.jpg",
+  "imageAlt": "Safari Vertical Tabs Missing on iPhone Duo? Where to Find the Setting in iOS 27.3 (The Mac Observer)",
+  "imageCaption": "Photo via The Mac Observer.",
+  "sourceName": "The Mac Observer",
+  "sourceUrl": "https://www.macobserver.com/news/safari-vertical-tabs-missing-on-iphone-duo-where-to-find-the-setting-in-ios-27-3/",
+  "keyTakeaways": [
+    "Apple has introduced a new Vertical Tabs layout in Safari with iOS 27.",
+    "3, allowing iPhone Duo users to organize open websites along the left side of the inner display.",
+    "Full original reporting and updates are linked directly from The Mac Observer below."
+  ],
+  "sections": [
+    {
+      "heading": "What The Mac Observer is reporting",
+      "paragraphs": [
+        "Apple has introduced a new Vertical Tabs layout in Safari with iOS 27. 3, allowing iPhone Duo users to organize open websites along the left side of the inner display.",
+        "However, some users have reported that the setting is missing or appears inconsistently when navigating Safari settings. The feature is one of several new Safari improvements [..."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on iOS 27.3 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original The Mac Observer report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original The Mac Observer coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit iOS 27.3, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at The Mac Observer before updating or buying iOS 27.3 so you know whether a permanent fix has rolled out."
+}

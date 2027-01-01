@@ -1,0 +1,60 @@
+{
+  "slug": "i-didn-t-realize-my-ethernet-switch-could-tell-me-where-a-cable-was-broken",
+  "title": "I didn't realize my Ethernet switch could tell me where a cable was broken",
+  "subtitle": "Turns out there's been a cable tester built into my network switch all along, and thanks to Reddit, I know this now.",
+  "excerpt": "Turns out there's been a cable tester built into my network switch all along, and thanks to Reddit, I know this now.",
+  "productName": "Apps & Security",
+  "category": "Software & OS",
+  "subtopic": "Apps & Security",
+  "tags": [
+    "Apps & Security",
+    "Software & OS",
+    "MakeUseOf"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/unifi-switch-and-dream-machine-rack.jpg",
+  "imageAlt": "I didn't realize my Ethernet switch could tell me where a cable was broken (MakeUseOf)",
+  "imageCaption": "Photo via MakeUseOf.",
+  "sourceName": "MakeUseOf",
+  "sourceUrl": "https://www.makeuseof.com/ethernet-switch-cable-test/",
+  "keyTakeaways": [
+    "Turns out there's been a cable tester built into my network switch all along, and thanks to Reddit, I know this now.",
+    "I was aware that the UniFi switch in my basement can remotely power off and power back on any device it feeds , but it turns out it can also test the conductors of a network cable and approximate the location of a fault.",
+    "Full original reporting and updates are linked directly from MakeUseOf below."
+  ],
+  "sections": [
+    {
+      "heading": "What MakeUseOf is reporting",
+      "paragraphs": [
+        "Turns out there's been a cable tester built into my network switch all along, and thanks to Reddit, I know this now. I was aware that the UniFi switch in my basement can remotely power off and power back on any device it feeds , but it turns out it can also test the conductors of a network cable and approximate the location of a fault.",
+        "That's pretty handy, considering the majority of network cable is often hidden in walls."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Apps & Security can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original MakeUseOf report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original MakeUseOf coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Apps & Security, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at MakeUseOf before updating or buying Apps & Security so you know whether a permanent fix has rolled out."
+}

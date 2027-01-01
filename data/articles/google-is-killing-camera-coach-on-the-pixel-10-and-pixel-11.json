@@ -1,0 +1,61 @@
+{
+  "slug": "google-is-killing-camera-coach-on-the-pixel-10-and-pixel-11",
+  "title": "Google is killing Camera Coach on the Pixel 10 and Pixel 11",
+  "subtitle": "Google's Camera Coach made its debut in 2025 with the release of the Pixel 10.",
+  "excerpt": "Google's Camera Coach made its debut in 2025 with the release of the Pixel 10.",
+  "productName": "Pixel 10 a",
+  "category": "Phones",
+  "subtopic": "Pixel",
+  "tags": [
+    "Pixel 10 a",
+    "Pixel",
+    "Phones",
+    "Android Police"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2026-12-30",
+  "readTimeMinutes": 2,
+  "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/11/pixel-10-pro-xl-camera.JPG",
+  "imageAlt": "Google is killing Camera Coach on the Pixel 10 and Pixel 11 (Android Police)",
+  "imageCaption": "Photo via Android Police.",
+  "sourceName": "Android Police",
+  "sourceUrl": "https://www.androidpolice.com/camera-coach-missing-on-the-pixel-10-and-pixel-11/",
+  "keyTakeaways": [
+    "Google's Camera Coach made its debut in 2025 with the release of the Pixel 10.",
+    "It's an experience that guides you so you can take better pictures, which can be helpful if you've never really thought about getting the best possible results from your Pixel.",
+    "Full original reporting and updates are linked directly from Android Police below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Police is reporting",
+      "paragraphs": [
+        "Google's Camera Coach made its debut in 2025 with the release of the Pixel 10. It's an experience that guides you so you can take better pictures, which can be helpful if you've never really thought about getting the best possible results from your Pixel.",
+        "Affected Pixel 10 a owners should review the full technical details and any official workarounds published by Android Police before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Pixel 10 a can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check whether your Pixel 10 a serial number or build falls under an acknowledged service bulletin or warranty exception.",
+        "Document symptoms immediately with photos or screen recordings while still inside your return or 1-year warranty window.",
+        "Follow the original Android Police report linked below for vendor statements or newly released firmware mitigations."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Pixel 10 a, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "Limited out-of-warranty defect coverage",
+      "detail": "Unless a manufacturer opens a formal recall or extended repair program, recurring hardware flaws after month 12 often become out-of-pocket repairs."
+    },
+    {
+      "title": "Restricted modular repair options",
+      "detail": "Tightly glued or serialized components make simple part swaps harder and more expensive than older serviceable designs."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Police before updating or buying Pixel 10 a so you know whether a permanent fix has rolled out."
+}
