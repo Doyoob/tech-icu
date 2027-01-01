@@ -1,0 +1,61 @@
+{
+  "slug": "ps5-jailbreak-confirms-playstation-plus-paywalls-save-game-feature-with-clou",
+  "title": "PS5 jailbreak confirms PlayStation Plus paywalls save game feature with cloud storage",
+  "subtitle": "Critics have repeatedly asked Sony to enable game save transfers to USB storage.",
+  "excerpt": "Critics have repeatedly asked Sony to enable game save transfers to USB storage.",
+  "productName": "PS5",
+  "category": "Smart Home & Gear",
+  "subtopic": "Gaming Consoles",
+  "tags": [
+    "PS5",
+    "Gaming Consoles",
+    "Smart Home & Gear",
+    "Notebookcheck"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2027-01-01",
+  "readTimeMinutes": 2,
+  "image": "https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/PS5ExternalStorageBanner-q82-w672-h.webp",
+  "imageAlt": "PS5 jailbreak confirms PlayStation Plus paywalls save game feature with cloud storage (Notebookcheck)",
+  "imageCaption": "Photo via Notebookcheck.",
+  "sourceName": "Notebookcheck",
+  "sourceUrl": "https://www.notebookcheck.net/PS5-jailbreak-confirms-PlayStation-Plus-paywalls-save-game-feature-with-cloud-storage.1493323.0.html",
+  "keyTakeaways": [
+    "Critics have repeatedly asked Sony to enable game save transfers to USB storage.",
+    "PS5 jailbreak testers learned that a system flag for the feature exists and is waiting for activation.",
+    "Full original reporting and updates are linked directly from Notebookcheck below."
+  ],
+  "sections": [
+    {
+      "heading": "What Notebookcheck is reporting",
+      "paragraphs": [
+        "Critics have repeatedly asked Sony to enable game save transfers to USB storage. PS5 jailbreak testers learned that a system flag for the feature exists and is waiting for activation.",
+        "Gamers need PlayStation Plus subscriptions to back up the data to cloud servers."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on PS5 can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Notebookcheck report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Notebookcheck coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit PS5, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Notebookcheck before updating or buying PS5 so you know whether a permanent fix has rolled out."
+}
