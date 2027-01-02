@@ -1,0 +1,60 @@
+{
+  "slug": "i-stopped-my-samsung-galaxy-from-overheating-by-disabling-fast-charging-and",
+  "title": "I stopped my Samsung Galaxy from overheating by disabling fast charging and putting apps to sleep",
+  "subtitle": "Android Police reports on a confirmed issue affecting Samsung users.",
+  "excerpt": "Android Police reports on a confirmed issue affecting Samsung users.",
+  "productName": "Samsung",
+  "category": "Phones",
+  "subtopic": "Samsung",
+  "tags": [
+    "Samsung",
+    "Phones",
+    "Android Police"
+  ],
+  "author": "Tech ICU Desk",
+  "publishedAt": "2027-01-02",
+  "readTimeMinutes": 2,
+  "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2024/09/android-phone-hot-thermal-hero-image-v3.jpg",
+  "imageAlt": "I stopped my Samsung Galaxy from overheating by disabling fast charging and putting apps to sleep (Android Police)",
+  "imageCaption": "Photo via Android Police.",
+  "sourceName": "Android Police",
+  "sourceUrl": "https://www.androidpolice.com/stopped-galaxy-s25-from-overheating-disabling-fast-charging-putting-apps-to-sleep/",
+  "keyTakeaways": [
+    "Android Police reports: I stopped my Samsung Galaxy from overheating by disabling fast charging and putting apps to sleep.",
+    "Impacts Samsung users in the Phones (Samsung) category.",
+    "Full original reporting and updates are linked directly from Android Police below."
+  ],
+  "sections": [
+    {
+      "heading": "What Android Police is reporting",
+      "paragraphs": [
+        "Android Police has documented a new issue involving Samsung: \"I stopped my Samsung Galaxy from overheating by disabling fast charging and putting apps to sleep\".",
+        "Affected Samsung owners should review the full technical details and any official workarounds published by Android Police before updating or purchasing."
+      ]
+    },
+    {
+      "heading": "What affected owners should check",
+      "paragraphs": [
+        "Because confirmed issues on Samsung can vary by hardware batch, region, or software build, check these details before troubleshooting or returning your device:"
+      ],
+      "bullets": [
+        "Check your current software or firmware build number against the version cited in the original Android Police report.",
+        "Back up important data and hold off on optional feature updates until a confirmed hotfix patch is verified by owners.",
+        "Monitor official support channels or the original Android Police coverage below for confirmed patch rollouts."
+      ]
+    }
+  ],
+  "missingOptionsHeading": "Buyer checklist & missing safeguards",
+  "missingOptionsIntro": "When problems like this hit Samsung, buyers frequently notice the same missing safeguards:",
+  "missingOptions": [
+    {
+      "title": "No one-click rollback to the previous stable version",
+      "detail": "Most modern platforms make reverting a buggy update difficult or impossible once installed."
+    },
+    {
+      "title": "Bundled security and feature updates",
+      "detail": "Users rarely get a clean toggle to receive security fixes alone without accepting risky feature changes."
+    }
+  ],
+  "verdict": "Review the full source investigation at Android Police before updating or buying Samsung so you know whether a permanent fix has rolled out."
+}
